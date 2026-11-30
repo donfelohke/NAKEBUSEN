@@ -20,9 +20,9 @@ NAKEBUSEN is the ROOT practice: beauty, heritage, natural loc care, craft, digni
 | Sisterlocs Retie | **KES 1,500+** |
 | Artificial Locs Installation | **KES 3,500** |
 
-Retouch & Styling and Sisterlocs Retie are published starting prices. Artificial Locs Installation is a fixed published price. Any additional work, materials or scope changes must be discussed and agreed before work begins. Braiding and shaving are not offered. **An enquiry is not a booking.** Availability, appointment timing, scope and final terms are agreed directly.
+Retouch & Styling and Sisterlocs Retie are published starting prices. Artificial Locs Installation is a fixed published price. Any additional work, materials or scope changes must be discussed and agreed before work begins. Braiding and nail care are available on demand by private enquiry and are not publicly advertised. Facials and general hair care are private enquiries subject to readiness confirmation. Shaving is not offered. **An enquiry is not a booking.** Availability, appointment timing, scope and final terms are agreed directly.
 
-The [Service Catalogue](docs/service-catalogue.md) is the authority for service names, approved prices, publication status and customer-facing terms. Candidate nail services and DIGITAL service families are not automatically live offers.
+The [Service Catalogue](docs/service-catalogue.md) is the authority for service names, approved prices, publication status and customer-facing terms. Nail care is a private on-demand capability, not a public offer or public price. Facials and general hair care require readiness confirmation. DIGITAL service families are not automatically live offers.
 
 ## Customer contact and payment safeguards
 
