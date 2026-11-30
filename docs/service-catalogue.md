@@ -15,8 +15,6 @@ Authority: current owner-approved public service baseline. The three loc-care en
 | Retouch & Styling | **KES 700+** | APPROVED STARTING PRICE |
 | Sisterlocs Retie | **KES 1,500+** | APPROVED STARTING PRICE — retie, not full install |
 | Artificial Locs Installation | **KES 3,500** | APPROVED FIXED PRICE — no plus sign |
-| Gel nails | KES 400 | NEEDS CONFIRMATION before website |
-| Manicure & pedicure | KES 500–700 | NEEDS CONFIRMATION before website |
 
 Retouch & Styling and Sisterlocs Retie are starting prices; final amounts depend on agreed scope and any additional work. Artificial Locs Installation is a fixed published price of KES 3,500. Do not append a plus sign to Artificial Locs Installation. Market context is not NAKEBUSEN pricing.
 
