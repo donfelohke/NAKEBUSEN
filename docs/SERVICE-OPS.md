@@ -10,7 +10,7 @@
 
 **Location phrase:** Eldoret Town / Karibu Mdosi  
 **Rule:** Final price depends on work, condition, materials. **Enquiry ≠ booking.**  
-**Not advertised:** braiding, shaving (unless deliberately added later).
+**Private/on-demand:** braiding and nail care may be requested privately; they are not advertised and have no public prices. Facials and general hair care are private enquiries only and require readiness confirmation before acceptance. **Not offered:** shaving.
 
 Align with: https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/SERVICE-CATALOG.md
 
@@ -27,3 +27,12 @@ Scoped per engagement; powered by WARENA. Agree scope before work.
 ## Change control
 
 Price changes require coordinated update of SERVICE-CATALOG, website, ads, and this file.
+
+
+## Private beauty extras — 2026-11-30
+
+- Braiding: on demand by private enquiry; do not advertise or publish a price.
+- Nail care: on demand by private enquiry; do not advertise or publish a price.
+- Facials: private enquiry only; verify practitioner competence, products, hygiene, contraindications and suitability before acceptance.
+- General hair care: private enquiry only; define the requested work and verify competence, tools, products, hygiene and availability.
+- No public extras menu. No public footnotes or side-channel promotional copy. Do not treat historical nail prices as current.
