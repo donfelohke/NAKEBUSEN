@@ -8,15 +8,13 @@ The blueprint governs market sizing, MVP sequencing and sales validation. This c
 
 ## LOCS approved public service entries
 
-Authority: current owner-approved public service baseline. The three loc-care entries and prices below are approved for publication; nail-service entries remain unapproved and must not be added to the public website without separate confirmation.
+Authority: current owner-approved public service baseline. The three loc-care entries and prices below are approved for publication. Braiding and nail care are private on-demand enquiries, not public offers or public prices.
 
 | Service | Approved public price | Publication state |
 |---|---:|---|
 | Retouch & Styling | **KES 700+** | APPROVED STARTING PRICE |
 | Sisterlocs Retie | **KES 1,500+** | APPROVED STARTING PRICE — retie, not full install |
 | Artificial Locs Installation | **KES 3,500** | APPROVED FIXED PRICE — no plus sign |
-| Gel nails | KES 400 | NEEDS CONFIRMATION before website |
-| Manicure & pedicure | KES 500–700 | NEEDS CONFIRMATION before website |
 
 Retouch & Styling and Sisterlocs Retie are starting prices; final amounts depend on agreed scope and any additional work. Artificial Locs Installation is a fixed published price of KES 3,500. Do not append a plus sign to Artificial Locs Installation. Market context is not NAKEBUSEN pricing.
 
@@ -77,3 +75,19 @@ Before publishing or changing a service entry, verify:
 | 2026-10-31 | Recorded owner-approved Eldoret campaign prices for the three loc services | Current campaign baseline; final scope remains directly agreed |
 | 2026-11-20 | Reconciled the approved KES 3,500 Artificial Locs Installation price, Eldoret service location, published M-PESA details and no-unverified-home-visit boundary | Current public website and operator-approved payment record |
 | 2026-11-27 | Clarified Retouch & Styling from KES 700+ and Sisterlocs Retie from KES 1,500+ as starting prices; Artificial Locs Installation remains fixed at KES 3,500 | Current owner-approved public pricing direction; final scope and additional work agreed directly |
+
+
+## Owner-approved private beauty extras — 2026-11-30
+
+This section is an internal operating policy. It does not expand the public loc-care catalogue.
+
+| Capability | Availability | Public advertising | Price status | Acceptance rule |
+|---|---|---|---|---|
+| Braiding | On demand | Not advertised | Quote privately after scope confirmation | Confirm practitioner, style, materials, time and suitability |
+| Nail care | On demand | Not advertised | No approved public price; quote privately | Confirm requested work, tools, hygiene, materials and availability |
+| Facials | Private enquiry only | Not advertised | No public price | Confirm training/competence, products, contraindications, hygiene and suitability before accepting |
+| General hair care | Private enquiry only | Not advertised | No public price | Identify exact requested work and confirm competence, tools, products, hygiene and availability |
+
+Do not infer that all treatments are always available. Facials and general hair care are not approved for automatic acceptance; readiness must be checked per request. Do not revive historical nail prices as current prices. Do not add these services to public website copy, navigation, public price cards or promotional material.
+
+The 2026-11-30 owner instruction supersedes older statements that braiding is categorically not offered. The public offer remains the three LOCS entries above.
