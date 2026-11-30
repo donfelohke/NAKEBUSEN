@@ -13,10 +13,12 @@ This index routes knowledge to the right source. It does not certify that every 
 
 - [TAM, MVP & Sales Blueprint (2026-11-20)](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md) — bottom-up TAM/SAM/SOM discipline, LOCS-first MVP, sales funnel, unit economics, 90-day validation and investment gates. Strategy and validation plan; not a verified market-size study or financial forecast.
 - [Market & Customer Research (2026-10)](https://github.com/donfelohke/donfelohke.github.io/blob/main/research/nakebusen-market-customer-research-2026-10.md) — earlier hypotheses and customer-discovery plan.
+- [Eldoret beauty and loc-care market audit (2026-11-30)](ELDORET-BEAUTY-MARKET-AUDIT-2026-11-30.md) — preliminary competitor discovery and direct-fieldwork requirements.
 
 ## LOCS — beauty craft and care
 
-- [Service catalogue](service-catalogue.md) — candidate services, pricing status, public terms, and publication checks.
+- [Service catalogue](service-catalogue.md) — approved public services, prices, scope, and publication checks.
+- [Private beauty extras register](PRIVATE-BEAUTY-EXTRAS-REGISTER-2026-11-30.md) — internal on-demand enquiries and readiness gates; not a public menu.
 - [Locs operating knowledge](locs-operating-knowledge.md) — consultation, preparation, service delivery, aftercare, quality and safety checks.
 - [Privacy and operations](privacy-and-operations.md) — enquiry workflow and public/private information boundaries.
 - [UI/UX service-journey SOP](ui-ux-service-journey-sop.md) — customer paths, copy rules, mobile/accessibility checks, research and release gates.
