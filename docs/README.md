@@ -15,6 +15,7 @@ This index routes contributors and operators to the current business, service, c
 ## Current brand and public copy
 - [Brand platform and messaging](BRAND-PLATFORM-AND-MESSAGING-2026-11-24.md).
 - [Copy application](COPY-APPLICATION-2026-11-24.md).
+- [Campaign and poster playbook](CAMPAIGN-AND-POSTER-PLAYBOOK-2026-11-30.md) — uploaded-reference borrowing matrix, poster copy, visual direction, production formats and publication safeguards.
 - [Orientation](ORIENTATION.md).
 - [UI/UX service journey SOP](ui-ux-service-journey-sop.md).
 
