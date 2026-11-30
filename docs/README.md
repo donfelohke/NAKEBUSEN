@@ -6,6 +6,7 @@ This index routes contributors and operators to the current business, service, c
 - [Service catalogue](service-catalogue.md) — approved public services, prices, scope and enquiry rules.
 - [Customer journey](CUSTOMER-JOURNEY.md) — customer-facing journey and decision points.
 - [Service operations](SERVICE-OPS.md) — operating procedures.
+- [Private beauty extras register](PRIVATE-BEAUTY-EXTRAS-REGISTER-2026-11-30.md) — internal on-demand availability and readiness gates; not a public menu.
 - [Locs operating knowledge](locs-operating-knowledge.md) — loc-care practice notes.
 - [Digital service playbook](digital-service-playbook.md) — discovery, scoping, delivery and handover for WARENA-enabled engagements.
 - [Privacy and operations](privacy-and-operations.md) — customer information and operational safeguards.
@@ -20,6 +21,7 @@ This index routes contributors and operators to the current business, service, c
 ## Research and evidence
 - [Eldoret loc-care operations and regulatory verification](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
 - [Eldoret locs market scan](eldoret-locs-market-scan-2026-10.md).
+- [Eldoret beauty and loc-care market audit](ELDORET-BEAUTY-MARKET-AUDIT-2026-11-30.md) — preliminary competitor discovery and fieldwork plan; not a verified census or market-size estimate.
 - [Market entry, TAM, MVP and sales blueprint](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md).
 - [Similar projects research](similar-projects-research.md).
 - [Knowledge base index](knowledge-base-index.md).
