@@ -102,7 +102,7 @@ Do not raise or lower NAKEBUSEN prices simply to match competitors. Calculate co
 
 ### 4.3 Canonical price notation discrepancy — P0
 
-The current public website displays KES 700, KES 1,500 and KES 3,500 without plus signs. The website PR #214 records a founder confirmation on 26 November 2026 that all three public prices are fixed figures. The current NAKEBUSEN service catalogue and 30 November market audit still describe KES 700+ and KES 1,500+ as starting prices, while KES 3,500 is fixed.
+The owner confirmed on 2 December 2026 that all three public prices are fixed for their listed service scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. This explicit decision supersedes all earlier starting-price notation. The service catalogue, market audit, Public Facts Register, website copy and Kiswahili translation are being reconciled to this authority. Monetary amounts are unchanged.
 
 This is an unresolved internal source-of-truth conflict. The service catalogue is designated the authority for approved prices. Obtain one explicit owner ruling and then align:
 1. Service catalogue.
