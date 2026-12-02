@@ -12,11 +12,11 @@ Authority: current owner-approved public service baseline. The three loc-care en
 
 | Service | Approved public price | Publication state |
 |---|---:|---|
-| Retouch & Styling | **KES 700+** | APPROVED STARTING PRICE |
-| Sisterlocs Retie | **KES 1,500+** | APPROVED STARTING PRICE — retie, not full install |
+| Retouch & Styling | **KES 700** | APPROVED FIXED PRICE |
+| Sisterlocs Retie | **KES 1,500** | APPROVED FIXED PRICE — retie, not full install |
 | Artificial Locs Installation | **KES 3,500** | APPROVED FIXED PRICE — no plus sign |
 
-Retouch & Styling and Sisterlocs Retie are starting prices; final amounts depend on agreed scope and any additional work. Artificial Locs Installation is a fixed published price of KES 3,500. Do not append a plus sign to Artificial Locs Installation. Market context is not NAKEBUSEN pricing.
+All three published prices are fixed for the listed service scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Do not append a plus sign to any of these prices. If a customer requests work outside the listed scope, explain the separate scope and any additional amount and obtain agreement before proceeding; do not silently vary the published service price. Market context is not NAKEBUSEN pricing.
 
 ## DIGITAL candidate service families
 
@@ -24,7 +24,7 @@ See the [DIGITAL service playbook](digital-service-playbook.md). Candidate famil
 
 ## Mandatory public disclaimer
 
-> Prices are shown in KES. Retouch & Styling starts at KES 700+ and Sisterlocs Retie starts at KES 1,500+; Artificial Locs Installation is KES 3,500. Final scope and any additional costs are confirmed directly before work. Availability and final terms must be agreed directly. An enquiry does not confirm a booking.
+> Prices are shown in KES and are fixed for the listed service scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Any work outside a listed scope must be explained and agreed separately before proceeding. Availability and appointment details must be agreed directly. An enquiry does not confirm a booking.
 
 ## Modes and contact
 
@@ -74,7 +74,8 @@ Before publishing or changing a service entry, verify:
 | 2026-10-26 | Added knowledge-base links and separate DIGITAL candidate-service status | Documentation architecture update; no price or service availability newly verified |
 | 2026-10-31 | Recorded owner-approved Eldoret campaign prices for the three loc services | Current campaign baseline; final scope remains directly agreed |
 | 2026-11-20 | Reconciled the approved KES 3,500 Artificial Locs Installation price, Eldoret service location, published M-PESA details and no-unverified-home-visit boundary | Current public website and operator-approved payment record |
-| 2026-11-27 | Clarified Retouch & Styling from KES 700+ and Sisterlocs Retie from KES 1,500+ as starting prices; Artificial Locs Installation remains fixed at KES 3,500 | Current owner-approved public pricing direction; final scope and additional work agreed directly |
+| 2026-11-27 | Clarified the published service-price presentation | Superseded by explicit owner decision dated 2026-12-02 |
+| 2026-12-02 | Confirmed all three published loc-care prices as fixed for their listed service scopes: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500 | Explicit owner instruction; supersedes all earlier starting-price notation |
 
 
 ## Owner-approved private beauty extras — 2026-11-30
