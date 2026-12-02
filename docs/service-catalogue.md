@@ -28,7 +28,7 @@ See the [DIGITAL service playbook](digital-service-playbook.md). Candidate famil
 
 ## Modes and contact
 
-- **Current loc-care location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu · Kenya. Map reference: F743+R35, Eldoret, Kenya.
+- **Current loc-care locality:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya. [Owner-supplied shared Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact destination and shop entrance are not independently verified; contact NAKEBUSEN for the final arrival cue.
 - **Phone / WhatsApp:** +254 719 635 415 · https://wa.me/254719635415.
 - **Handle:** @donfelohke.
 - **Email:** mela9ine@proton.me.
@@ -46,7 +46,7 @@ See the [DIGITAL service playbook](digital-service-playbook.md). Candidate famil
 
 ## Local directions and home-call coverage
 
-NAKEBUSEN is located beside **King's Square on Kisumu Road, Eldoret Town**. The public directions reference is **F743+R35, Eldoret, Kenya** ([Google Maps map pin](https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6)). From Eldoret CBD, open the pin and choose live directions. For matatu travel, ask for King's Square on Kisumu Road and confirm the nearest suitable drop-off with the conductor before boarding. A boda boda rider can use the shared pin for the final approach. Contact NAKEBUSEN if you need the exact entrance cue.
+The public locality wording is **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. The owner-supplied [shared Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) is an orientation reference only. Its destination and the exact shop entrance have not been independently verified. Do not publish unverified coordinates, a property Plus Code, a door/gate/unit instruction or route directions built from the previous F743+R35 reference. Contact NAKEBUSEN for the final arrival cue. Confirm any transport drop-off directly rather than inferring it from the map link.
 
 Loc-care home calls may be arranged across the wider Eldoret Town service area. Confirm the exact customer location, service suitability, availability and any travel costs directly before agreeing a visit. Coverage is assessed by location; no fixed kilometre radius or universal coverage is promised.
 

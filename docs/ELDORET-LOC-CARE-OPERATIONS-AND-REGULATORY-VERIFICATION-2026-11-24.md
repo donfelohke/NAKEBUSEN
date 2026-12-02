@@ -11,11 +11,15 @@ Use the current approved service catalogue as the authority:
 
 | Service | Approved public price |
 |---|---:|
-| Retouch & Styling | KES 700 |
-| Sisterlocs Retie | KES 1,500 |
+| Retouch & Styling | KES 700+ |
+| Sisterlocs Retie | KES 1,500+ |
 | Artificial Locs Installation | KES 3,500 |
 
-No braiding or shaving is offered. Do not replace these amounts with older “from” prices or add unapproved services. An enquiry is not a booking; scope, timing, availability and terms are agreed directly.
+Braiding and nail care are available on demand by private enquiry and are not publicly advertised; shaving is not offered. Retouch & Styling and Sisterlocs Retie are starting prices, not fixed totals. Artificial Locs Installation remains a fixed published price of KES 3,500. Do not turn starting prices into fixed-price promises or add unapproved services. An enquiry is not a booking; scope, timing, availability and terms are agreed directly.
+
+## Location evidence update · 2 December 2026
+
+The approved public locality wording remains **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. The owner-supplied [shared Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) is for orientation only. Its destination and the exact shop entrance have not been independently verified. Do not publish the previously used F743+R35 property Plus Code, guessed coordinates, or a specific gate, unit or door instruction as the business destination. Contact NAKEBUSEN for the final arrival cue. The map link is not proof of a verified business entrance.
 
 ## 2. County business permit: primary operational route
 

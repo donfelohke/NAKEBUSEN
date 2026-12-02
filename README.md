@@ -6,7 +6,7 @@ Natural loc care · Beauty · Heritage · Craft · Eldoret, Kenya
 
 **Human founder:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)  
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya  
-[Website](https://donfelohke.github.io/) · [WhatsApp](https://wa.me/254719635415) · [Directions](https://maps.app.goo.gl/QE9MTjQAUSx4DXGe6)
+[Website](https://donfelohke.github.io/) · [WhatsApp](https://wa.me/254719635415) · [Shared location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac)
 
 **ONLY NAKEBUSEN TRANSACTS.**
 
@@ -29,7 +29,7 @@ The [Service Catalogue](docs/service-catalogue.md) is the authority for service 
 - **WhatsApp / phone:** [+254 719 635 415](https://wa.me/254719635415)
 - **Email:** [mela9ine@proton.me](mailto:mela9ine@proton.me)
 - **Service location:** beside King's Square on Kisumu Road, Eldoret Town, Uasin Gishu County, Kenya.
-- **Directions reference:** F743+R35, Eldoret, Kenya. Use the linked map pin for navigation.
+- **Directions reference:** [Owner-supplied shared Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact destination and shop entrance are not independently verified; contact NAKEBUSEN for the final arrival cue. Do not use the previously listed F743+R35 property Plus Code as the business destination.
 - **Home calls:** may be arranged within the wider Eldoret Town area only after confirming exact location, suitability, availability and travel costs.
 
 For an agreed service, the published M-PESA Buy Goods details are **Till 3511456 · Merchant: FELIX LWOVA**. Confirm the service and total amount directly with NAKEBUSEN, then verify the merchant name and amount displayed by M-PESA before entering a PIN. Never share a PIN or one-time code. An enquiry is not a payment request. No API, STK push, automated verification, checkout or payment-success state is implied.
