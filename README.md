@@ -84,3 +84,12 @@ The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corp
 ## Beauty × Movement ecosystem architecture · 2 December 2026
 
 - [Canonical Beauty × Movement — Ecosystem Architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — shared domain matrix, practice responsibilities, research and business boundaries, content/events, governance and R&D roadmap.
+
+
+## Beauty × technology research context
+
+NAKEBUSEN contributes the Beauty and embodied-care context to **IKAI = NAKEBUSEN + WARENA**. WARENA contributes systems engineering and computing capability; IKAI investigates their intersection through reflective-computing R&D. This is a research relationship, not a merger, new NAKEBUSEN service, released product or additional transaction channel.
+
+The wider Beauty × Movement framework also maps future sector research—BeautyTech, products, salon systems, education and exhibitions—but none of those opportunities becomes a NAKEBUSEN public offer without separate readiness, market, rights, safety, regulatory and economic review.
+
+See the [canonical Beauty × Movement architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
