@@ -39,3 +39,4 @@ This index routes contributors and operators to the current business, service, c
 - Root [GOVERNANCE.md](../GOVERNANCE.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [SECURITY.md](../SECURITY.md) and [AGENTS.md](../AGENTS.md).
 
 **ONLY NAKEBUSEN TRANSACTS.** Enquiry is not booking. Do not change service facts, prices, payment safeguards or customer-facing claims without explicit owner approval.
+- [Eldoret loc-care competitive, customer and unit-economics research (2026-12-02)](ELDORET-LOC-CARE-COMPETITIVE-AND-UNIT-ECONOMICS-RESEARCH-2026-12-02.md) — expanded local competitor discovery, public price benchmark, customer interviews, service costing, capacity, product expansion and fieldwork acceptance criteria. Desk research; field validation outstanding.
