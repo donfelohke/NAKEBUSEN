@@ -4,7 +4,7 @@
 **Beautiful Roots. Sovereign Systems.**  
 Natural loc care · Beauty · Heritage · Craft · Eldoret, Kenya
 
-**Human founder:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)  
+**Founder & Loctician:** Don Feloh · [@donfelohke](https://github.com/donfelohke)  
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya  
 [Website](https://donfelohke.github.io/) · [WhatsApp](https://wa.me/254719635415) · [Shared location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac)
 
