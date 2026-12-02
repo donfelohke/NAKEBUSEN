@@ -93,3 +93,7 @@ NAKEBUSEN contributes the Beauty and embodied-care context to **IKAI = NAKEBUSEN
 The wider Beauty × Movement framework also maps future sector research—BeautyTech, products, salon systems, education and exhibitions—but none of those opportunities becomes a NAKEBUSEN public offer without separate readiness, market, rights, safety, regulatory and economic review.
 
 See the [canonical Beauty × Movement architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
+
+## Portfolio-wide quality and navigation
+
+Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) for shared requirements covering navigation, design, copy, accessibility, working interactions, links, engagement, security and evidence-based release claims. This standard complements this repository's specialist README and documentation; it does not override the owning project's technical or commercial authority.
