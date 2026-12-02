@@ -3,7 +3,7 @@
 **Status:** RESEARCH ROUTING NOTE  
 **Canonical shared framework:** [FELOH Corpus — Knowledge, Meaning & Systems Atlas](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md)
 
-NAKEBUSEN owns customer-facing business facts, approved service language, service scope, pricing, operational terms and brand communication. The Corpus owns shared definitions and cross-project terminology.
+NAKEBUSEN owns customer-facing business facts, approved service language, service scope, pricing, operational terms and brand communication. The Corpus owns shared definitions and cross-project terminology. Shared naming and translation evidence rules are maintained in the [FELOH Corpus glossary](https://github.com/donfelohke/feloh-corpus/blob/main/docs/glossary.md) and [Terminology, Naming & Translation Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md).
 
 ## Relevant disciplines
 
