@@ -3,6 +3,7 @@
 This index routes contributors and operators to the current business, service, customer, privacy and research records. The approved service catalogue is the source of truth for service names and prices.
 
 ## Business and customer operations
+- [Naming, meaning and customer communication crosswalk (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-CROSSWALK-2026-12-02.md) — onomastics, lexical semantics, pragmatics and disciplined customer-facing terminology.
 - [Service catalogue](service-catalogue.md) — approved public services, prices, scope and enquiry rules.
 - [Customer journey](CUSTOMER-JOURNEY.md) — customer-facing journey and decision points.
 - [Service operations](SERVICE-OPS.md) — operating procedures.
