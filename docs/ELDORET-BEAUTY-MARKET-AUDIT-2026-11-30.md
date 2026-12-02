@@ -42,7 +42,7 @@ Broader beauty competitors and category substitutes include multi-service salons
 1. Central Eldoret has multiple loc-care listings; location alone is not a defensible differentiator.
 2. A specialist public offer improves category recognition and customer expectation-setting.
 3. Repeat maintenance, clear consultation, agreed scope and reliable follow-up are more useful differentiators than an oversized service list.
-4. Public prices must communicate starting versus fixed status accurately.
+4. Public prices must be reproduced as fixed prices for the listed service scopes; do not infer a variable or starting price from competitor listings.
 5. Portfolio images should show genuine work with documented provenance and client permission.
 6. Private extras should be accepted only when the practitioner, tools, materials, hygiene and time are genuinely available.
 
@@ -50,11 +50,13 @@ Broader beauty competitors and category substitutes include multi-service salons
 
 Published online prices are not directly comparable unless service scope, hair length/density, materials, labour time and inclusions match. Third-party catalogues are leads for a benchmark, not evidence of NAKEBUSEN's costs or required price changes. Do not change NAKEBUSEN prices solely to match another listing.
 
-Current owner-approved public baseline remains:
+Current owner-approved public baseline, confirmed 2026-12-02, is:
 
-- Retouch & Styling — KES 700+ (starting price).
-- Sisterlocs Retie — KES 1,500+ (starting price).
-- Artificial Locs Installation — KES 3,500 (fixed published price).
+- Retouch & Styling — **KES 700 (fixed published price)**.
+- Sisterlocs Retie — **KES 1,500 (fixed published price)**.
+- Artificial Locs Installation — **KES 3,500 (fixed published price)**.
+
+Owner decision dated 2026-12-02: all three prices are fixed for their listed service scopes. This explicit decision supersedes earlier starting-price notation in this audit and related records. Any work outside a listed scope must be explained and agreed separately before proceeding; it does not convert the listed service price into a starting price.
 
 ## 6. Fieldwork required
 
