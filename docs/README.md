@@ -4,7 +4,8 @@ This index routes contributors and operators to the current business, service, c
 
 ## Business and customer operations
 - [Naming, meaning and customer communication crosswalk (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-CROSSWALK-2026-12-02.md) — onomastics, lexical semantics, pragmatics and disciplined customer-facing terminology.
-- [Service catalogue](service-catalogue.md) — approved public services, prices, scope and enquiry rules.
+- [Service catalogue](service-catalogue.md) — approved public services, fixed prices, scope and enquiry rules.
+- [Fixed public pricing decision · 2 December 2026](PRICE-DECISION-2026-12-02.md) — explicit owner decision superseding earlier starting-price notation.
 - [Customer journey](CUSTOMER-JOURNEY.md) — customer-facing journey and decision points.
 - [Service operations](SERVICE-OPS.md) — operating procedures.
 - [Private beauty extras register](PRIVATE-BEAUTY-EXTRAS-REGISTER-2026-11-30.md) — internal on-demand availability and readiness gates; not a public menu.
@@ -39,3 +40,4 @@ This index routes contributors and operators to the current business, service, c
 - Root [GOVERNANCE.md](../GOVERNANCE.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [SECURITY.md](../SECURITY.md) and [AGENTS.md](../AGENTS.md).
 
 **ONLY NAKEBUSEN TRANSACTS.** Enquiry is not booking. Do not change service facts, prices, payment safeguards or customer-facing claims without explicit owner approval.
+- [Eldoret loc-care competitive, customer and unit-economics research (2026-12-02)](ELDORET-LOC-CARE-COMPETITIVE-AND-UNIT-ECONOMICS-RESEARCH-2026-12-02.md) — expanded local competitor discovery, public price benchmark, customer interviews, service costing, capacity, product expansion and fieldwork acceptance criteria. Desk research; field validation outstanding.
