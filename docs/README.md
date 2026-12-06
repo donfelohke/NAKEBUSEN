@@ -49,3 +49,6 @@ This index routes contributors and operators to the current business, service, c
 ## Quality and assurance
 
 - [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
+
+## Portfolio technology programme · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — NAKEBUSEN's pursuit-to-capability mapping and technology boundaries; NAKEBUSEN remains the sole transaction interface.
