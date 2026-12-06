@@ -1,3 +1,7 @@
+> **Current-facts correction · 6 December 2026:** This is a dated research record, not the current service catalogue. The service-price table and prose in Section 1 below preserve an earlier position and are **SUPERSEDED** by the owner-approved [Fixed Public Pricing Decision (2 December 2026)](PRICE-DECISION-2026-12-02.md) and [Service Catalogue](service-catalogue.md). Current fixed public prices are Retouch & Styling — **KES 700**; Sisterlocs Retie — **KES 1,500**; Artificial Locs Installation — **KES 3,500**. They are not starting prices and must not be displayed with “+”, “from”, “starting at” or “kuanzia”. Scope outside the listed service must be explained and agreed separately before work starts. Current locality wording is **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**; the shared map link remains orientation only and the exact shop entrance is unverified. Historical research text below is retained for provenance, not current customer-facing use.
+
+---
+
 # NAKEBUSEN — Eldoret Loc-Care Operations and Regulatory Verification
 
 **Date:** 2026-11-24  
