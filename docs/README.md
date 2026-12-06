@@ -52,3 +52,6 @@ This index routes contributors and operators to the current business, service, c
 
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — NAKEBUSEN's pursuit-to-capability mapping and technology boundaries; NAKEBUSEN remains the sole transaction interface.
+
+## Portfolio technology boundary · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/capability map. NAKEBUSEN remains the sole transaction point; customer service facts, prices, scope, privacy and booking rules in this repository remain authoritative.
