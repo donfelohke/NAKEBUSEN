@@ -35,7 +35,7 @@ Braiding and nail care are available on demand by private enquiry and are not fr
 - **Directions reference:** [Owner-supplied shared location](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact shop entrance is not independently verified; contact NAKEBUSEN for the final arrival cue.
 - **Home visits:** by arrangement, subject to location, suitability, availability and agreed travel cost.
 
-For an agreed service, confirm the total directly with NAKEBUSEN. If paying by M-PESA Buy Goods, verify the displayed merchant name and amount before authorising. Never share a PIN or one-time code.
+For an agreed service, confirm the total directly with NAKEBUSEN. M-PESA Buy Goods: **Till 3511456 · Merchant: FELIX LWOVA**. Before authorising, verify the merchant name and amount displayed by M-PESA. Never share a PIN or one-time code.
 
 ## Start here
 
