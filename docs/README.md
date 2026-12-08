@@ -24,7 +24,7 @@ This index routes contributors and operators to the current business, service, c
 ## Research and evidence
 - [Eldoret loc-care operations and regulatory verification](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
 - [Eldoret locs market scan](eldoret-locs-market-scan-2026-10.md).
-- [Eldoret beauty and loc-care market audit](ELDORET-BEAUTY-MARKET-AUDIT-2026-11-30.md) — preliminary competitor discovery and fieldwork plan; not a verified census or market-size estimate.
+- [Eldoret beauty and loc-care market audit](ELDORET-LOC-CARE-CUSTOMER-AND-MARKET-CONTEXT-2026-11-30.md) — preliminary competitor discovery and fieldwork plan; not a verified census or market-size estimate.
 - [Market entry, TAM, MVP and sales blueprint](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md).
 - [Similar projects research](similar-projects-research.md).
 - [Knowledge base index](knowledge-base-index.md).
@@ -40,7 +40,7 @@ This index routes contributors and operators to the current business, service, c
 - Root [GOVERNANCE.md](../GOVERNANCE.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [SECURITY.md](../SECURITY.md) and [AGENTS.md](../AGENTS.md).
 
 **ONLY NAKEBUSEN TRANSACTS.** Enquiry is not booking. Do not change service facts, prices, payment safeguards or customer-facing claims without explicit owner approval.
-- [Eldoret loc-care competitive, customer and unit-economics research (2026-12-02)](ELDORET-LOC-CARE-COMPETITIVE-AND-UNIT-ECONOMICS-RESEARCH-2026-12-02.md) — expanded local competitor discovery, public price benchmark, customer interviews, service costing, capacity, product expansion and fieldwork acceptance criteria. Desk research; field validation outstanding.
+- [Eldoret loc-care competitive, customer and unit-economics research (2026-12-02)](ELDORET-LOC-CARE-CUSTOMER-AND-UNIT-ECONOMICS-RESEARCH-2026-12-02.md) — expanded local competitor discovery, public price benchmark, customer interviews, service costing, capacity, product expansion and fieldwork acceptance criteria. Desk research; field validation outstanding.
 
 ## Portfolio-wide quality standard
 
