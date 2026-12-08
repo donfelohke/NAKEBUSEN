@@ -23,6 +23,10 @@ Artificial Locs Installation includes materials and mid-back length. No addition
 
 Braiding and nail care are available on demand by private enquiry and are not front-page public offers. Facials and general hair care require readiness confirmation. Shaving is not offered. **An enquiry is not a booking.** Confirm availability, appointment timing, suitability and scope directly.
 
+## NAKEBUSEN DIGITAL
+
+*Powered by WARENA · Freedom Is a System.* WARENA technical capability may support scoped digital and systems engagements, subject to feasibility, availability and an explicit agreement on deliverables, price and support. This is not a separate WARENA checkout; the customer relationship and transaction remain with NAKEBUSEN.
+
 ## Contact and visit
 
 - **WhatsApp / phone:** [+254 719 635 415](https://wa.me/254719635415)
