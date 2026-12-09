@@ -317,7 +317,7 @@ Do not collect sensitive personal information unless genuinely necessary and law
 - The public-facts register remains authoritative for publication claims.
 - This dossier is the research foundation; it does not silently change a service, price, payment detail, premises, public offer or production system.
 - Historical research remains archived with dates and supersession notes. Do not erase provenance to make the current state look simpler.
-- No competitor register or comparative brand analysis is part of this dossier. Future research is NAKEBUSEN-centred unless a narrowly necessary legal/IP question requires otherwise.
+- Research and documentation remain centred on NAKEBUSEN. External references are added only when essential to answer a specific legal or intellectual-property question.
 - Any material update must record date, source, evidence class, owner decision, affected files and validation performed.
 
 **Current conclusion:** NAKEBUSEN has a defined cultural and commercial identity, a current Eldoret operating base, a fixed public loc-care offer and a usable research framework. Its next stage is evidence collection: speaker validation, provenance, service scope, exact location, appointment economics, customer behaviour and formal IP checks.
