@@ -28,11 +28,11 @@ See the [DIGITAL service playbook](digital-service-playbook.md). Candidate famil
 
 ## Modes and contact
 
-- **Current loc-care locality:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya. [Owner-supplied shared Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact destination and shop entrance are not independently verified; contact NAKEBUSEN for the final arrival cue.
+- **Current business locality:** Lodwar · Turkana County · Kenya. The exact customer-facing meeting point, street address and shop entrance are not verified in this catalogue; contact NAKEBUSEN directly for current availability and arrival instructions.
 - **Phone / WhatsApp:** +254 719 635 415 · https://wa.me/254719635415.
 - **Handle:** @donfelohke.
 - **Email:** mela9ine@proton.me.
-- Do not promise home visits outside the wider Eldoret Town area or without confirming exact location, service suitability, availability and travel arrangements.
+- Do not promise home visits outside the agreed Lodwar service area or without confirming exact location, service suitability, availability and travel arrangements.
 - Do not publish a fixed kilometre radius or imply universal coverage.
 
 ## Published M-PESA Buy Goods details
@@ -46,13 +46,13 @@ See the [DIGITAL service playbook](digital-service-playbook.md). Candidate famil
 
 ## Local directions and home-call coverage
 
-The public locality wording is **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. The owner-supplied [shared Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) is an orientation reference only. Its destination and the exact shop entrance have not been independently verified. Do not publish unverified coordinates, a property Plus Code, a door/gate/unit instruction or route directions built from the previous F743+R35 reference. Contact NAKEBUSEN for the final arrival cue. Confirm any transport drop-off directly rather than inferring it from the map link.
+The current business locality is **Lodwar · Turkana County · Kenya**. No verified street address, shop entrance, coordinates or customer arrival point is established by this catalogue. Do not reuse the former Eldoret map link, F743+R35 Plus Code, street wording or route directions. Contact NAKEBUSEN directly for the current agreed arrival cue.
 
-Loc-care home calls may be arranged across the wider Eldoret Town service area. Confirm the exact customer location, service suitability, availability and any travel costs directly before agreeing a visit. Coverage is assessed by location; no fixed kilometre radius or universal coverage is promised.
+Loc-care home calls may be arranged within an agreed Lodwar service area. Confirm the exact customer location, service suitability, availability and any travel costs directly before agreeing a visit. Coverage is assessed by location; no fixed kilometre radius or universal coverage is promised.
 
 ## Location history
 
-Kanamkemer / Lodwar, Turkana is part of NAKEBUSEN's roots and history. It is not an additional current public service location. The current loc-care service wording is Beside King's Square on Kisumu Road, Eldoret Town, Uasin Gishu County, Kenya.
+Kanamkemer / Lodwar, Turkana is NAKEBUSEN's origin and current business locality in the latest owner-directed record. Older Eldoret campaign, address and map references are superseded and must not be republished.
 
 ## Publication checklist
 
@@ -76,6 +76,7 @@ Before publishing or changing a service entry, verify:
 | 2026-11-20 | Reconciled the approved KES 3,500 Artificial Locs Installation price, Eldoret service location, published M-PESA details and no-unverified-home-visit boundary | Current public website and operator-approved payment record |
 | 2026-11-27 | Clarified the published service-price presentation | Superseded by explicit owner decision dated 2026-12-02 |
 | 2026-12-02 | Confirmed all three published loc-care prices as fixed for their listed service scopes: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500 | Explicit owner instruction; supersedes all earlier starting-price notation |
+| 2026-12-09 | Corrected current business locality to Lodwar, Turkana County, Kenya; withdrew superseded Eldoret address/map wording pending verified arrival details | Explicit owner direction; exact street address and entrance remain unverified |
 
 
 ## Owner-approved private beauty extras — 2026-11-30
