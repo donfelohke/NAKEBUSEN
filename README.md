@@ -50,7 +50,7 @@ IKAI remains reflective-computing research / work in progress, not a released NA
 - [Locs operating knowledge](docs/locs-operating-knowledge.md) — loc-care practice notes.
 - [DIGITAL service playbook](docs/digital-service-playbook.md) — discovery, scoping, delivery and handover.
 - [Privacy and operations](docs/privacy-and-operations.md) · [Privacy](docs/PRIVACY.md).
-- [Eldoret loc-care operations and regulatory verification](docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
+- [Historical Eldoret loc-care operations and regulatory verification](docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — retained for historical evidence only; superseded for current locality, not a compliance certificate.
 - [Documentation index](docs/README.md) · [Governance](GOVERNANCE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md).
 
 ## Wider practice
