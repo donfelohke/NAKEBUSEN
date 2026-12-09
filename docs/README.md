@@ -22,7 +22,7 @@ This index routes contributors and operators to the current business, service, c
 - [UI/UX service journey SOP](ui-ux-service-journey-sop.md).
 
 ## Research and evidence
-- [Eldoret loc-care operations and regulatory verification](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
+- [Locality, language and market intelligence (2026-12-09)](LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — Lodwar origin, Eldoret operations, Turkana naming evidence, local context, population baselines and a validation-led loc-care TAM method; not a completed market-size study.\n- [Eldoret loc-care operations and regulatory verification](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
 - [Eldoret locs market scan](eldoret-locs-market-scan-2026-10.md).
 - [Eldoret beauty and loc-care market audit](ELDORET-BEAUTY-MARKET-AUDIT-2026-11-30.md) — preliminary competitor discovery and fieldwork plan; not a verified census or market-size estimate.
 - [Market entry, TAM, MVP and sales blueprint](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md).
