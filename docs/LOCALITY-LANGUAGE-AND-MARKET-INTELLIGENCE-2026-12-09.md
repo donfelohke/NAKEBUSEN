@@ -44,9 +44,11 @@ The KNBS 2019 analytical report on urbanisation records:
 
 A separate set of official planning tables records Eldoret at 475,716 and Lodwar at 82,970. These small differences should be preserved with their source definitions; do not silently combine them or imply exact agreement.
 
-At the county level, the 2019 census recorded:
-- Turkana County: 926,976 people.
-- Uasin Gishu County: 1,163,186 people.
+At the county level, KNBS Volume I (2019 census) reports:
+- Turkana County: 922,210 people; 164,519 households; average household size 5.6.
+- Uasin Gishu County: 1,152,671 people; 304,943 households; average household size 3.8.
+
+Other official planning and analytical publications may reproduce different county totals or bases. Preserve those values with their source and definition; do not merge them. The figures above are the baseline used in this dossier because they are taken directly from KNBS Volume I.
 
 County totals are contextual denominators, not the number of loc-care customers. The urban-centre population is a better first geographic reference for a town-based service, but it still includes people who may not use locs, may not purchase salon services, may not be able to access the business, or may not be in the relevant customer segment.
 
