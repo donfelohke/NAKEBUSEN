@@ -22,13 +22,12 @@ This index routes contributors and operators to the current business, service, c
 - [UI/UX service journey SOP](ui-ux-service-journey-sop.md).
 
 ## Research and evidence
+- [NAKEBUSEN Brand Foundation Dossier v1.2 (2026-12-09)](NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) — consolidated identity, Turkana language evidence, Lodwar provenance, Eldoret operations, market methodology, service economics, brand standards and verification register. Research baseline; unresolved claims remain explicitly open.
 - [Background Intelligence Atlas (2026-12-09)](BACKGROUND-INTELLIGENCE-ATLAS-2026-12-09.md) — foundational locality, history, language, population, economy, cultural context, personal-care research and evidence programme. RESEARCH / INCOMPLETE.
 - [Locality, language and market intelligence (2026-12-09)](LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — Lodwar origin, Eldoret operations, Turkana naming evidence, local context, population baselines and a validation-led loc-care TAM method; not a completed market-size study.
 - [Eldoret loc-care operations and regulatory verification](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
 - [Eldoret locs market scan](eldoret-locs-market-scan-2026-10.md).
-- [Eldoret beauty and loc-care market audit](ELDORET-BEAUTY-MARKET-AUDIT-2026-11-30.md) — preliminary competitor discovery and fieldwork plan; not a verified census or market-size estimate.
 - [Market entry, TAM, MVP and sales blueprint](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md).
-- [Similar projects research](similar-projects-research.md).
 - [Knowledge base index](knowledge-base-index.md).
 
 ## Current canonical alignment · 27 November 2026
@@ -42,7 +41,10 @@ This index routes contributors and operators to the current business, service, c
 - Root [GOVERNANCE.md](../GOVERNANCE.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [SECURITY.md](../SECURITY.md) and [AGENTS.md](../AGENTS.md).
 
 **ONLY NAKEBUSEN TRANSACTS.** Enquiry is not booking. Do not change service facts, prices, payment safeguards or customer-facing claims without explicit owner approval.
-- [Eldoret loc-care competitive, customer and unit-economics research (2026-12-02)](ELDORET-LOC-CARE-COMPETITIVE-AND-UNIT-ECONOMICS-RESEARCH-2026-12-02.md) — expanded local competitor discovery, public price benchmark, customer interviews, service costing, capacity, product expansion and fieldwork acceptance criteria. Desk research; field validation outstanding.
+
+## Research scope and archival policy
+
+Current research is NAKEBUSEN-centred: its own identity, provenance, customers, services, operations, economics, local context and evidence. Historical comparative research files may remain in the repository for provenance, but they are not current strategy, not a public-facing research priority and must not be expanded or promoted in routine documentation. External brand references are permitted only when strictly necessary for a specific legal/IP question, and must be narrowly scoped.
 
 ## Portfolio-wide quality standard
 
