@@ -1,11 +1,14 @@
 # NAKEBUSEN — LOC CARE · ELDORET, KENYA
 
 **NAKEBUSEN · WARENA POWERED**  
+**GRACE · GRIT · GLORY | GENJE ZA WARENA**  
 **Beautiful Roots. Sovereign Systems.**
 
 Natural loc care, craft and grounded beauty enterprise in Eldoret, Kenya.
 
-**Founder & loctician:** Don Feloh · [@donfelohke](https://github.com/donfelohke)  
+**Founder & loctician:** Don Feloh · [@donfelohke](https://github.com/donfelohke)
+
+NAKEBUSEN is a focused loc-care enterprise. Its public service offer is the three LOCS entries below; private extras are not public headline services.  
 **Location:** Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County, Kenya  
 [Website](https://donfelohke.github.io/) · [WhatsApp / phone](https://wa.me/254719635415) · [Email](mailto:mela9ine@proton.me)
 
@@ -22,10 +25,6 @@ Natural loc care, craft and grounded beauty enterprise in Eldoret, Kenya.
 Artificial Locs Installation includes materials and mid-back length. No additional work or charge is added without prior discussion and customer approval. The listed prices apply to their agreed service scopes. Work outside scope is discussed and separately agreed before it begins.
 
 Braiding and nail care are available on demand by private enquiry and are not front-page public offers. Facials and general hair care require readiness confirmation. Shaving is not offered. **An enquiry is not a booking.** Confirm availability, appointment timing, suitability and scope directly.
-
-## NAKEBUSEN DIGITAL
-
-*Powered by WARENA · Freedom Is a System.* WARENA technical capability may support scoped digital and systems engagements, subject to feasibility, availability and an explicit agreement on deliverables, price and support. This is not a separate WARENA checkout; the customer relationship and transaction remain with NAKEBUSEN.
 
 ## Contact and visit
 
@@ -50,7 +49,6 @@ For an agreed service, confirm the total directly with NAKEBUSEN. M-PESA Buy Goo
 
 - [WARENA](https://github.com/donfelohke/WARENA) — GRIT / CAPABILITY; engineering support.
 - [GENJE](https://github.com/donfelohke/Genje) — GLORY / EXPRESSION; creative practice.
-- [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research / WIP.
 - [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared governance, evidence and provenance.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent and approval.
 
@@ -59,4 +57,4 @@ NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County. This is enterprise histor
 ---
 
 **GRACE → NAKEBUSEN**  
-**NAKEBUSEN · WARENA POWERED**
+**NAKEBUSEN · WARENA POWERED · GENJE ZA WARENA**
