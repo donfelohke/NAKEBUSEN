@@ -35,14 +35,14 @@ See the [DIGITAL service playbook](digital-service-playbook.md). Candidate famil
 - Do not promise home visits outside the confirmed Eldoret operating area or without confirming exact location, service suitability, availability and travel arrangements.
 - Do not publish a fixed kilometre radius or imply universal coverage.
 
-## Published M-PESA Buy Goods details
+## Payment handling and verification
 
-- **Till:** 3511456.
-- **Account / merchant name:** FELIX LWOVA.
-- Confirm the service and total amount directly with NAKEBUSEN before payment.
-- Before entering a PIN, verify that M-PESA displays the confirmed merchant name and agreed amount.
-- Never request or share an M-PESA PIN or one-time code. Keep the confirmation message.
-- An enquiry is not a booking or payment request; payment is due only after the service and total amount are agreed directly.
+This repository does not publish a verified M-PESA till, paybill, account number or merchant identifier. Do not copy or reuse payment identifiers from older drafts, screenshots or unverified messages. Confirm any payment instructions directly with NAKEBUSEN through its established contact channel, then verify the recipient and amount displayed by M-PESA before authorising payment.
+
+- Never request or share an M-PESA PIN or one-time code.
+- An enquiry is not a booking or payment request.
+- No M-PESA API, STK push, automated payment verification, checkout or payment-success state is implemented or promised by this repository.
+- If the recipient or amount does not match the agreed service, stop and confirm directly before proceeding.
 
 ## Local directions and home-call coverage
 
@@ -73,7 +73,7 @@ Before publishing or changing a service entry, verify:
 | 2026-10-25 | Catalogue includes candidate nail lines and webcopy research link | Research pass; details still require owner confirmation |
 | 2026-10-26 | Added knowledge-base links and separate DIGITAL candidate-service status | Documentation architecture update; no price or service availability newly verified |
 | 2026-10-31 | Recorded owner-approved Eldoret campaign prices for the three loc services | Current campaign baseline; final scope remains directly agreed |
-| 2026-11-20 | Reconciled the approved KES 3,500 Artificial Locs Installation price, Eldoret service location, published M-PESA details and no-unverified-home-visit boundary | Current public website and operator-approved payment record |
+| 2026-11-20 | Reconciled the approved KES 3,500 Artificial Locs Installation price, Eldoret service location and no-unverified-home-visit boundary | Historical documentation review; payment identifier is not treated as verified or publishable |
 | 2026-11-27 | Clarified the published service-price presentation | Superseded by explicit owner decision dated 2026-12-02 |
 | 2026-12-02 | Confirmed all three published loc-care prices as fixed for their listed service scopes: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500 | Explicit owner instruction; supersedes all earlier starting-price notation |
 | 2026-12-09 | Clarified that NAKEBUSEN began in Kanamkemer, Lodwar, while current operations are in Eldoret Town, Uasin Gishu County | Explicit owner clarification; origin and operating locality must remain distinct |
@@ -93,3 +93,5 @@ This section is an internal operating policy. It does not expand the public loc-
 Do not infer that all treatments are always available. Facials and general hair care are not approved for automatic acceptance; readiness must be checked per request. Do not revive historical nail prices as current prices. Do not add these services to public website copy, navigation, public price cards or promotional material.
 
 The 2026-11-30 owner instruction supersedes older statements that braiding is categorically not offered. The public offer remains the three LOCS entries above.
+
+| 2026-12-12 | Removed an unverified till/merchant identifier and documented the no-automation payment boundary | Owner-approved correction; do not republish payment identifiers without fresh explicit confirmation |
