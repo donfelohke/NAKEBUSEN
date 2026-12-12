@@ -21,6 +21,9 @@ This index routes contributors and operators to the current business, service, c
 - [Orientation](ORIENTATION.md).
 - [UI/UX service journey SOP](ui-ux-service-journey-sop.md).
 
+## Loc-care experience and hybrid access research · 12 December 2026
+- [Loc-Care Experience and Hybrid Access Research](NAKEBUSEN-LOC-CARE-EXPERIENCE-AND-HYBRID-ACCESS-RESEARCH-2026-12-12.md) — practitioner-led service with self-service education, human-confirmed enquiry, measured capacity and tightly governed access extensions. Research only; no service, price, booking or payment change.
+
 ## Research and evidence
 - [NAKEBUSEN Brand Foundation Dossier v1.2 (2026-12-09)](NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) — consolidated identity, Turkana language evidence, Lodwar provenance, Eldoret operations, market methodology, service economics, brand standards and verification register. Research baseline; unresolved claims remain explicitly open.
 - [Background Intelligence Atlas (2026-12-09)](BACKGROUND-INTELLIGENCE-ATLAS-2026-12-09.md) — foundational locality, history, language, population, economy, cultural context, personal-care research and evidence programme. RESEARCH / INCOMPLETE.
