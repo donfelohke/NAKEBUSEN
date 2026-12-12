@@ -3,7 +3,7 @@
 This index routes contributors and operators to the current business, service, customer, privacy and research records. The approved service catalogue is the source of truth for service names and prices.
 
 ## Business and customer operations
-- [Naming, meaning and customer communication crosswalk (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-CROSSWALK-2026-12-02.md) — onomastics, lexical semantics, pragmatics and disciplined customer-facing terminology.
+- [Naming, meaning and customer communication crosswalk (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-CROSSWALK-2026-12-02.md) — onomastics, lexical semantics, pragmatics and disciplined customer-facing terminology. Related evidence: [Turkana lexical records and NAKEBUSEN naming evidence — Corpus PR #164](https://github.com/donfelohke/feloh-corpus/pull/164).
 - [Service catalogue](service-catalogue.md) — approved public services, fixed prices, scope and enquiry rules.
 - [Fixed public pricing decision · 2 December 2026](PRICE-DECISION-2026-12-02.md) — explicit owner decision superseding earlier starting-price notation.
 - [Customer journey](CUSTOMER-JOURNEY.md) — customer-facing journey and decision points.
