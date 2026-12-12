@@ -1,6 +1,6 @@
 # NAKEBUSEN Brand Foundation Dossier
 
-**Document ID:** NAKEBUSEN-BFD-1.2  
+**Document ID:** NAKEBUSEN-BFD-1.3  
 **Version:** 1.3  
 **Date:** 12 December 2026  
 **Status:** RESEARCH / EVIDENCE-REVIEWED WORKING BASELINE  
@@ -44,7 +44,7 @@ A source can document a statement without proving every interpretation drawn fro
 
 ### 3.2 Historical and contemporary written evidence
 
-**DOCUMENTED — historical:** Itaru Ohta, *A Classified Vocabulary of the Turkana in Northwestern Kenya* (1989), records `abus` (“to be beautiful/pretty”) and the phrase `aberu nakebusyen` (“beautiful woman”). Preserve the source's historical spelling and phrase context. The work's field research was conducted around Kakuma between July 1982 and January 1989. [Kyoto University repository record and PDF](https://doi.org/10.14989/68350).
+**DOCUMENTED — historical:** Itaru Ohta, *A Classified Vocabulary of the Turkana in Northwestern Kenya* (1989), records `abus` (“to be beautiful/pretty”, entry 75-87) and the phrase `aberu nakebusyen` (“beautiful woman”, entry 75-88). Preserve the source's historical spelling and phrase context. The work's field research was conducted around Kakuma between July 1982 and January 1989. [Kyoto University repository record and PDF](https://doi.org/10.14989/68350).
 
 **DOCUMENTED — contemporary written form:** The African Storybook Ng'aturkana story *Ekapolon Kayanja Ka Nakookeng* (2014), authored by Amana Yunus and translated by Simon Ipoo, contains the exact written sequence `apese nakebusen`. [Story edition](https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922) · [downloadable booklet](https://www.africanstorybook.org/read/downloadbooklet.php?a=1&d=0&id=12922&layout=booklet). This confirms that `nakebusen` occurs in published contemporary Ng'aturkana text. The credited translator is the first attribution route for confirming the exact sentence-level English gloss.
 
