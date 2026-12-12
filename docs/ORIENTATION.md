@@ -1,3 +1,5 @@
+> **SUPERSEDED 12 DECEMBER 2026:** This orientation records an earlier LOCS/DIGITAL model and broader proposition. The current enterprise is a specialist loc-care business; WARENA is a distinct engineering/infrastructure practice. Use the [current Brand Platform](BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md), [Governance](../GOVERNANCE.md) and [Service Catalogue](service-catalogue.md).
+
 # NAKEBUSEN — Orientation
 
 **Role:** Parent enterprise · **only commercial / transaction interface**  
