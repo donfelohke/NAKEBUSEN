@@ -27,7 +27,10 @@ This index routes contributors and operators to the current business, service, c
 - [Locality, language and market intelligence (2026-12-09)](LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — Lodwar origin, Eldoret operations, Turkana naming evidence, local context, population baselines and a validation-led loc-care TAM method; not a completed market-size study.
 - [Eldoret loc-care operations and regulatory verification](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
 - [Eldoret locs market scan](eldoret-locs-market-scan-2026-10.md).
+- [Eldoret loc-care customer and market context](ELDORET-LOC-CARE-CUSTOMER-AND-MARKET-CONTEXT-2026-11-30.md) — preliminary local context and discovery; not a verified census or market-size estimate.
+- [Eldoret loc-care customer and unit-economics research (2026-12-02)](ELDORET-LOC-CARE-CUSTOMER-AND-UNIT-ECONOMICS-RESEARCH-2026-12-02.md) — desk research, public-price benchmark, service costing and fieldwork criteria; customer interviews and field validation remain outstanding.
 - [Market entry, TAM, MVP and sales blueprint](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md).
+- [Similar projects research](similar-projects-research.md).
 - [Knowledge base index](knowledge-base-index.md).
 
 ## Current canonical alignment · 27 November 2026
@@ -42,20 +45,11 @@ This index routes contributors and operators to the current business, service, c
 
 **ONLY NAKEBUSEN TRANSACTS.** Enquiry is not booking. Do not change service facts, prices, payment safeguards or customer-facing claims without explicit owner approval.
 
-## Research scope and archival policy
-
-Current research is NAKEBUSEN-centred: its own identity, provenance, customers, services, operations, economics, local context and evidence. Historical comparative research files may remain in the repository for provenance, but they are not current strategy, not a public-facing research priority and must not be expanded or promoted in routine documentation. External brand references are permitted only when strictly necessary for a specific legal/IP question, and must be narrowly scoped.
-
 ## Portfolio-wide quality standard
-
 - [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
 
 ## Quality and assurance
-
 - [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
 
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — NAKEBUSEN's pursuit-to-capability mapping and technology boundaries; NAKEBUSEN remains the sole transaction interface.
-
-## Portfolio technology boundary · 6 December 2026
-- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/capability map. NAKEBUSEN remains the sole transaction point; customer service facts, prices, scope, privacy and booking rules in this repository remain authoritative.
