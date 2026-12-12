@@ -22,6 +22,9 @@ This index routes operators, contributors and reviewers to the current enterpris
 - [Private Beauty Extras Register (2026-11-30)](PRIVATE-BEAUTY-EXTRAS-REGISTER-2026-11-30.md) — internal on-demand enquiries and readiness gates; not a public menu.
 - [Privacy](PRIVACY.md) and [Privacy & Operations](privacy-and-operations.md) — customer-data boundaries and operational safeguards.
 
+## Loc-care experience and hybrid access research · 12 December 2026
+- [Loc-Care Experience and Hybrid Access Research](NAKEBUSEN-LOC-CARE-EXPERIENCE-AND-HYBRID-ACCESS-RESEARCH-2026-12-12.md) — practitioner-led service with self-service education, human-confirmed enquiry, measured capacity and tightly governed access extensions. Research only; no service, price, booking or payment change.
+
 ## Research and evidence
 
 - [Background Intelligence Atlas (2026-12-09)](BACKGROUND-INTELLIGENCE-ATLAS-2026-12-09.md) — locality, history, language, population, economy and cultural context; research incomplete.
