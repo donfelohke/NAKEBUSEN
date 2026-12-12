@@ -1,6 +1,6 @@
 # NAKEBUSEN LOCS — Operating Knowledge
 
-**Purpose:** A structured starting point for documenting loc-care practice, service quality and client communication. This is an operating framework, not a claim that every procedure has already been approved or validated.
+**Purpose:** A structured starting point for documenting loc-care practice, service quality and client communication. This is an operating framework, not a claim that every procedure has already been approved or validated. Current public prices are fixed at KES 700, KES 1,500 and KES 3,500 for the three catalogue services; see the service catalogue.
 
 ## Service principles
 
@@ -50,9 +50,9 @@ Use the approved private operating method for any necessary appointment record. 
 
 ## Price and booking controls
 
-The repository catalogue is the review record; the live public offer must be checked before use. Known website starting prices have been presented as KES 700 for Retouch & Styling, KES 1,500 for Sisterlocs Retie, and KES 3,500 for Artificial Locs Install, but the catalogue flags current owner confirmation as required. Do not treat these figures as freshly reconfirmed by this document.
+The approved fixed public prices for the listed scopes are Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Do not describe these as starting prices or append a plus sign. Work outside the listed scope must be explained and separately agreed before proceeding. The service catalogue and price decision are authoritative.
 
-State that prices are starting prices, explain factors affecting the quote, and confirm the final scope and price directly. An enquiry is not a booking; availability and appointment details require direct confirmation.
+An enquiry is not a booking. Availability, suitability, appointment details and any separately agreed work require direct human confirmation. Do not imply automated booking or payment confirmation.
 
 ## Quality and incident review
 
