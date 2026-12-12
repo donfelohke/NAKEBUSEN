@@ -1,6 +1,6 @@
 # NAKEBUSEN Brand Foundation Dossier
 
-**Document ID:** NAKEBUSEN-BFD-1.2  
+**Document ID:** NAKEBUSEN-BFD-1.3  
 **Version:** 1.3  
 **Date:** 12 December 2026  
 **Status:** RESEARCH / EVIDENCE-REVIEWED WORKING BASELINE  
