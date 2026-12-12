@@ -74,11 +74,29 @@ The National Spatial Plan's Turkana County guidelines describe a large, sparsely
 
 NAKEBUSEN is the founder-chosen, Turkana-rooted brand name. The adopted brand meaning is **“beautiful”**. Preserve that as the founder's naming intent and brand meaning.
 
-### 4.2 Historical lexical lead
+### 4.2 Historical and contemporary written evidence
 
-Itaru Ohta's 1989 *A Classified Vocabulary of the Turkana in Northwestern Kenya* includes the expression **“aberu nakebusyen”** under the English entry “beautiful woman”. In the same vocabulary, **aberu/ngaberu** is glossed as “woman”.
+Itaru Ohta's 1989 *A Classified Vocabulary of the Turkana in Northwestern Kenya* records:
+- `abus` — “to be beautiful/pretty” (entry 75-87);
+- `aberu nakebusyen` — “beautiful woman” (entry 75-88).
 
-This is a meaningful historical lexical attestation. It is not yet sufficient to assert that the modern brand spelling **Nakebusen** is an exact one-to-one dictionary form of the attested **nakebusyen**. The recorded forms differ, and the phrase appears in a gendered expression rather than as an isolated headword in the cited entry.
+The historical entry is direct lexical evidence, with original spelling and context preserved. [Kyoto University repository record](https://doi.org/10.14989/68350) · [PDF](https://repository.kulib.kyoto-u.ac.jp/bitstream/2433/68350/1/ASM_S_10_1.pdf).
+
+A contemporary Ng'aturkana text also contains the exact written sequence `apese nakebusen`: African Storybook's *Ekapolon Kayanja Ka Nakookeng* (2014), authored by Amana Yunus and translated by Simon Ipoo. [Story](https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922) · [downloadable booklet](https://www.africanstorybook.org/read/downloadbooklet.php?a=1&d=0&id=12922&layout=booklet). This establishes contemporary written occurrence of the exact form `nakebusen`; confirm the precise sentence-level English gloss with the credited translator or fluent speakers.
+
+Kinyua's 2020 University of Nairobi MA research project, *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*, discusses `abusi` (“to be beautiful”), analyses `Na-ka-busi-an` (printed p. 30, example 14(c)) and describes `Nakabusian` as a beauty-related personal name. [University of Nairobi PDF](https://erepository.uonbi.ac.ke/bitstream/handle/11295/154361/Kinyua%20S_A%20Morpho-semantic%20Study%20of%20Anthroponymy-%20Turkana%20Personal%20Names.pdf?sequence=1).
+
+### 4.3 Linguistic conclusion, morphology and validation
+
+The evidence now supports a stronger conclusion than a general community association: `nakebusen` occurs verbatim in contemporary published Ng'aturkana text, while Ohta (1989) and Kinyua (2020) document related historical and academic Turkana beauty forms.
+
+**Defensible statement:** “NAKEBUSEN is a founder-selected, Turkana-rooted name associated with beauty. The exact spelling `nakebusen` is attested in contemporary published Ng'aturkana text; historical and academic sources document related forms in Turkana beauty vocabulary and personal naming.”
+
+Do not yet claim that `NAKEBUSEN`, `nakebusyen` and `Nakabusian` are interchangeable spellings or one fully established derivation.
+
+Kinyua (2020), drawing on Dimmendaal (1983), distinguishes ordinary nominal gender marking from locative gender marking. The thesis summarises ordinary nominal feminine singular as `a-` and feminine plural as `na-`; the locative feminine form is tone-sensitive (`nà-` singular versus `na-` plural in the cited analysis). Kinyua separately analyses `Na-ka-busi-an` as a personal-name form. It is inaccurate to claim that `na-` universally means “feminine singular”; grammatical function depends on construction and tone.
+
+Open validation: confirm the story's exact gloss with translator Simon Ipoo where possible; obtain consented pronunciation and interpretation checks from fluent speakers, including Lodwar usage; obtain qualified morphology/phonology review; and preserve the founder's naming account separately as first-person provenance.
 
 ### 4.3 Required linguistic validation
 
@@ -103,9 +121,11 @@ The founder has clarified that Lodwar is where NAKEBUSEN begins, “in honour”
 
 ### 5.1 Adjacent national indicators
 
-The KNBS *Statistical Abstract 2023*, Table 3.7, reports national “earnings by industry” for “Hairdressing and other beauty treatment” of KES 3,191.2 million in 2022 (provisional). This is an industry earnings series. It is **not** local salon turnover, consumer expenditure, loc-care revenue, or NAKEBUSEN's TAM.
+KNBS, *Statistical Abstract 2025*, Table 3.4, reports **3,159 wage employees** nationally in “Hairdressing and other beauty treatment” for 2024, compared with 2,512 in 2020. This is a formal wage-employment series; it is not a count of all self-employed, informal, home-based or loc-care workers. [KNBS Statistical Abstract 2025](https://www.knbs.or.ke/wp-content/uploads/2025/11/2025-Statistical-Abstract.pdf).
 
-A 2026 Euromonitor report listing estimates Kenya hair-care retail sales at KES 24.8 billion in 2025. Its coverage is retail hair-care product categories, not a direct measurement of salon services or dreadlock/loc-care appointments. Treat it as an adjacent product-market indicator only, not as a service-market valuation.
+The ILO's 2024 *Digital labour platforms in Kenya: Exploring women's opportunities and challenges across various sectors* reports a survey of 79 beauty workers: 54 platform workers and 25 traditional-sector workers, based on the ILO–Thunderbird Africa survey (2022–23). The report identifies unpaid work such as searching for work and self-promotion, alongside travel and other costs. It is useful for identifying hidden labour in service economics, but is not an Eldoret-specific or statistically representative loc-care market study. [ILO report](https://www.ilo.org/publications/digital-labour-platforms-kenya-exploring-women%E2%80%99s-opportunities-and).
+
+The earlier KNBS 2023 industry-earnings series and Euromonitor hair-care retail estimates may remain useful as historical or adjacent context, but neither measures local loc-care service demand, NAKEBUSEN revenue or Eldoret TAM.
 
 ### 5.2 No defensible local loc-care TAM yet
 
@@ -226,7 +246,7 @@ No gate automatically authorises a new branch, premises, staff, service, public 
 1. **Origin is Lodwar; operations are Eldoret.** This is an approved distinction and must remain consistent.
 2. **Eldoret is the immediate service market.** Its urban population and regional catchment make it the correct first geography for operating-market research.
 3. **Lodwar is not a second operating location.** It is the origin and honour context; any future market opportunity needs independent validation.
-4. **NAKEBUSEN's meaning has a credible linguistic research lead.** Ohta (1989) records “aberu nakebusyen” for “beautiful woman”; exact relationship to the brand spelling requires speaker and orthographic validation.
+4. **NAKEBUSEN has documented Turkana beauty-language evidence.** Ohta (1989) records `abus` and `aberu nakebusyen`; African Storybook (2014) contains the exact written form `nakebusen`; Kinyua (2020) documents related `abusi` / `Nakabusian` forms. Exact morphology, tone and sentence-level gloss remain open.
 5. **A local loc-care TAM remains unknown.** Population and national industry statistics provide context, not the missing customer/service inputs.
 6. **Public service scope and fixed prices remain controlled by the current service catalogue.** This dossier does not change the offer.
 
@@ -243,5 +263,9 @@ No gate automatically authorises a new branch, premises, staff, service, public 
 9. University of Cambridge Language Centre, “Turkana” language resources. https://resources.langcen.cam.ac.uk/langt/turkana.html
 10. KNBS, *Statistical Abstract 2023*, Table 3.7, “Earnings by Industry, 2018–2022”, national hairdressing and other beauty treatment series. https://www.knbs.or.ke/wp-content/uploads/2024/07/Statistical-Abstract-2023.pdf
 11. Euromonitor International (18 May 2026), *Hair Care in Kenya*, retail product market report. Commercial secondary source; use only for product-market context, not salon-service TAM. https://www.marketresearch.com/Euromonitor-International-v746/Hair-Care-Kenya-45431261/
+12. African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*, Amana Yunus (author), Simon Ipoo (translator), Natalie Propa (illustrator), Ng'aturkana. https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922. Exact written sequence `apese nakebusen`; confirm precise gloss with translator/speakers.
+13. Kinyua, Susan Wanjiku (2020), *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*, MA Research Project, University of Nairobi, printed pp. 23–24 and 30–31. https://erepository.uonbi.ac.ke/bitstream/handle/11295/154361/Kinyua%20S_A%20Morpho-semantic%20Study%20of%20Anthroponymy-%20Turkana%20Personal%20Names.pdf?sequence=1
+14. KNBS (2025), *Statistical Abstract 2025*, Table 3.4, “Wage Employment by Industry, 2020–2024”. https://www.knbs.or.ke/wp-content/uploads/2025/11/2025-Statistical-Abstract.pdf
+15. Gőbel, Nóra et al. (2024), *Digital labour platforms in Kenya: Exploring women’s opportunities and challenges across various sectors*, ILO. https://www.ilo.org/publications/digital-labour-platforms-kenya-exploring-women%E2%80%99s-opportunities-and. Beauty-worker sample: 54 platform and 25 traditional-sector respondents; exploratory context, not an Eldoret loc-care sample.
 
 **Source discipline:** official population counts, county planning projections, historical linguistic records, commercial product-market estimates, founder-provided naming intent and proposed interpretations are different evidence classes. Keep them distinct in every derivative document.
