@@ -167,7 +167,7 @@ These are working hypotheses, not proven customer research findings.
 
 **NAKEBUSEN · LOCS · ELDORET, KENYA**  
 **NAKEBUSEN · WARENA POWERED**  
-**Beautiful Roots. Sovereign Systems.**
+**Beautiful Roots. Considered Loc Care.**
 
 The customer-facing offer remains focused on loc care. The brand story can communicate its Lodwar origin and Turkana-rooted naming without turning the public service page into a general heritage catalogue or suggesting a second operating location.
 
