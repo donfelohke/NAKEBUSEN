@@ -2,17 +2,17 @@
 **Date:** 30 November 2026  
 **Status:** Campaign direction / concept artwork; publication approval and final asset QA required  
 **Business authority:** NAKEBUSEN owner  
-**Factual authorities:** [Service Catalogue](service-catalogue.md), [Brand Platform and Messaging](BRAND-PLATFORM-AND-MESSAGING-2026-11-24.md), [Public Facts Register](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md), [Gallery rights and consent register](https://github.com/donfelohke/Gallery).
+**Factual authorities:** [Service Catalogue](service-catalogue.md), [Current Brand Platform and Messaging](BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md), [Public Facts Register](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md), [Gallery rights and consent register](https://github.com/donfelohke/Gallery).
 
 ## 1. Campaign objective
 Create a recognisable, response-oriented campaign for NAKEBUSEN's approved public loc-care services in Eldoret. The poster must stop the scroll, make the offer understandable within seconds, establish local relevance and invite a direct WhatsApp enquiry. It is an advertising asset, not a new website interface, service catalogue, payment interface or product announcement.
 
-**Primary public proposition:** YOUR BEAUTY ° YOUR WAY.  
-**Supporting brand platform:** BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.  
-**Primary lockup:** NAKEBUSEN · WARENA POWERED.  
+**Primary public proposition:** BEAUTIFUL ROOTS. CONSIDERED LOC CARE.  
+**Primary identity:** NAKEBUSEN · LOCS · ELDORET, KENYA.  
+**Technical attribution:** NAKEBUSEN · WARENA POWERED.  
 **Commercial rule:** ONLY NAKEBUSEN TRANSACTS.
 
-NAKEBUSEN is the commercial entry point. WARENA is a distinct capability domain and a restrained endorsement in the approved lockup; it is not a separate checkout. GENJE ZA WARENA is the creative identity expression, not a separate commercial division. IKAI is reflective-computing research / work in progress and must not be presented as a released salon product or integrated customer service.
+NAKEBUSEN is the specialist loc-care enterprise and sole commercial transaction interface. WARENA is a distinct engineering/infrastructure capability and a restrained attribution; it is not a second checkout or public salon service category. GENJE ZA WARENA is the creative identity expression, not a separate commercial division. IKAI is reflective-computing research / work in progress and must not be presented as a released salon product or integrated customer service.
 
 ## 2. Reference-by-reference borrowing matrix
 
@@ -47,36 +47,36 @@ The public poster may advertise only these three entries, using the exact servic
 
 | Service | Public price |
 |---|---:|
-| Retouch & Styling | KES 700+ (starting price) |
-| Sisterlocs Retie | KES 1,500+ (starting price) |
-| Artificial Locs Installation | KES 3,500 (fixed; never add “+”) |
+| Retouch & Styling | **KES 700 (fixed)** |
+| Sisterlocs Retie | **KES 1,500 (fixed)** |
+| Artificial Locs Installation | **KES 3,500 (fixed)** |
 
-Prices can be omitted from a high-level brand poster, but if shown they must match this table. Braiding and nail care are private on-demand enquiries, not public offers or public price cards. Facials and general hair care are private enquiry categories subject to readiness confirmation; do not advertise them. Do not advertise shaving.
+All three prices are fixed for their listed service scopes. Artificial Locs Installation is mid-back length with materials included. Work outside the agreed scope requires prior explanation and customer approval. Prices can be omitted from a high-level brand poster, but if shown they must match this table exactly. Braiding and nail care are private/on-demand enquiries, not public offers or public price cards. Do not advertise facials, general hair care or shaving.
 
 **Required booking boundary:** An enquiry does not confirm a booking. Availability, suitability, exact scope, timing and final terms are agreed directly.
 
 ## 5. Copy hierarchy
 
 ### English-first master poster
-**NAKEBUSEN**  
-**LOCS · ELDORET, KENYA**  
-**YOUR BEAUTY ° YOUR WAY.**  
-Thoughtful loc care, reties and styling — shaped around your hair and your preferences.
+**NAKEBUSEN · LOCS · ELDORET, KENYA**  
+**BEAUTIFUL ROOTS. CONSIDERED LOC CARE.**  
+Focused loc maintenance, retie and installation. Clear prices. Agreed scope. Respectful care.
 
-**Retouch & Styling · Sisterlocs Retie · Artificial Locs Installation**
+**Retouch & Styling — KES 700**  
+**Sisterlocs Retie — KES 1,500**  
+**Artificial Locs Installation — KES 3,500**
 
-**Enquire on WhatsApp**  
+**ENQUIRE ON WHATSAPP**  
 +254 719 635 415  
-Beside King's Square · Kisumu Road · Eldoret Town
+Beside King's Square · Kisumu Road · Eldoret Town (directional reference; confirm exact entrance directly)
 
-**NAKEBUSEN · WARENA POWERED**  
-**GRACE · GRIT · GLORY | GENJE ZA WARENA**
+**NAKEBUSEN · WARENA POWERED**
 
-Disclosure on price-bearing variants: Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation is KES 3,500 fixed. Final scope and any additional costs are agreed directly. An enquiry does not confirm a booking.
+All three prices are fixed for their listed service scopes. Artificial Locs Installation is mid-back length with materials included. Work outside the agreed scope and any separate amount must be explained and approved before proceeding. An enquiry does not confirm a booking.
 
 ### Kiswahili support copy
-**Karibu NAKEBUSEN.**  
-Utunzaji wa loc, retouch na mitindo kwa kuzingatia nywele zako na mapendeleo yako.
+**NAKEBUSEN · LOCS · ELDORET, KENYA**  
+Utunzaji wa loc kwa uangalifu, ufundi na maelezo yaliyo wazi.
 
 **Uliza kupitia WhatsApp**  
 Use the English service names alongside Kiswahili explanation where translation could create ambiguity. Kiswahili is a founder-directed draft and requires fluent human review before being described as a verified translation.
@@ -115,9 +115,11 @@ A generated vertical poster concept was produced on 30 November 2026. It uses a 
 - the image itself has not been committed to this repository.
 
 ## 9. Naming and maturity boundaries
-- NAKEBUSEN is the public commercial practice and sole transaction point.
-- WARENA is the distinct capability domain, represented in the approved lockup as a restrained endorsement.
+- NAKEBUSEN is the specialist loc-care enterprise and sole transaction point.
+- WARENA is the distinct engineering/infrastructure practice; attribution does not create a second checkout or a public DIGITAL offer.
 - GENJE ZA WARENA is the creative identity expression; it is not a second storefront.
+- Lodwar/Kanamkemer is cultural and business provenance; Eldoret is the sole current operating base.
+- The exact shop entrance and map pin remain unverified; the poster must not imply a verified doorway or opening hours.
 - IKAI / KIOO is reflective-computing research / work in progress, not a released salon product.
 - BADDIEFAHMR is a historical/creative alias appearing in supplied concept imagery; do not make it the public NAKEBUSEN campaign identity without a separate brand decision.
 
