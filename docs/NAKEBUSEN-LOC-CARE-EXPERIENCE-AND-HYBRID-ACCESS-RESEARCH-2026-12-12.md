@@ -155,5 +155,6 @@ No answer should be inferred from social-media engagement or generic salon-marke
 - [Locality, Language and Market Intelligence](LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — Lodwar origin, Eldoret operations and local research method.
 - [Customer and Unit-Economics Research](ELDORET-LOC-CARE-CUSTOMER-AND-UNIT-ECONOMICS-RESEARCH-2026-12-02.md) — desk-research baseline and outstanding fieldwork.
 - [Brand Foundation Dossier v1.2 — pending review](https://github.com/donfelohke/NAKEBUSEN/pull/64) — brand and evidence boundaries; not yet merged.
+- [Turkana Language, Lexical Records and NAKEBUSEN Naming Evidence — Corpus PR #164](https://github.com/donfelohke/feloh-corpus/pull/164) — compares Ohta (1989), African Storybook (2014), Kinyua (2020) and Dimmendaal (1983); founder testimony and living-speaker validation remain separate.
 
 **Status:** RESEARCH / PROPOSAL. No new service, branch, price, practitioner network, booking automation or payment flow is approved.
