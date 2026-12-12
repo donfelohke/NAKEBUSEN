@@ -281,14 +281,13 @@ Use observed service frequency, realised transaction values, travel constraints,
 6. County Government of Turkana, *Third County Integrated Development Plan 2023–2027*. https://maarifa.cog.go.ke/sites/default/files/2024-06/TURKANA%20CIDP%202023-2027.pdf
 7. County Government of Turkana, “About Turkana”. https://turkana.go.ke/about-overview/
 8. Ohta, Itaru (1989), *A Classified Vocabulary of the Turkana in Northwestern Kenya*, African Study Monographs, Supplementary Issue 10, pp. 1–104. https://doi.org/10.14989/68350. Entries 75-87 and 75-88 record `abus` and `aberu nakebusyen`.
-9. Dimmendaal, Gerrit J. (1983), *The Turkana Language*, Foris Publications.
+9. Dimmendaal, Gerrit Jan (1983), *The Turkana Language*, Foris Publications.
 10. African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*, Amana Yunus (author), Simon Ipoo (translator), Natalie Propa (illustrator), Ng'aturkana. https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922. Exact written sequence `apese nakebusen`.
 11. Kinyua, Susan Wanjiku (2020), *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*, MA Research Project, University of Nairobi, printed pp. 23–24 and 30–31. https://erepository.uonbi.ac.ke/bitstream/handle/11295/154361/Kinyua%20S_A%20Morpho-semantic%20Study%20of%20Anthroponymy-%20Turkana%20Personal%20Names.pdf?sequence=1
 12. KNBS (2025), *Statistical Abstract 2025*, Table 3.4, “Wage Employment by Industry, 2020–2024”. https://www.knbs.or.ke/wp-content/uploads/2025/11/2025-Statistical-Abstract.pdf
-13. Gőbel, Nóra et al. (2024), *Digital labour platforms in Kenya: Exploring women’s opportunities and challenges across various sectors*, International Labour Organization. https://www.ilo.org/publications/digital-labour-platforms-kenya-exploring-women%E2%80%99s-opportunities-and.
-10. University of Cambridge Language Centre, “Turkana”. https://resources.langcen.cam.ac.uk/langt/turkana.html
-11. Oyugi, Johnson O. and Makana, Nicholas (2023), “The Evolution of Eldoret Town up to 1912”, *Journal of Popular Education in Africa*, 6(12), pp. 62–72. https://kenyasocialscienceforum.wordpress.com/wp-content/uploads/2023/02/pdf-oyugi-makana-the-evolution-of-eldoret-town-upto-1912-1.pdf
-12. Kenya Standard Industrial Classification, division 96.02 — Hairdressing and other beauty treatment. https://kesic.labourmarket.go.ke/kesic-classic-segments/
+13. Gőbel, Nóra et al. (2024), *Digital labour platforms in Kenya: Exploring women’s opportunities and challenges across various sectors*, International Labour Organization. https://www.ilo.org/publications/digital-labour-platforms-kenya-exploring-women%E2%80%99s-opportunities-and
+14. University of Cambridge Language Centre, “Turkana”. https://resources.langcen.cam.ac.uk/langt/turkana.html
+15. Oyugi, Johnson O. and Makana, Nicholas (2023), “The Evolution of Eldoret Town up to 1912”, *Journal of Popular Education in Africa*, 6(12), pp. 62–72. https://kenyasocialscienceforum.wordpress.com/wp-content/uploads/2023/02/pdf-oyugi-makana-the-evolution-of-eldoret-town-upto-1912-1.pdf
 
 ## 17. Change control
 
