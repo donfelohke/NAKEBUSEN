@@ -37,7 +37,7 @@ For an agreed service, the published M-PESA Buy Goods details are **Till 3511456
 
 ## NAKEBUSEN DIGITAL
 
-*Powered by WARENA · Freedom Is a System.*
+*NAKEBUSEN · WARENA POWERED*
 
 Potential technical engagements include GNU/Linux and workstation support, computer troubleshooting, small-office networking, local-first systems and practical technical guidance. Each engagement requires a feasibility check and explicit agreement on deliverables, price, timing and support expectations. A description is not a guarantee of availability or compatibility.
 
