@@ -6,6 +6,8 @@ This index routes operators, contributors and reviewers to the current enterpris
 
 - [Repository overview](../README.md) — current identity, Eldoret operating base, approved loc-care offer and customer safeguards.
 - [Current Brand Platform & Messaging (2026-12-12)](BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md) — commercial promise, approved copy, voice, visual direction and publication boundaries.
+- [Campaign & Poster Playbook](CAMPAIGN-AND-POSTER-PLAYBOOK-2026-11-30.md) — campaign design, fixed-price copy hierarchy, asset rights and publication preflight.
+- [Website UX & Publication SOP](ui-ux-service-journey-sop.md) — static-site information hierarchy, accessibility and release acceptance.
 - [NAKEBUSEN Brand Foundation Dossier v1.3](NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) — consolidated identity, linguistic evidence, provenance, market method, service economics and verification register.
 - [Research & Quality Overhaul (2026-12-12)](NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md) — integrated evidence, design, technical, copy, data, information architecture and release specification.
 - [NAKEBUSEN Name Note](NAKEBUSEN-NAME-NOTE.md) — current Turkana evidence and open etymological validation.
@@ -38,6 +40,6 @@ This index routes operators, contributors and reviewers to the current enterpris
 
 ## Historical records
 
-Older brand and copy documents remain for provenance. The [2024–2026 brand platform](BRAND-PLATFORM-AND-MESSAGING-2026-11-24.md), [copy application](COPY-APPLICATION-2026-11-24.md), and [legacy DIGITAL playbook](digital-service-playbook.md) are not current public-copy or service authorities. Use the current brand platform, service catalogue and WARENA repository instead.
+Older brand and copy documents remain for provenance. The [2024–2026 brand platform](BRAND-PLATFORM-AND-MESSAGING-2026-11-24.md), [copy application](COPY-APPLICATION-2026-11-24.md), [previous orientation](ORIENTATION.md) and [legacy DIGITAL playbook](digital-service-playbook.md) are not current public-copy or service authorities. Use the current brand platform, service catalogue and WARENA repository instead.
 
 **ONLY NAKEBUSEN TRANSACTS.** An enquiry is not a booking. Do not change service facts, fixed prices, payment safeguards or customer-facing claims without explicit owner approval.
