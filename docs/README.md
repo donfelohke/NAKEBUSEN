@@ -16,7 +16,8 @@ This index routes contributors and operators to the current business, service, c
 - [Privacy](PRIVACY.md) — privacy policy and handling boundaries.
 
 ## Current brand and public copy
-- [Brand platform and messaging](BRAND-PLATFORM-AND-MESSAGING-2026-11-24.md).
+- [Current brand platform and messaging (2026-12-12)](BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md) — controlling commercial promise, approved copy, voice, visual direction and publication boundaries.
+- [Previous brand platform and messaging (2026-11-24)](BRAND-PLATFORM-AND-MESSAGING-2026-11-24.md) — historical record; superseded for current commercial copy.
 - [Copy application](COPY-APPLICATION-2026-11-24.md).
 - [Campaign and poster playbook](CAMPAIGN-AND-POSTER-PLAYBOOK-2026-11-30.md) — uploaded-reference borrowing matrix, poster copy, visual direction, production formats and publication safeguards.
 - [Orientation](ORIENTATION.md).
