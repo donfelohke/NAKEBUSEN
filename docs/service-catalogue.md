@@ -1,95 +1,76 @@
 # NAKEBUSEN Service Catalogue
 
-This file is the review point for public service information. Do not treat an unconfirmed entry as a live offer.
+This file is the controlling record for NAKEBUSEN's approved public service names, fixed prices, scope and publication conditions. Do not treat an unconfirmed entry as a live offer.
 
-Related: [Knowledge-base index](knowledge-base-index.md), [TAM, MVP & Sales Blueprint](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md), [webcopy research](webcopy-research.md), [LOCS operating knowledge](locs-operating-knowledge.md), and [DIGITAL service playbook](digital-service-playbook.md).
+Related: [Knowledge-base index](knowledge-base-index.md), [NAKEBUSEN Brand Platform](BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md), [Price Decision](PRICE-DECISION-2026-12-02.md), [Locs operating knowledge](locs-operating-knowledge.md), [Customer Journey](CUSTOMER-JOURNEY.md) and [Service Operations](SERVICE-OPS.md).
 
-The blueprint governs market sizing, MVP sequencing and sales validation. This catalogue remains the authority for current service names, approved prices and public terms; the strategy document does not create new services or change prices.
+## Approved public loc-care services
 
-## LOCS approved public service entries
+Authority: explicit owner-approved public service baseline.
 
-Authority: current owner-approved public service baseline. The three loc-care entries and prices below are approved for publication. Braiding and nail care are private on-demand enquiries, not public offers or public prices.
-
-| Service | Approved public price | Publication state |
+| Service | Fixed public price | Publication state |
 |---|---:|---|
 | Retouch & Styling | **KES 700** | APPROVED FIXED PRICE |
-| Sisterlocs Retie | **KES 1,500** | APPROVED FIXED PRICE — retie, not full install |
-| Artificial Locs Installation | **KES 3,500** | APPROVED FIXED PRICE — no plus sign |
+| Sisterlocs Retie | **KES 1,500** | APPROVED FIXED PRICE — retie maintenance, not full installation |
+| Artificial Locs Installation | **KES 3,500** | APPROVED FIXED PRICE |
 
-All three published prices are fixed for the listed service scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Do not append a plus sign to any of these prices. If a customer requests work outside the listed scope, explain the separate scope and any additional amount and obtain agreement before proceeding; do not silently vary the published service price. Market context is not NAKEBUSEN pricing.
+All three published prices are fixed for their listed service scopes. Do not append a plus sign or use “from”, “starting at”, “kuanzia” or equivalent variable-price language. If a customer requests work outside the listed scope, explain the additional scope and any separate amount before proceeding, and obtain agreement. Do not silently vary the published service price.
 
-## DIGITAL candidate service families
+Artificial Locs Installation is mid-back length and includes materials. Any work outside that stated scope requires prior discussion and customer approval.
 
-See the [DIGITAL service playbook](digital-service-playbook.md). Candidate families include GNU/Linux and computer troubleshooting, development environment setup, small-office networking, backup planning, basic server/lab deployment, reproducible workflows, training and handover. They are not all confirmed live offers and no DIGITAL price is established by this catalogue.
+Braiding and nail care are private/on-demand enquiries, not public headline offers or public prices. Facials and general hair care require a separate readiness and suitability check and must not be advertised as active public services. Do not infer availability.
+
+## Commercial boundary
+
+**ONLY NAKEBUSEN TRANSACTS.**
+
+WARENA is a distinct engineering and infrastructure practice. It is not a NAKEBUSEN salon service category, second checkout or substitute transaction channel. Technical capability and implementation records belong in WARENA's technical documentation. This catalogue does not establish any WARENA offer or price.
 
 ## Mandatory public disclaimer
 
 > Prices are shown in KES and are fixed for the listed service scopes: Retouch & Styling — KES 700; Sisterlocs Retie — KES 1,500; Artificial Locs Installation — KES 3,500. Any work outside a listed scope must be explained and agreed separately before proceeding. Availability and appointment details must be agreed directly. An enquiry does not confirm a booking.
 
-## Modes and contact
+## Operating locality and contact
 
-- **Current operating locality:** Eldoret Town · Uasin Gishu County · Kenya. Confirm the appointment-specific meeting point and exact shop entrance directly. [Owner-supplied shared Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac). The exact destination and shop entrance are not independently verified; contact NAKEBUSEN for the final arrival cue.
+- **Current and sole operating locality:** Eldoret Town · Uasin Gishu County · Kenya.
+- **Directional reference:** Beside King's Square · Kisumu Road · Eldoret Town. Exact building entrance and appointment-specific meeting point remain unverified; confirm directly.
+- **Owner-supplied map reference:** https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac — orientation only, not proof of the exact entrance.
 - **Phone / WhatsApp:** +254 719 635 415 · https://wa.me/254719635415.
 - **Handle:** @donfelohke.
 - **Email:** mela9ine@proton.me.
-- Do not promise home visits outside the confirmed Eldoret operating area or without confirming exact location, service suitability, availability and travel arrangements.
-- Do not publish a fixed kilometre radius or imply universal coverage.
 
-## Published M-PESA Buy Goods details
+Do not publish a street number, unit, gate, coordinates, opening hours or exact entrance instruction unless directly verified. Do not promise home visits outside the confirmed Eldoret operating arrangement or without confirming exact location, suitability, availability and travel arrangements.
 
-- **Till:** 3511456.
-- **Account / merchant name:** FELIX LWOVA.
-- Confirm the service and total amount directly with NAKEBUSEN before payment.
-- Before entering a PIN, verify that M-PESA displays the confirmed merchant name and agreed amount.
-- Never request or share an M-PESA PIN or one-time code. Keep the confirmation message.
-- An enquiry is not a booking or payment request; payment is due only after the service and total amount are agreed directly.
+## Payment handling and verification
 
-## Local directions and home-call coverage
+This repository does not publish a verified M-PESA till, paybill, account number or merchant identifier. Do not copy or reuse payment identifiers from older drafts, screenshots or unverified messages. Confirm any payment instructions directly with NAKEBUSEN through its established contact channel, then verify the recipient and amount displayed by M-PESA before authorising payment.
 
-The current operating locality is **Eldoret Town · Uasin Gishu County · Kenya**. The appointment-specific meeting point and exact shop entrance must be confirmed directly. The owner-supplied [shared Google Maps location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) is an orientation reference only. Its destination and the exact shop entrance have not been independently verified. Do not publish unverified coordinates, a property Plus Code, a door/gate/unit instruction or route directions built from the previous F743+R35 reference. Contact NAKEBUSEN for the final arrival cue. Confirm any transport drop-off directly rather than inferring it from the map link.
-
-Loc-care home calls may be arranged within the confirmed Eldoret operating area. Confirm the exact customer location, service suitability, availability and any travel costs directly before agreeing a visit. Coverage is assessed by location; no fixed kilometre radius or universal coverage is promised.
+- Never request or share an M-PESA PIN or one-time code.
+- An enquiry is not a booking or payment request.
+- No M-PESA API, STK push, automated payment verification, checkout or payment-success state is implemented or promised by this repository.
+- If the recipient or amount does not match the agreed service, stop and confirm directly before proceeding.
 
 ## Location history
 
-NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County, Kenya. Its current operations are in Eldoret Town, Uasin Gishu County, Kenya. Lodwar is the enterprise's origin; Eldoret is the present operating locality. Do not describe Lodwar as the current service location or Eldoret as the place of origin.
+NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County, Kenya. Its current operations are in Eldoret Town, Uasin Gishu County, Kenya. Lodwar is the enterprise's origin and provenance; Eldoret is the present operating locality. Do not describe Lodwar as a current service location or branch.
 
 ## Publication checklist
 
 Before publishing or changing a service entry, verify:
 - Exact service name, scope and what is included.
-- Current price and conditions that affect the quote.
+- Current fixed price and conditions that affect scope.
 - Materials, preparation, length, complexity and expected duration where relevant.
 - Current availability and location, if stated.
 - Home-visit terms and any travel cost.
 - Approved contact and payment instructions.
 - No invented guarantees, testimonials, qualifications or certifications.
-- A review date and owner approval.
+- Review date and owner approval.
 
 ## Change record
 
 | Date | Change | Source |
 |---|---|---|
-| 2026-10-25 | Catalogue includes candidate nail lines and webcopy research link | Research pass; details still require owner confirmation |
-| 2026-10-26 | Added knowledge-base links and separate DIGITAL candidate-service status | Documentation architecture update; no price or service availability newly verified |
-| 2026-10-31 | Recorded owner-approved Eldoret campaign prices for the three loc services | Current campaign baseline; final scope remains directly agreed |
-| 2026-11-20 | Reconciled the approved KES 3,500 Artificial Locs Installation price, Eldoret service location, published M-PESA details and no-unverified-home-visit boundary | Current public website and operator-approved payment record |
-| 2026-11-27 | Clarified the published service-price presentation | Superseded by explicit owner decision dated 2026-12-02 |
-| 2026-12-02 | Confirmed all three published loc-care prices as fixed for their listed service scopes: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500 | Explicit owner instruction; supersedes all earlier starting-price notation |
-| 2026-12-09 | Clarified that NAKEBUSEN began in Kanamkemer, Lodwar, while current operations are in Eldoret Town, Uasin Gishu County | Explicit owner clarification; origin and operating locality must remain distinct |
-
-
-## Owner-approved private beauty extras — 2026-11-30
-
-This section is an internal operating policy. It does not expand the public loc-care catalogue.
-
-| Capability | Availability | Public advertising | Price status | Acceptance rule |
-|---|---|---|---|---|
-| Braiding | On demand | Not advertised | Quote privately after scope confirmation | Confirm practitioner, style, materials, time and suitability |
-| Nail care | On demand | Not advertised | No approved public price; quote privately | Confirm requested work, tools, hygiene, materials and availability |
-| Facials | Private enquiry only | Not advertised | No public price | Confirm training/competence, products, contraindications, hygiene and suitability before accepting |
-| General hair care | Private enquiry only | Not advertised | No public price | Identify exact requested work and confirm competence, tools, products, hygiene and availability |
-
-Do not infer that all treatments are always available. Facials and general hair care are not approved for automatic acceptance; readiness must be checked per request. Do not revive historical nail prices as current prices. Do not add these services to public website copy, navigation, public price cards or promotional material.
-
-The 2026-11-30 owner instruction supersedes older statements that braiding is categorically not offered. The public offer remains the three LOCS entries above.
+| 2026-10-31 | Recorded the three public loc-care service prices | Historical baseline; superseded by fixed-price decision |
+| 2026-12-02 | Confirmed all three published prices as fixed for their listed service scopes | Explicit owner decision; supersedes starting-price notation |
+| 2026-12-09 | Clarified Lodwar origin and Eldoret operations | Explicit owner clarification |
+| 2026-12-12 | Reaffirmed loc-care-only public catalogue and WARENA technical boundary | Current brand and governance alignment |
