@@ -1,69 +1,56 @@
 # NAKEBUSEN Knowledge Base Index
 
-**Public identity:** NAKEBUSEN LOCS • DIGITAL · Powered by WARENA · @donfelohke  
-**Status:** Initial operating documentation; entries require domain-specific review. Current umbrella proposition: **Beautiful Roots. Sovereign Systems.**
+**Public identity:** NAKEBUSEN · LOCS · ELDORET, KENYA  
+**Commercial promise:** Beautiful Roots. Considered Loc Care.  
+**Technical attribution:** NAKEBUSEN · WARENA POWERED  
+**Status:** Current navigation; service facts remain controlled by the service catalogue.
 
-This index routes knowledge to the right source. It does not certify that every described service, procedure, or system is active.
+This index routes the enterprise's operating, customer, cultural and research records. It does not certify that every described procedure has been executed.
 
-## Current brand messaging
+## Current brand and public information
 
-- [Brand Messaging (2026-10-31)](BRAND-MESSAGING-2026-10-31.md) — current parent proposition and LOCS · CROWN / DIGITAL · WARENA paths.
+- [Current Brand Platform & Messaging (2026-12-12)](BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md) — approved promise, copy, voice, visual direction and publication boundaries.
+- [NAKEBUSEN Brand Foundation Dossier v1.3](NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) — consolidated identity, evidence status, locality, service economics and verification register.
+- [Research & Quality Overhaul (2026-12-12)](NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md) — cross-domain evidence, design, technical, data and release specification.
+- [Name, Meaning & Etymology Note](NAKEBUSEN-NAME-NOTE.md) — Turkana source evidence and open linguistic validation.
 
-## Market entry and commercial validation
+## Services and customer operations
 
-- [TAM, MVP & Sales Blueprint (2026-11-20)](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md) — bottom-up TAM/SAM/SOM discipline, LOCS-first MVP, sales funnel, unit economics, 90-day validation and investment gates. Strategy and validation plan; not a verified market-size study or financial forecast.
-- [Market & Customer Research (2026-10)](https://github.com/donfelohke/donfelohke.github.io/blob/main/research/nakebusen-market-customer-research-2026-10.md) — earlier hypotheses and customer-discovery plan.
-- [Eldoret beauty and loc-care market audit (2026-11-30)](ELDORET-BEAUTY-MARKET-AUDIT-2026-11-30.md) — preliminary competitor discovery and direct-fieldwork requirements.
+- [Service Catalogue](service-catalogue.md) — controlling record for the three public loc-care services, fixed prices and scope.
+- [Fixed Public Pricing Decision (2026-12-02)](PRICE-DECISION-2026-12-02.md) — explicit owner decision.
+- [Customer Journey](CUSTOMER-JOURNEY.md) — enquiry, assessment, agreement and human booking confirmation.
+- [Service Operations](SERVICE-OPS.md) — operating procedures.
+- [Locs Operating Knowledge](locs-operating-knowledge.md) — practice notes and service-quality framework.
+- [Private Beauty Extras Register](PRIVATE-BEAUTY-EXTRAS-REGISTER-2026-11-30.md) — internal on-demand enquiries and readiness gates; not a public menu.
+- [Privacy](PRIVACY.md) and [Privacy & Operations](privacy-and-operations.md) — customer-data boundaries and operational safeguards.
 
-## LOCS — beauty craft and care
+## Research and evidence
 
-- [Service catalogue](service-catalogue.md) — approved public services, prices, scope, and publication checks.
-- [Private beauty extras register](PRIVATE-BEAUTY-EXTRAS-REGISTER-2026-11-30.md) — internal on-demand enquiries and readiness gates; not a public menu.
-- [Locs operating knowledge](locs-operating-knowledge.md) — consultation, preparation, service delivery, aftercare, quality and safety checks.
-- [Privacy and operations](privacy-and-operations.md) — enquiry workflow and public/private information boundaries.
-- [UI/UX service-journey SOP](ui-ux-service-journey-sop.md) — customer paths, copy rules, mobile/accessibility checks, research and release gates.
-- [Web copy research](webcopy-research.md) — market context and conversion-copy guidance.
+- [Background Intelligence Atlas (2026-12-09)](BACKGROUND-INTELLIGENCE-ATLAS-2026-12-09.md) — locality, history, language, population, economy and cultural context; research incomplete.
+- [Locality, Language & Market Intelligence (2026-12-09)](LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — Lodwar provenance, Eldoret operations, population context and validation-led TAM method.
+- [Eldoret Loc-Care Customer & Market Context (2026-11-30)](ELDORET-LOC-CARE-CUSTOMER-AND-MARKET-CONTEXT-2026-11-30.md) — preliminary local discovery and fieldwork plan.
+- [Eldoret Loc-Care Customer & Unit Economics Research (2026-12-02)](ELDORET-LOC-CARE-CUSTOMER-AND-UNIT-ECONOMICS-RESEARCH-2026-12-02.md) — service-level measurement, customer discovery and capacity.
+- [Market Entry, TAM, MVP & Sales Blueprint (2026-11-20)](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md) — market sizing discipline and validation gates; not a verified TAM.
+- [Eldoret Operations & Regulatory Verification](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
 
-## DIGITAL — practical technology services
+## Shared identity and engineering boundary
 
-- [Digital service playbook](digital-service-playbook.md) — discovery, scope, delivery, verification, handover and support boundaries.
-- [WARENA](https://github.com/donfelohke/WARENA) — technical implementation, systems engineering, reproducibility and infrastructure.
-- [Public website](https://github.com/donfelohke/donfelohke.github.io) — approved audience-facing service descriptions and enquiry routes.
+- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity definitions, heritage provenance and cross-project evidence governance.
+- [WARENA](https://github.com/donfelohke/WARENA) — separate engineering and infrastructure practice; NAKEBUSEN's commercial catalogue does not create WARENA offers or prices.
 
-## ROOT operations, tax and data protection
+The former NAKEBUSEN DIGITAL playbook is retained as a superseded historical proposal only; it is not a current NAKEBUSEN public service. See [legacy note](digital-service-playbook.md).
 
-- [ROOT Operations, Tax and Data-Protection Research (2026-11-21)](ROOT-OPERATIONS-AND-COMPLIANCE-RESEARCH-2026-11-21.md) — KRA eTIMS, ODPC registration applicability, customer data handling, Uasin Gishu County verification and operating evidence. Research note only; it does not certify compliance or alter the service catalogue.
+## Governance and quality
 
-## Current technical policy reference
-
-- WARENA's current X11-first desktop and native-first / libre-first / local-first policy is documented in the [WARENA Technology Constitution](https://github.com/donfelohke/WARENA/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) and [desktop architecture](https://github.com/donfelohke/WARENA/blob/main/docs/DESKTOP-ARCHITECTURE.md). These are infrastructure research directions, not NAKEBUSEN service promises or evidence of installed systems.
+- [Governance](../GOVERNANCE.md), [Contributing](../CONTRIBUTING.md), [Security](../SECURITY.md) and [Quality & Assurance](QUALITY-AND-ASSURANCE-2026-12-03.md).
+- [Documentation Index](README.md).
 
 ## Shared rules
 
-1. Approved public service facts belong in the service catalogue and must be reviewed before publishing.
-2. Operational methods belong in domain procedures; technical implementation evidence belongs in the relevant source repository.
-3. Mark every important statement as a verified fact, a source-reported statement, a recommendation, a proposal, or an unknown where ambiguity matters.
-4. An unconfirmed price, duration, location, service scope or availability is not a public promise.
-5. Do not store customer identities, appointment histories, private messages, payment references, passwords, or other sensitive records in this public repository.
-6. Link to canonical documents instead of maintaining conflicting copies.
-7. Keep concepts and proposed procedures distinct from observed or tested operations.
-
-## Next validation work
-
-- Reconfirm LOCS service names, prices, inclusions and campaign location with the owner whenever a new campaign or service change is proposed; current approved Eldoret published-price baseline is recorded in the catalogue.
-- Validate any hygiene, product, and aftercare instructions against reputable professional guidance and the actual materials used.
-- Approve the DIGITAL service catalogue, pricing approach, support terms and delivery checklist.
-- Add technical runbooks only after testing the described steps on the named environment.
-- Link test evidence, versions, dates and known limitations.
-
-
-
-## Heritage and cultural representation
-
-- [Black Hinterland — Heritage, Identity and Responsible Representation (2026-11-22)](BLACK-HINTERLAND-HERITAGE-IDENTITY-AND-REPRESENTATION-2026-11-22.md) — NAKEBUSEN's bounded guidance for naming, beauty, hair, craft, cultural attribution and responsible representation.
-- Shared historical framework: [FELOH Corpus master dossier](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md).
-
-
-## Current practice and publication alignment — 2026-11-22
-
-See [NAKEBUSEN practice and service update](ECOSYSTEM-UPDATE-2026-11-22.md) for the approved loc-care service baseline, enquiry boundary, manual payment safeguards and commercial ownership rules.
+1. The service catalogue is authoritative for service names, fixed prices and public scope.
+2. NAKEBUSEN owns loc-care customer relationships and transactions; **ONLY NAKEBUSEN TRANSACTS**.
+3. WARENA is a separate engineering/infrastructure practice, not a second NAKEBUSEN checkout or beauty-service category.
+4. Mark evidence, interpretation, hypothesis, proposal and unknown distinctly.
+5. A written procedure is not proof of execution; a specification is not proof of deployment.
+6. Keep customer identities, appointment histories, private messages, photos without consent, payment references and credentials out of Git.
+7. Link to canonical records rather than maintaining conflicting copies.

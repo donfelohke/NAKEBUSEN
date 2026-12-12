@@ -1,3 +1,5 @@
+> **SUPERSEDED 12 DECEMBER 2026:** This historical copy guide contains the previous LOCS/DIGITAL architecture and older commercial messaging. Do not reuse it for current public copy, prices, payment instructions or service claims. Use [Current Brand Platform](BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md), [Service Catalogue](service-catalogue.md) and [Research & Quality Overhaul](NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md).
+
 # NAKEBUSEN — Copy Application Guide
 
 **Status:** Editorial application of the FELOH Corpus copy system. NAKEBUSEN owns service, pricing, availability, booking, contact and payment facts.

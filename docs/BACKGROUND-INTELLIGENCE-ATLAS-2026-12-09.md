@@ -130,11 +130,17 @@ Language is not interchangeable with ethnicity or place. Residence in Turkana Co
 
 ### 6.3 NAKEBUSEN name: evidence boundary
 
-The founder-approved brand meaning is “beautiful”. Ohta's 1989 *A Classified Vocabulary of the Turkana in Northwestern Kenya* records “aberu nakebusyen” under the English entry “beautiful woman”, and separately glosses aberu/ngaberu as “woman”.
+The founder-selected brand meaning is “beautiful”. The available record now includes three complementary evidence layers:
 
-This is a valuable lexical lead, but it does not establish a direct one-to-one derivation of the brand spelling Nakebusen from the historical form nakebusyen. Spelling, grammatical form, tone, dialect and contemporary interpretation need fluent-speaker review.
+1. **Historical lexical evidence:** Ohta (1989), entries 75-87 and 75-88, records `abus` (“to be beautiful/pretty”) and `aberu nakebusyen` (“beautiful woman”).
+2. **Contemporary written attestation:** African Storybook's Ng'aturkana story *Ekapolon Kayanja Ka Nakookeng* (2014) contains the exact written sequence `apese nakebusen`. The credited translator is Simon Ipoo. This confirms the contemporary written form; confirm the exact sentence-level English gloss with the translator or fluent speakers.
+3. **Academic anthroponymy:** Kinyua (2020, printed p. 30) discusses `abusi` (“to be beautiful”), `Na-ka-busi-an` and `Nakabusian` as beauty-related Turkana personal-name forms.
 
-Until that review is complete, public wording should remain: “Turkana-rooted name, chosen by the founder and associated with ‘beautiful’.” Do not claim a fully settled dictionary derivation.
+The evidence supports this statement: “NAKEBUSEN is a founder-selected, Turkana-rooted name associated with beauty. The exact spelling `nakebusen` is attested in contemporary published Ng'aturkana text; historical and academic sources document related forms in Turkana beauty vocabulary and personal naming.”
+
+Do not yet claim that `NAKEBUSEN`, `nakebusyen` and `Nakabusian` are interchangeable spellings or one settled morphological derivation. Kinyua's analysis distinguishes ordinary nominal gender marking from locative gender marking and notes tone distinctions; it is inaccurate to claim that `na-` universally means “feminine singular”. Obtain qualified review of the exact form, tone and segmentation.
+
+The founder's “in honour” explanation remains a separate first-person provenance record. Its exact referent is not supplied here.
 
 ### 6.4 Community authority and knowledge governance
 
@@ -261,7 +267,7 @@ Use observed service frequency, realised transaction values, travel constraints,
 2. Eldoret and Lodwar are distinct social, historical, geographic and economic contexts and must not share untested assumptions.
 3. KNBS 2019 data establishes population baselines, not loc-wearing prevalence or purchasing power.
 4. Eldoret's history includes earlier African occupation and memory, Maasai and Kalenjin histories, colonial settler landholding, railway development and racialised urban planning; the record requires deeper triangulation.
-5. Turkana's tonal language system makes speaker validation essential for definitive brand etymology.
+5. Turkana's tonal language system makes speaker validation essential for definitive brand etymology. The exact written form `nakebusen` is now attested in contemporary Ng'aturkana text; exact morphology, tone and sentence-level gloss remain open.
 6. Local loc-care demand, customer frequency, willingness to pay and serviceable market size remain UNKNOWN.
 7. Public NAKEBUSEN service scope, prices, location and booking rules remain governed by the existing service catalogue and public facts register. This atlas does not change them.
 
@@ -274,11 +280,14 @@ Use observed service frequency, realised transaction values, travel constraints,
 5. City of Eldoret, “History”. https://eldoretcity.uasingishu.go.ke/about-the-city/
 6. County Government of Turkana, *Third County Integrated Development Plan 2023–2027*. https://maarifa.cog.go.ke/sites/default/files/2024-06/TURKANA%20CIDP%202023-2027.pdf
 7. County Government of Turkana, “About Turkana”. https://turkana.go.ke/about-overview/
-8. Ohta, Itaru (1989), *A Classified Vocabulary of the Turkana in Northwestern Kenya*, African Study Monographs, Supplementary Issue 10, pp. 1–104. https://doi.org/10.14989/68350
-9. Dimmendaal, Gerrit J. (1983), *The Turkana Language*, Foris Publications.
-10. University of Cambridge Language Centre, “Turkana”. https://resources.langcen.cam.ac.uk/langt/turkana.html
-11. Oyugi, Johnson O. and Makana, Nicholas (2023), “The Evolution of Eldoret Town up to 1912”, *Journal of Popular Education in Africa*, 6(12), pp. 62–72. https://kenyasocialscienceforum.wordpress.com/wp-content/uploads/2023/02/pdf-oyugi-makana-the-evolution-of-eldoret-town-upto-1912-1.pdf
-12. Kenya Standard Industrial Classification, division 96.02 — Hairdressing and other beauty treatment. https://kesic.labourmarket.go.ke/kesic-classic-segments/
+8. Ohta, Itaru (1989), *A Classified Vocabulary of the Turkana in Northwestern Kenya*, African Study Monographs, Supplementary Issue 10, pp. 1–104. https://doi.org/10.14989/68350. Entries 75-87 and 75-88 record `abus` and `aberu nakebusyen`.
+9. Dimmendaal, Gerrit Jan (1983), *The Turkana Language*, Foris Publications.
+10. African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*, Amana Yunus (author), Simon Ipoo (translator), Natalie Propa (illustrator), Ng'aturkana. https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922. Exact written sequence `apese nakebusen`.
+11. Kinyua, Susan Wanjiku (2020), *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*, MA Research Project, University of Nairobi, printed pp. 23–24 and 30–31. https://erepository.uonbi.ac.ke/bitstream/handle/11295/154361/Kinyua%20S_A%20Morpho-semantic%20Study%20of%20Anthroponymy-%20Turkana%20Personal%20Names.pdf?sequence=1
+12. KNBS (2025), *Statistical Abstract 2025*, Table 3.4, “Wage Employment by Industry, 2020–2024”. https://www.knbs.or.ke/wp-content/uploads/2025/11/2025-Statistical-Abstract.pdf
+13. Gőbel, Nóra et al. (2024), *Digital labour platforms in Kenya: Exploring women’s opportunities and challenges across various sectors*, International Labour Organization. https://www.ilo.org/publications/digital-labour-platforms-kenya-exploring-women%E2%80%99s-opportunities-and
+14. University of Cambridge Language Centre, “Turkana”. https://resources.langcen.cam.ac.uk/langt/turkana.html
+15. Oyugi, Johnson O. and Makana, Nicholas (2023), “The Evolution of Eldoret Town up to 1912”, *Journal of Popular Education in Africa*, 6(12), pp. 62–72. https://kenyasocialscienceforum.wordpress.com/wp-content/uploads/2023/02/pdf-oyugi-makana-the-evolution-of-eldoret-town-upto-1912-1.pdf
 
 ## 17. Change control
 
