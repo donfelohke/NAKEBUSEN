@@ -12,7 +12,7 @@ NAKEBUSEN is the founder-selected name for the enterprise and is connected to Tu
 
 ## Evidence summary
 
-- **Historical:** Ohta (1989) records `abus` (“to be beautiful/pretty”) and `aberu nakebusyen` (“beautiful woman”) in *A Classified Vocabulary of the Turkana in Northwestern Kenya*.
+- **Historical:** Ohta (1989) records `abus` (“to be beautiful/pretty”, entry 75-87) and `aberu nakebusyen` (“beautiful woman”, entry 75-88) in *A Classified Vocabulary of the Turkana in Northwestern Kenya*.
 - **Contemporary written:** African Storybook's 2014 Ng'aturkana story *Ekapolon Kayanja Ka Nakookeng* contains the exact sequence `apese nakebusen`. The credited translator is Simon Ipoo; confirm the precise sentence-level gloss with the translator or fluent speakers.
 - **Academic naming research:** Kinyua (2020, printed p. 30) discusses `abusi` (“to be beautiful”), `Na-ka-busi-an` and `Nakabusian` as beauty-related forms in Turkana personal naming.
 - **Morphology:** Kinyua's discussion of Dimmendaal (1983) distinguishes ordinary nominal gender marking from locative gender marking and notes tone distinctions. Do not state that `na-` universally means feminine singular or segment `nakebusen` without direct analysis.
