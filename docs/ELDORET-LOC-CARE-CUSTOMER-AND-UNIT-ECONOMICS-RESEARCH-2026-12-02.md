@@ -339,7 +339,7 @@ ODPC MSME guidance: https://odpc.go.ke/wp-content/uploads/2025/11/Guidance-Note-
 
 ## 14. Source records
 
-- Existing Eldoret Beauty and Loc-Care Market Audit (2026-11-30): this repository's `docs/ELDORET-BEAUTY-MARKET-AUDIT-2026-11-30.md`.
+- Existing Eldoret Beauty and Loc-Care Market Audit (2026-11-30): this repository's `docs/ELDORET-LOC-CARE-CUSTOMER-AND-MARKET-CONTEXT-2026-11-30.md`.
 - Service Catalogue: `docs/service-catalogue.md`.
 - TAM, MVP & Sales Blueprint: `docs/MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md`.
 - Eldoret Locs Market Scan: `docs/eldoret-locs-market-scan-2026-10.md`.
