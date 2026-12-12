@@ -1,58 +1,48 @@
 # NAKEBUSEN Documentation Index
 
-This index routes contributors and operators to the current business, service, customer, privacy and research records. The approved service catalogue is the source of truth for service names and prices.
+This index routes operators, contributors and reviewers to the current enterprise, service, customer, privacy and research records. The [Service Catalogue](service-catalogue.md) is the authority for public service names, fixed prices and scope.
 
-## Business and customer operations
-- [Naming, meaning and customer communication crosswalk (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-CROSSWALK-2026-12-02.md) — onomastics, lexical semantics, pragmatics and disciplined customer-facing terminology. Related evidence: [Turkana lexical records and NAKEBUSEN naming evidence — Corpus PR #164](https://github.com/donfelohke/feloh-corpus/pull/164).
-- [Service catalogue](service-catalogue.md) — approved public services, fixed prices, scope and enquiry rules.
-- [Fixed public pricing decision · 2 December 2026](PRICE-DECISION-2026-12-02.md) — explicit owner decision superseding earlier starting-price notation.
-- [Customer journey](CUSTOMER-JOURNEY.md) — customer-facing journey and decision points.
-- [Service operations](SERVICE-OPS.md) — operating procedures.
-- [Private beauty extras register](PRIVATE-BEAUTY-EXTRAS-REGISTER-2026-11-30.md) — internal on-demand availability and readiness gates; not a public menu.
-- [Locs operating knowledge](locs-operating-knowledge.md) — loc-care practice notes.
-- [Digital service playbook](digital-service-playbook.md) — discovery, scoping, delivery and handover for WARENA-enabled engagements.
-- [Privacy and operations](privacy-and-operations.md) — customer information and operational safeguards.
-- [Privacy](PRIVACY.md) — privacy policy and handling boundaries.
+## Start here
 
-## Current brand and public copy
-- [Brand platform and messaging](BRAND-PLATFORM-AND-MESSAGING-2026-11-24.md).
-- [Copy application](COPY-APPLICATION-2026-11-24.md).
-- [Campaign and poster playbook](CAMPAIGN-AND-POSTER-PLAYBOOK-2026-11-30.md) — uploaded-reference borrowing matrix, poster copy, visual direction, production formats and publication safeguards.
-- [Orientation](ORIENTATION.md).
-- [UI/UX service journey SOP](ui-ux-service-journey-sop.md).
+- [Repository overview](../README.md) — current identity, Eldoret operating base, approved loc-care offer and customer safeguards.
+- [Current Brand Platform & Messaging (2026-12-12)](BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md) — commercial promise, approved copy, voice, visual direction and publication boundaries.
+- [Campaign & Poster Playbook](CAMPAIGN-AND-POSTER-PLAYBOOK-2026-11-30.md) — campaign design, fixed-price copy hierarchy, asset rights and publication preflight.
+- [Website UX & Publication SOP](ui-ux-service-journey-sop.md) — static-site information hierarchy, accessibility and release acceptance.
+- [NAKEBUSEN Brand Foundation Dossier v1.3](NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) — consolidated identity, linguistic evidence, provenance, market method, service economics and verification register.
+- [Research & Quality Overhaul (2026-12-12)](NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md) — integrated evidence, design, technical, copy, data, information architecture and release specification.
+- [NAKEBUSEN Name Note](NAKEBUSEN-NAME-NOTE.md) — current Turkana evidence and open etymological validation.
+
+## Services and customer operations
+
+- [Service Catalogue](service-catalogue.md) — the three approved public loc-care services, fixed prices and scope.
+- [Fixed Public Pricing Decision (2026-12-02)](PRICE-DECISION-2026-12-02.md) — explicit owner decision.
+- [Customer Journey](CUSTOMER-JOURNEY.md) — discover, enquire, assess, agree, book, deliver, aftercare, return and refer.
+- [Service Operations](SERVICE-OPS.md) — operating procedures.
+- [Locs Operating Knowledge](locs-operating-knowledge.md) — loc-care practice notes and service-quality framework.
+- [Private Beauty Extras Register (2026-11-30)](PRIVATE-BEAUTY-EXTRAS-REGISTER-2026-11-30.md) — internal on-demand enquiries and readiness gates; not a public menu.
+- [Privacy](PRIVACY.md) and [Privacy & Operations](privacy-and-operations.md) — customer-data boundaries and operational safeguards.
 
 ## Loc-care experience and hybrid access research · 12 December 2026
 - [Loc-Care Experience and Hybrid Access Research](NAKEBUSEN-LOC-CARE-EXPERIENCE-AND-HYBRID-ACCESS-RESEARCH-2026-12-12.md) — practitioner-led service with self-service education, human-confirmed enquiry, measured capacity and tightly governed access extensions. Research only; no service, price, booking or payment change.
 
 ## Research and evidence
-- [NAKEBUSEN Brand Foundation Dossier v1.2 (2026-12-09)](NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) — consolidated identity, Turkana language evidence, Lodwar provenance, Eldoret operations, market methodology, service economics, brand standards and verification register. Research baseline; unresolved claims remain explicitly open.
-- [Background Intelligence Atlas (2026-12-09)](BACKGROUND-INTELLIGENCE-ATLAS-2026-12-09.md) — foundational locality, history, language, population, economy, cultural context, personal-care research and evidence programme. RESEARCH / INCOMPLETE.
-- [Locality, language and market intelligence (2026-12-09)](LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — Lodwar origin, Eldoret operations, Turkana naming evidence, local context, population baselines and a validation-led loc-care TAM method; not a completed market-size study.
-- [Eldoret loc-care operations and regulatory verification](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
-- [Eldoret locs market scan](eldoret-locs-market-scan-2026-10.md).
-- [Eldoret loc-care customer and market context](ELDORET-LOC-CARE-CUSTOMER-AND-MARKET-CONTEXT-2026-11-30.md) — preliminary local context and discovery; not a verified census or market-size estimate.
-- [Eldoret loc-care customer and unit-economics research (2026-12-02)](ELDORET-LOC-CARE-CUSTOMER-AND-UNIT-ECONOMICS-RESEARCH-2026-12-02.md) — desk research, public-price benchmark, service costing and fieldwork criteria; customer interviews and field validation remain outstanding.
-- [Market entry, TAM, MVP and sales blueprint](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md).
-- [Similar projects research](similar-projects-research.md).
-- [Knowledge base index](knowledge-base-index.md).
 
-## Current canonical alignment · 27 November 2026
-- [NAKEBUSEN canonical alignment](FELOH-CANONICAL-ALIGNMENT-2026-11-27.md) — GRACE / ROOT, current Eldoret service context, sole transaction boundary and relationship to WARENA, IKAI and GENJE.
-- [FELOH Corpus canonical synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md) — shared identity and evidence authority.
-- [Cooperative, federated computing and embodied interaction](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — wider research context, not an NAKEBUSEN service specification.
+- [Background Intelligence Atlas (2026-12-09)](BACKGROUND-INTELLIGENCE-ATLAS-2026-12-09.md) — locality, history, language, population, economy and cultural context; research incomplete.
+- [Locality, Language & Market Intelligence (2026-12-09)](LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — Lodwar provenance, Eldoret operations, Turkana naming evidence, population context and validation-led TAM method.
+- [Eldoret Loc-Care Customer & Market Context (2026-11-30)](ELDORET-LOC-CARE-CUSTOMER-AND-MARKET-CONTEXT-2026-11-30.md) — preliminary local discovery and fieldwork plan.
+- [Eldoret Loc-Care Customer & Unit Economics Research (2026-12-02)](ELDORET-LOC-CARE-CUSTOMER-AND-UNIT-ECONOMICS-RESEARCH-2026-12-02.md) — service-level measurement, customer discovery and capacity.
+- [Market Entry, TAM, MVP & Sales Blueprint (2026-11-20)](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md) — market sizing discipline and validation gates; not a verified TAM.
+- [Eldoret Operations & Regulatory Verification (2026-11-24)](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
 
-## Governance and maintenance
-- [Ecosystem alignment](ECOSYSTEM-ALIGNMENT-2026-11-24.md).
-- [Repository upgrade plan](REPOSITORY-UPGRADE-PLAN-2026-11-21.md).
-- Root [GOVERNANCE.md](../GOVERNANCE.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [SECURITY.md](../SECURITY.md) and [AGENTS.md](../AGENTS.md).
+## Governance, quality and shared identity
 
-**ONLY NAKEBUSEN TRANSACTS.** Enquiry is not booking. Do not change service facts, prices, payment safeguards or customer-facing claims without explicit owner approval.
+- [Governance](../GOVERNANCE.md), [Contributing](../CONTRIBUTING.md), [Security](../SECURITY.md) and [Agent Instructions](../AGENTS.md).
+- [Quality & Assurance (2026-12-03)](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication and maintenance requirements.
+- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity definitions, cultural provenance and evidence governance.
+- [WARENA](https://github.com/donfelohke/WARENA) — distinct engineering and infrastructure practice; not a second NAKEBUSEN checkout or beauty-service category.
 
-## Portfolio-wide quality standard
-- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
+## Historical records
 
-## Quality and assurance
-- [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
+Older brand and copy documents remain for provenance. The [2024–2026 brand platform](BRAND-PLATFORM-AND-MESSAGING-2026-11-24.md), [copy application](COPY-APPLICATION-2026-11-24.md), [previous orientation](ORIENTATION.md) and [legacy DIGITAL playbook](digital-service-playbook.md) are not current public-copy or service authorities. Use the current brand platform, service catalogue and WARENA repository instead.
 
-## Portfolio technology programme · 6 December 2026
-- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — NAKEBUSEN's pursuit-to-capability mapping and technology boundaries; NAKEBUSEN remains the sole transaction interface.
+**ONLY NAKEBUSEN TRANSACTS.** An enquiry is not a booking. Do not change service facts, fixed prices, payment safeguards or customer-facing claims without explicit owner approval.

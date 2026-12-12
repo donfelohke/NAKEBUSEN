@@ -1,24 +1,42 @@
-# NAKEBUSEN — Name Note
+# NAKEBUSEN — Name, Meaning & Etymology Note
 
-**Status:** RESEARCH pointer · Architecture approved 11 November 2026  
-**Date:** 11 November 2026
+**Document ID:** NB-NAME-2026-12-12  
+**Date:** 12 December 2026  
+**Status:** RESEARCH / DOCUMENTED ASSOCIATION; EXACT MORPHOLOGY OPEN  
+**Shared evidence authority:** FELOH Corpus  
+**Commercial rule:** **ONLY NAKEBUSEN TRANSACTS.**
 
-The canonical exploration of the name NAKEBUSEN (definition, claimed Turkana association, brand discipline, and open questions) is maintained in the FELOH Sovereign Corpus:
+## Founder-selected name
 
-**https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/nakebusen-name-exploration-2026-11.md**
+NAKEBUSEN is the founder-selected name for the enterprise and is connected to Turkana language and the idea of beauty. The founder's first-person Kanamkemer naming account is a separate provenance record; it must not be replaced by an inferred linguistic explanation.
 
-Key points for this repository:
+## Evidence summary
 
-- NAKEBUSEN is the only commercial interface.
-- Current proposition: **Beautiful Roots. Sovereign Systems.**
-- A secondary community source associates the name with the Turkana language meaning “beautiful.” This is retained as a community claim operationalised by the brand; it is not yet verified against a formal linguistic source in the corpus.
-- **Standing distinction:** the founder’s aesthetic interpretation of the name is not linguistic or morphological evidence.
-- Brand interpretation remains distinct from verified historical or linguistic etymology (see also the Before Africa naming note in this repository).
+- **Historical:** Ohta (1989) records `abus` (“to be beautiful/pretty”, entry 75-87) and `aberu nakebusyen` (“beautiful woman”, entry 75-88) in *A Classified Vocabulary of the Turkana in Northwestern Kenya*.
+- **Contemporary written:** African Storybook's 2014 Ng'aturkana story *Ekapolon Kayanja Ka Nakookeng* contains the exact sequence `apese nakebusen`. The credited translator is Simon Ipoo; confirm the precise sentence-level gloss with the translator or fluent speakers.
+- **Academic naming research:** Kinyua (2020, printed p. 30) discusses `abusi` (“to be beautiful”), `Na-ka-busi-an` and `Nakabusian` as beauty-related forms in Turkana personal naming.
+- **Morphology:** Kinyua's discussion of Dimmendaal (1983) distinguishes ordinary nominal gender marking from locative gender marking and notes tone distinctions. Do not state that `na-` universally means feminine singular or segment `nakebusen` without direct analysis.
 
-**Documentation architecture (approved 11 November 2026):**
-- `feloh-corpus` holds the authoritative analysis and evidence status.
-- This repository holds only a concise pointer to that record.
+## Defensible current statement
 
-**Recommended next research milestone:** primary-source or community-verified Turkana pronunciation and lexical analysis, with speaker attribution and permission to document it.
+> NAKEBUSEN is a founder-selected, Turkana-rooted name associated with beauty. The exact spelling `nakebusen` is attested in contemporary published Ng'aturkana text; historical and academic sources document related forms in Turkana beauty vocabulary and personal naming.
 
-Commercial services, prices and booking conditions continue to be governed by the current service catalogue. This note does not alter them.
+The evidence does not yet prove that `NAKEBUSEN`, `nakebusyen` and `Nakabusian` are interchangeable spellings or one settled morphological derivation. Pronunciation, tone, exact gloss, regional variation and the relationship among the forms remain open research questions.
+
+## Primary references
+
+1. Ohta, Itaru (1989), *A Classified Vocabulary of the Turkana in Northwestern Kenya*, African Study Monographs, Supplementary Issue 10, pp. 1–104. [Kyoto University repository](https://doi.org/10.14989/68350) · [PDF](https://repository.kulib.kyoto-u.ac.jp/bitstream/2433/68350/1/ASM_S_10_1.pdf).
+2. African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*, Amana Yunus (author), Simon Ipoo (translator), Natalie Propa (illustrator), Ng'aturkana. [Story](https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922) · [download](https://www.africanstorybook.org/read/downloadbooklet.php?a=1&d=0&id=12922&layout=booklet).
+3. Kinyua, Susan Wanjiku (2020), *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*, MA Research Project, University of Nairobi, especially printed pp. 23–24 and 30–31. [University repository PDF](https://erepository.uonbi.ac.ke/bitstream/handle/11295/154361/Kinyua%20S_A%20Morpho-semantic%20Study%20of%20Anthroponymy-%20Turkana%20Personal%20Names.pdf?sequence=1).
+4. Dimmendaal, Gerrit Jan (1983), *The Turkana Language*, Foris Publications.
+
+## Open validation
+
+- Confirm the story's sentence-level gloss with the credited translator or a qualified Turkana language specialist.
+- Obtain consented pronunciation and interpretation checks from fluent speakers, including Lodwar usage.
+- Obtain qualified review of morphology, tone and orthographic variation.
+- Record the founder's naming account separately and only in the founder's approved words.
+
+The canonical shared analysis and evidence history belong in the FELOH Corpus. This repository keeps the concise enterprise-facing note and links to the [integrated NAKEBUSEN Brand Foundation Dossier](NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) and [Research & Quality Overhaul](NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md).
+
+Commercial services, prices and booking conditions remain governed by the current service catalogue. This note changes none of them.

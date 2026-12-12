@@ -1,17 +1,20 @@
-# NAKEBUSEN — LOCS · ELDORET, KENYA
+# NAKEBUSEN
 
-**NAKEBUSEN · Powered by WARENA**  
-**GRACE · NAKEBUSEN**  
-**Beautiful Roots. Sovereign Systems.**
+**NAKEBUSEN · LOCS · ELDORET, KENYA**  
+**Beautiful Roots. Considered Loc Care.**  
+**NAKEBUSEN · WARENA POWERED**
 
-NAKEBUSEN is a focused loc-care enterprise. Its current operations are in Eldoret Town, Uasin Gishu County, Kenya. The business began in Kanamkemer, Lodwar, Turkana County; that is its origin and provenance, not its current operating base.
+NAKEBUSEN is a specialist, focused loc-care enterprise. Its cultural and business provenance begins in Kanamkemer, Lodwar, Turkana County; its sole current commercial operating base is Eldoret Town, Uasin Gishu County, Kenya. Lodwar is provenance, not a current branch.
 
 **Founder & loctician:** Don Feloh · [@donfelohke](https://github.com/donfelohke)  
+**Values:** Dignity · Craft · Clarity · Consistency · Integrity  
 **Enquiries:** [+254 719 635 415 on WhatsApp](https://wa.me/254719635415) · [mela9ine@proton.me](mailto:mela9ine@proton.me)  
 **Location:** Eldoret Town · Uasin Gishu County · Kenya  
 [Owner-supplied location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) — orientation only; confirm the exact meeting point and shop entrance directly.
 
 **ONLY NAKEBUSEN TRANSACTS.**
+
+NAKEBUSEN's commercial promise is **Beautiful Roots. Considered Loc Care.** WARENA is a distinct engineering and infrastructure practice, not a second checkout or a general technology-services marketplace.
 
 ## Loc-care services
 
@@ -23,7 +26,7 @@ NAKEBUSEN is a focused loc-care enterprise. Its current operations are in Eldore
 
 Artificial Locs Installation includes materials and mid-back length. Any work outside the agreed scope is discussed first and proceeds only with customer approval. The listed prices apply to their stated service scopes.
 
-Braiding is available on demand by private enquiry; it is not a headline service on this page. Other services are not implied by this public catalogue.
+Braiding and nail care remain private/on-demand enquiries; they are not public headline offers or public prices. Facials and general hair care require separate readiness and suitability checks and are not public menu items. Shaving is not offered.
 
 **An enquiry is not a booking.** Availability, appointment timing, suitability and final scope are confirmed directly with NAKEBUSEN. No appointment is confirmed by submitting an enquiry or viewing this page.
 
@@ -38,6 +41,9 @@ Braiding is available on demand by private enquiry; it is not a headline service
 ## Start here
 
 - [Service catalogue](docs/service-catalogue.md) — controlling record for approved public services, prices and scope.
+- [Current Brand Platform](docs/BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md) — commercial promise, approved copy and visual direction.
+- [Brand Foundation Dossier](docs/NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) — identity and evidence baseline.
+- [Research & Quality Overhaul](docs/NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md) — technical, design, data and research specification.
 - [Customer journey](docs/CUSTOMER-JOURNEY.md) — enquiry, suitability and agreement flow.
 - [Service operations](docs/SERVICE-OPS.md).
 - [Locs operating knowledge](docs/locs-operating-knowledge.md).
@@ -51,5 +57,4 @@ NAKEBUSEN owns its loc-care customer relationship, service scope and transaction
 
 ---
 
-**GRACE · NAKEBUSEN**  
-**NAKEBUSEN · Powered by WARENA**
+**NAKEBUSEN · WARENA POWERED**
