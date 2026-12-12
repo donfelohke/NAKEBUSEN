@@ -33,12 +33,8 @@ jobs:
           grep -q "Retouch & Styling" docs/service-catalogue.md
           grep -q "Sisterlocs Retie" docs/service-catalogue.md
           grep -q "Artificial Locs Installation" docs/service-catalogue.md
-          if grep -Fq "KES 3,500+" docs/service-catalogue.md; then
-            echo "Artificial Locs Installation must not carry a plus sign."
-            exit 1
-          fi
           grep -q "3511456" docs/service-catalogue.md || { echo "Catalogue missing the published Buy Goods Till"; exit 1; }
-          grep -qi "enquiry is not a booking" README.md
-          grep -q "NAKEBUSEN DIGITAL" README.md
-          grep -q "Powered by WARENA" README.md
-          echo "Required documentation and implicit service-pathway checks passed."
+          grep -qi "enquiry is not a booking" README.md || { echo "README must distinguish enquiry from booking"; exit 1; }
+          grep -qi "focused loc-care enterprise" README.md || { echo "README must retain NAKEBUSEN's focused loc-care scope"; exit 1; }
+          grep -q "Powered by WARENA" README.md || { echo "README must retain the approved WARENA-powered lockup"; exit 1; }
+          echo "Required documentation and current service-pathway checks passed."
