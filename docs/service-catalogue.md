@@ -37,7 +37,7 @@ See the [DIGITAL service playbook](digital-service-playbook.md). Candidate famil
 
 ## Payment handling and verification
 
-This repository does **not** publish a verified M-PESA till, paybill, account number or merchant identifier. Do not copy or reuse payment identifiers from older drafts, screenshots or unverified messages. Confirm any payment instructions directly with NAKEBUSEN through its established contact channel, then verify the recipient and amount displayed by M-PESA before authorising payment.
+This repository does not publish a verified M-PESA till, paybill, account number or merchant identifier. Do not copy or reuse payment identifiers from older drafts, screenshots or unverified messages. Confirm any payment instructions directly with NAKEBUSEN through its established contact channel, then verify the recipient and amount displayed by M-PESA before authorising payment.
 
 - Never request or share an M-PESA PIN or one-time code.
 - An enquiry is not a booking or payment request.
