@@ -22,6 +22,7 @@ This index routes contributors and operators to the current business, service, c
 - [UI/UX service journey SOP](ui-ux-service-journey-sop.md).
 
 ## Research and evidence
+- [NAKEBUSEN Brand Foundation Dossier v1.2 (2026-12-09)](NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) — consolidated identity, Turkana language evidence, Lodwar provenance, Eldoret operations, market methodology, service economics, brand standards and verification register. Research baseline; unresolved claims remain explicitly open.
 - [Background Intelligence Atlas (2026-12-09)](BACKGROUND-INTELLIGENCE-ATLAS-2026-12-09.md) — foundational locality, history, language, population, economy, cultural context, personal-care research and evidence programme. RESEARCH / INCOMPLETE.
 - [Locality, language and market intelligence (2026-12-09)](LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — Lodwar origin, Eldoret operations, Turkana naming evidence, local context, population baselines and a validation-led loc-care TAM method; not a completed market-size study.
 - [Eldoret loc-care operations and regulatory verification](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
