@@ -1,6 +1,6 @@
 # NAKEBUSEN — LOCS · ELDORET, KENYA
 
-**NAKEBUSEN · WARENA POWERED**  
+**NAKEBUSEN · Powered by WARENA**  
 **GRACE · NAKEBUSEN**  
 **Beautiful Roots. Sovereign Systems.**
 
@@ -52,4 +52,4 @@ NAKEBUSEN owns its loc-care customer relationship, service scope and transaction
 ---
 
 **GRACE · NAKEBUSEN**  
-**NAKEBUSEN · WARENA POWERED**
+**NAKEBUSEN · Powered by WARENA**
