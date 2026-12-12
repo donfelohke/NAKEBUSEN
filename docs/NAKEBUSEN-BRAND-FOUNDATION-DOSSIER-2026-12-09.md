@@ -1,9 +1,9 @@
 # NAKEBUSEN Brand Foundation Dossier
 
 **Document ID:** NAKEBUSEN-BFD-1.2  
-**Version:** 1.2  
-**Date:** 9 December 2026  
-**Status:** RESEARCH / EVIDENCE-VERIFIED WORKING BASELINE  
+**Version:** 1.3  
+**Date:** 12 December 2026  
+**Status:** RESEARCH / EVIDENCE-REVIEWED WORKING BASELINE  
 **Commercial authority:** `docs/service-catalogue.md`  
 **Public-facts authority:** the current owner-approved facts in this repository  
 **Cultural origin:** Kanamkemer, Lodwar, Turkana County, Kenya  
@@ -14,9 +14,11 @@
 
 ## 1. Executive position
 
+**Version 1.3 change note (12 December 2026):** This revision incorporates a verified contemporary Ng'aturkana occurrence of the exact form `nakebusen`, Kinyua's 2020 anthroponymy analysis, a more careful account of Turkana gender/locative morphology, corrected KNBS/ILO denominators, the current commercial promise and tighter technical/visual controls. See [Research & Quality Overhaul](NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md) for the integrated specification.
+
 NAKEBUSEN is a culturally rooted loc-care enterprise. Its business history begins in Kanamkemer, Lodwar, Turkana County; its current and sole commercial operating base is Eldoret Town, Uasin Gishu County.
 
-Its public proposition is deliberately focused on loc care, clear service terms, considered workmanship and respectful customer care. The public service catalogue contains three fixed-price loc-care services. Private/on-demand extras are not public headline offers.
+Its public proposition is **Beautiful Roots. Considered Loc Care.** It is deliberately focused on loc care, clear service terms, considered workmanship and respectful customer care. The public service catalogue contains three fixed-price loc-care services. Private/on-demand extras are not public headline offers.
 
 **ONLY NAKEBUSEN TRANSACTS.** WARENA provides distinct technical capability and infrastructure support. It is not a second checkout, replacement business identity or reason to blur NAKEBUSEN's customer-facing responsibilities.
 
@@ -42,35 +44,31 @@ A source can document a statement without proving every interpretation drawn fro
 
 ### 3.2 Historical and contemporary written evidence
 
-**DOCUMENTED — historical:** Itaru Ohta, *A Classified Vocabulary of the Turkana in Northwestern Kenya* (1989), records beauty-related lexical material including `abus` and the phrase `aberu nakebusyen`, glossed in the vocabulary as “beautiful woman”. The source reflects fieldwork conducted in the Kakuma area during 1982–1989. Preserve the source spelling and historical context; do not silently normalise it.
+**DOCUMENTED — historical:** Itaru Ohta, *A Classified Vocabulary of the Turkana in Northwestern Kenya* (1989), records `abus` (“to be beautiful/pretty”) and the phrase `aberu nakebusyen` (“beautiful woman”). Preserve the source's historical spelling and phrase context. The work's field research was conducted around Kakuma between July 1982 and January 1989. [Kyoto University repository record and PDF](https://doi.org/10.14989/68350).
 
-Source: [Ohta (1989), PDF](https://jambo.africa.kyoto-u.ac.jp/kiroku/asm_suppl/abstracts/pdf/ASM%20%20Sup.10/Itaru%20OHTA.pdf).
+**DOCUMENTED — contemporary written form:** The African Storybook Ng'aturkana story *Ekapolon Kayanja Ka Nakookeng* (2014), authored by Amana Yunus and translated by Simon Ipoo, contains the exact written sequence `apese nakebusen`. [Story edition](https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922) · [downloadable booklet](https://www.africanstorybook.org/read/downloadbooklet.php?a=1&d=0&id=12922&layout=booklet). This confirms that `nakebusen` occurs in published contemporary Ng'aturkana text. The credited translator is the first attribution route for confirming the exact sentence-level English gloss.
 
-**DOCUMENTED — contemporary written attestation:** Published Ng'aturkana literacy material on African Storybook includes the spelling `nakebusen` in two texts:
+**DOCUMENTED — academic anthroponymy:** Susan Wanjiku Kinyua's 2020 University of Nairobi MA research project, *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*, discusses `abusi` as an infinitive meaning “to be beautiful” and analyses `Na-ka-busi-an` as a beauty-related personal-name form (printed p. 30, example 14(c)). It also discusses `Nakabusian` as a name associated with beauty (printed p. 30). [University of Nairobi repository PDF](https://erepository.uonbi.ac.ke/bitstream/handle/11295/154361/Kinyua%20S_A%20Morpho-semantic%20Study%20of%20Anthroponymy-%20Turkana%20Personal%20Names.pdf?sequence=1).
 
-- [Apese Nape Ayeni Akoko](https://www.africanstorybook.org/newviewer/index.php?id=20371&bt=1&dual=false)
-- [Aite Na Ayakar Amwara Apei](https://www.africanstorybook.org/newviewer/index.php?id=12950&bt=3&dual=false)
-
-These pages establish occurrence of the written form in published material. The exact sentence-level English glosses used in earlier working notes remain **working interpretations** until checked with a qualified translator or contemporary speakers.
+**DOCUMENTED — reference grammar:** Gerrit Jan Dimmendaal's *The Turkana Language* (1983) is the foundational reference for nominal gender, locative gender, tone and inflection. Kinyua (2020, printed pp. 23–24, 30) discusses and applies relevant parts of this grammar. Do not infer the morphology of `nakebusen` from a general prefix description alone.
 
 ### 3.3 Linguistic conclusion and limits
 
-The evidence supports this careful statement:
+The evidence supports a stronger statement than an unverified community association: the exact written sequence `nakebusen` occurs in a contemporary published Ng'aturkana story, while Ohta (1989) and Kinyua (2020) independently document related Turkana beauty vocabulary and naming forms.
 
-> NAKEBUSEN is a founder-selected name connected to Turkana language. The spelling `nakebusen` occurs in contemporary published Ng'aturkana literacy material, while an earlier Turkana vocabulary records the related form `nakebusyen`.
+**Current defensible statement:**
 
-The available evidence does **not yet** settle:
-- the exact grammatical segmentation of the full form;
-- whether spelling differences reflect dialect, orthography, historical change or another distinction;
-- pronunciation in Lodwar and Eldoret speech communities;
-- the precise intended English gloss in each contemporary text;
-- whether the brand's spelling is an exact lexical form or a deliberate brand adaptation.
+> NAKEBUSEN is a founder-selected, Turkana-rooted name associated with beauty. The exact spelling `nakebusen` is attested in contemporary published Ng'aturkana text; historical and academic sources document related forms in Turkana beauty vocabulary and personal naming.
 
-Do not claim a complete morphological derivation from a prefix note alone. A study discussing feminine and locative marking is not, without a direct analysis, proof of the segmentation of this particular word.
+The available evidence does not yet establish that `NAKEBUSEN`, `nakebusyen` and `Nakabusian` are interchangeable spellings or one fully established morphological derivation. The contemporary story confirms occurrence of the exact spelling; the historical and academic sources establish related lexical/name forms. The exact derivational relationship, tone and pronunciation remain open.
+
+**Morphology warning:** Kinyua (2020), drawing on Dimmendaal (1983), distinguishes ordinary nominal gender marking from locative gender marking. In the thesis's summary, ordinary nominal feminine singular marking is `a-`, while feminine plural is `na-`; locative feminine marking is tone-sensitive (`nà-` singular versus `na-` plural in the cited analysis). Kinyua separately analyses `Na-ka-busi-an` as a personal-name form. It is inaccurate to claim that `na-` universally means “feminine singular”. The function depends on construction, tone and the exact word.
 
 ### 3.4 Field validation
 
-**PROPOSED:** obtain consented pronunciation and interpretation checks from 3–5 contemporary Turkana speakers, including speakers familiar with Lodwar usage. Record speaker's preferred spelling, pronunciation, dialect/community context, gloss, confidence and any disagreement. Seek qualified linguistic review for morphology. Do not present a small convenience sample as representative of all Turkana speakers.
+**PROPOSED:** ask the credited translator Simon Ipoo, where contact is possible, to confirm the sentence-level gloss in *Ekapolon Kayanja Ka Nakookeng*. Obtain consented checks from 3–5 fluent Turkana speakers, including speakers familiar with Lodwar usage, for `nakebusen`, `nakebusyen`, `Nakabusian` and `abusi`. Record pronunciation, tone, preferred orthography, dialect/community context, gloss, confidence and disagreement. Obtain qualified linguistic review against Dimmendaal (1983) and Kinyua (2020). A small convenience sample is qualitative validation, not consensus across all Turkana speakers.
+
+Record the founder's Kanamkemer naming account separately as first-person provenance. Do not infer the honouree or dedication if the founder has not specified it. Obtain permission before recording, quoting or publishing testimony.
 
 ## 4. Place, history and operating locality
 
@@ -104,11 +102,11 @@ The two published KNBS tables encountered during research contain small discrepa
 
 ### 5.1 Macroeconomic context
 
-KNBS Gross County Product 2025 reports 2024 current-price county output of approximately KES 382.738 billion for Uasin Gishu and KES 178.441 billion for Turkana. Gross County Product measures economic production; it is not household disposable income, personal-care spending or loc-care demand.
+KNBS, *Statistical Abstract 2025*, Table 3.4, reports **3,159 wage employees** nationally in “Hairdressing and other beauty treatment” for 2024, compared with 2,512 in 2020. This is a formal wage-employment series; it is not a count of all self-employed, informal, home-based or loc-care workers.
 
-KNBS employment statistics report 3,159 formal wage employees nationally in “hairdressing and other beauty treatment” in 2024, compared with 2,512 in 2020. This is a formal wage-employment series, not a complete count of self-employed, informal or home-based workers.
+The ILO's 2024 *Digital labour platforms in Kenya: Exploring women's opportunities and challenges across various sectors* reports a survey of 79 beauty workers: 54 platform workers and 25 traditional-sector workers, from the ILO–Thunderbird Africa survey (2022–23). The report documents unpaid work such as searching for work and self-promotion, as well as travel and other costs. It is useful for identifying hidden labour in service economics; it is not an Eldoret-specific or statistically representative loc-care market study.
 
-The ILO's 2024 exploratory study of Kenyan beauty workers sampled 79 workers (54 platform workers and 25 traditional-sector workers). Its findings are useful for identifying hidden labour such as client acquisition, administration, travel and unpaid time. The sample is not a representative Eldoret study.
+Sources: [KNBS Statistical Abstract 2025](https://www.knbs.or.ke/wp-content/uploads/2025/11/2025-Statistical-Abstract.pdf); [ILO report](https://www.ilo.org/publications/digital-labour-platforms-kenya-exploring-women%E2%80%99s-opportunities-and).
 
 ### 5.2 Market-size status
 
@@ -208,11 +206,11 @@ The first 15–20 completed appointments are a useful initial operational sample
 **ROOTED IN LODWAR · OPERATING IN ELDORET**  
 **NAKEBUSEN · WARENA POWERED**
 
-The wider identity frame remains **GRACE · GRIT · GLORY**. NAKEBUSEN expresses GRACE through care, craft, dignity and service.
+The wider FELOH identity frame remains **GRACE · GRIT · GLORY**. NAKEBUSEN expresses GRACE through care, craft, dignity and service. “Beautiful Roots. Sovereign Systems.” may remain a wider ecosystem expression, but it must not displace the more precise loc-care promise in NAKEBUSEN's commercial copy.
 
 ### 8.2 Positioning statement
 
-> NAKEBUSEN is a Turkana-rooted loc-care enterprise, originating in Kanamkemer, Lodwar and operating in Eldoret, Kenya. It provides focused loc maintenance, retie and installation services through clear published prices, agreed service scope and respectful customer care.
+> NAKEBUSEN is a Turkana-rooted loc-care enterprise, originating in Kanamkemer, Lodwar and operating in Eldoret, Kenya. It provides focused loc maintenance, retie and installation services through clear fixed prices, agreed service scope and respectful customer care.
 
 ### 8.3 Voice and proof
 
@@ -235,37 +233,31 @@ Avoid unsupported claims of certification, medical/scalp-health outcomes, guaran
 - AMOLED black / charcoal foundation.
 - Forest green anchor.
 - Warm ivory typography.
-- Clay and muted ochre as restrained accents.
+- Clay as a restrained secondary tone.
+- Muted ochre as a small highlight.
 - Cormorant Garamond for editorial headings.
 - Inter for body copy and navigation.
 - JetBrains Mono for prices, labels and technical metadata.
 
-Use authentic, consented photography. Do not over-filter loc texture or imply a result that was not delivered. Customer consent for service, photography, publication and research must be treated as separate permissions.
+Typography is a design specification, not permission to add remote font dependencies. Prefer appropriately licensed local assets or system fallbacks. Keep the site static and avoid CDNs, trackers and unnecessary scripts.
+
+Use authentic, unfiltered work photography with explicit consent. Do not over-filter loc texture, imply results that were not delivered, use beauty scoring or infer health conditions. Service consent, photography consent, publication consent and research consent are separate permissions.
 
 ### 9.2 Public website
 
-The public site remains a lightweight, one-page static experience. Preserve the established constraints:
-- no application framework;
-- no analytics or tracking;
-- no remote font/CDN dependency;
-- no unnecessary JavaScript runtime;
-- English and Kiswahili content parity;
-- mobile-first responsive layout;
-- clear service, contact and location information;
-- no public IKAI presentation;
-- no unimplemented booking, checkout or payment automation.
+The public site remains a lightweight, one-page static experience: no framework, no analytics/tracking, no remote fonts/CDN, no unnecessary runtime JavaScript, English/Kiswahili parity, mobile-first layout and a clear **ENQUIRE ON WHATSAPP** CTA. The page is a publication surface, not a booking system or commercial source of truth.
 
-Suggested page order: identity/hero → services and fixed prices → genuine work → service approach → Eldoret location → WhatsApp/contact → footer.
+Suggested order: identity and loc-care promise → three services and fixed prices → authentic consented work → service approach/scope → Eldoret location and verified arrival cue → WhatsApp enquiry → contact/footer.
 
-The site is a publication surface, not the commercial source of truth. The service catalogue and public-facts register govern its claims.
+Do not add QR codes, public IKAI presentation, checkout, booking automation, payment API or claims of live availability. An enquiry is not a booking. Google Business Profile pin and exact premises entrance remain pending verification.
 
 ## 10. Intellectual property and legal verification
 
-Nice Class 44 is the starting classification for hairdressing and beauty-care services. Confirm the exact service specification against the current KIPI filing requirements.
+Nice Class 44 is the starting classification for hairdressing and hygienic/beauty-care services. The WIPO Nice Classification 13th edition (2026) places non-medicated cosmetics and toiletry preparations in Class 3. If NAKEBUSEN later introduces own-brand products or retail activity, the relevant class scope may extend beyond Class 44; confirm the actual goods/services specification with KIPI or qualified trademark counsel.
 
-**Trademark clearance: OPEN.** A general web search does not establish register availability. Search exact, phonetic and relevant spelling variants through the official KIPI register; archive dated results; confirm the correct applicant and ownership before filing. Do not use the registered mark symbol before registration.
+A public web search showing no obvious collision is not formal clearance. Search the official KIPI register for exact and phonetic variants, archive dated results and confirm the applicant, mark representation and goods/services before filing. Do not use ® before registration. This dossier is not legal advice or trademark clearance.
 
-This dossier does not certify licensing, county permits, public-health compliance, professional accreditation, tax status or trademark rights. Those require their own current official sources and, where necessary, qualified advice.
+Sources: [KIPI trade mark guidance](https://www.kipi.go.ke/node/223); [KIPI FAQs](https://kipi.go.ke/faqs); [WIPO Nice Class 44](https://nclpub.wipo.int/esen/pdf-download.pdf?dateInForce=20260101&lang=en&tab=class_headings#page=45); [WIPO Nice Class 3](https://nclpub.wipo.int/esen/pdf-download.pdf?classNumber=3&dateInForce=20260101&lang=en&tab=&viewMode=flat).
 
 ## 11. Customer privacy and consent
 
@@ -301,15 +293,15 @@ Do not collect sensitive personal information unless genuinely necessary and law
 
 ## 13. Source register
 
-1. Ohta, Itaru (1989), *A Classified Vocabulary of the Turkana in Northwestern Kenya*, African Study Monographs Supplementary Issue 10. [Source PDF](https://jambo.africa.kyoto-u.ac.jp/kiroku/asm_suppl/abstracts/pdf/ASM%20%20Sup.10/Itaru%20OHTA.pdf). Historical lexical evidence; spelling and fieldwork context preserved.
-2. African Storybook, [Apese Nape Ayeni Akoko](https://www.africanstorybook.org/newviewer/index.php?id=20371&bt=1&dual=false). Contemporary Ng'aturkana written attestation; exact gloss requires translation validation.
-3. African Storybook, [Aite Na Ayakar Amwara Apei](https://www.africanstorybook.org/newviewer/index.php?id=12950&bt=3&dual=false). Contemporary Ng'aturkana written attestation; exact gloss requires translation validation.
-4. KNBS, *2019 Kenya Population and Housing Census* and *Analytical Report on Urbanisation*. Population baseline only; use exact table and preserve discrepancies.
-5. KNBS, *Gross County Product 2025*. 2024 county output at current prices; not a direct measure of customer expenditure.
-6. KNBS, *Statistical Abstract 2025*. Formal wage-employment series; not a complete informal/self-employment count.
-7. ILO (2024), exploratory study of digital labour and beauty workers in Kenya. Small non-representative sample; use for work-organisation questions, not local demand estimates.
-8. WIPO, *Nice Classification*, 13th edition, 2026. Classification reference only; not trademark clearance.
-9. Kenya Industrial Property Institute (KIPI), official trade mark guidance and filing portal. Current official procedure must be checked at filing time.
+1. Ohta, Itaru (1989), *A Classified Vocabulary of the Turkana in Northwestern Kenya*, *African Study Monographs*, Supplementary Issue 10, pp. 1–104. Kyoto University repository: https://doi.org/10.14989/68350 ; PDF: https://repository.kulib.kyoto-u.ac.jp/bitstream/2433/68350/1/ASM_S_10_1.pdf. Historical lexical evidence; preserve original spelling and phrase context.
+2. African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng*. Author: Amana Yunus; translation: Simon Ipoo; illustration: Natalie Propa; language: Ng'aturkana; level: Longer paragraphs. https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922. The exact sequence `apese nakebusen` occurs in the text. Confirm exact sentence-level gloss with the credited translator or competent speakers. The story edition credits Creative Commons Attribution 4.0.
+3. Kinyua, Susan Wanjiku (2020), *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*, MA Research Project, Department of Linguistics and Languages, University of Nairobi. https://erepository.uonbi.ac.ke/bitstream/handle/11295/154361/Kinyua%20S_A%20Morpho-semantic%20Study%20of%20Anthroponymy-%20Turkana%20Personal%20Names.pdf?sequence=1. Relevant printed pp. 23–24 and 30–31.
+4. Dimmendaal, Gerrit Jan (1983), *The Turkana Language*, Foris Publications. Reference grammar for nominal gender, locative gender, tone and inflection.
+5. KNBS (2025), *Statistical Abstract 2025*, Table 3.4, “Wage Employment by Industry, 2020–2024”. https://www.knbs.or.ke/wp-content/uploads/2025/11/2025-Statistical-Abstract.pdf. The 2024 figure is 3,159 in the national formal wage-employment category “Hairdressing and other beauty treatment”.
+6. Gőbel, Nóra et al. (2024), *Digital labour platforms in Kenya: Exploring women’s opportunities and challenges across various sectors*, International Labour Organization. https://www.ilo.org/publications/digital-labour-platforms-kenya-exploring-women%E2%80%99s-opportunities-and. Beauty-worker sample: 54 platform and 25 traditional-sector respondents from the ILO–Thunderbird Africa survey (2022–23); exploratory context, not an Eldoret loc-care sample.
+7. Kenya Industrial Property Institute, “Trade Marks”. https://www.kipi.go.ke/node/223.
+8. Kenya Industrial Property Institute, “FAQs”. https://kipi.go.ke/faqs.
+9. World Intellectual Property Organization (2026), *Nice Classification, 13th Edition, Version 2026*, Class 3 and Class 44. https://nclpub.wipo.int/esen/pdf-download.pdf?dateInForce=20260101&lang=en&tab=class_headings.
 
 ## 14. Decision and change control
 
