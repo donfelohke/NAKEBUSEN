@@ -1,3 +1,5 @@
+ > **SUPERSEDED 12 DECEMBER 2026:** This is a historical brand narrative. Its broad LOCS/DIGITAL proposition, starting-price language and older public-copy rules are not current. Use [Current Brand Platform & Messaging](BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md), [Service Catalogue](service-catalogue.md) and [Research & Quality Overhaul](NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md) for current decisions.
+
 # NAKEBUSEN — Brand Platform and Messaging
 
 **Status:** Working enterprise narrative aligned to the proposed FELOH Corpus Brand Constitution v1.0.  
