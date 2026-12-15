@@ -5,6 +5,7 @@ This index routes operators, contributors and reviewers to the current enterpris
 ## Start here
 
 - [Repository overview](../README.md) — current identity, Eldoret operating base, approved loc-care offer and customer safeguards.
+- [Brand Standards & Operating Manual (2026-12-16)](NAKEBUSEN-BRAND-STANDARDS-AND-OPERATING-MANUAL-2026-12-16.md) — master application standard for identity, architecture, provenance, services, customer experience, voice, visual identity, channels, evidence, IP, quality and change control.
 - [Current Brand Platform & Messaging (2026-12-12)](BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md) — commercial promise, approved copy, voice, visual direction and publication boundaries.
 - [Campaign & Poster Playbook](CAMPAIGN-AND-POSTER-PLAYBOOK-2026-11-30.md) — campaign design, fixed-price copy hierarchy, asset rights and publication preflight.
 - [Website UX & Publication SOP](ui-ux-service-journey-sop.md) — static-site information hierarchy, accessibility and release acceptance.
