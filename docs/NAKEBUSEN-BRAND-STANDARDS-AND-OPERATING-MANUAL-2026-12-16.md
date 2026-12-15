@@ -284,9 +284,17 @@ The brand should sound like a competent practitioner who explains the work clear
 
 > NAKEBUSEN is a specialist loc-care enterprise in Eldoret, Kenya. Beautiful Roots. Considered Loc Care.
 
-**Primary headline**
+**Primary brand promise**
 
 > Beautiful Roots. Considered Loc Care.
+
+**Website hero expression (channel-specific, subordinate to the promise)**
+
+> Beautiful Roots.
+>
+> Considered loc care, rooted in skill, individuality and respect.
+
+The shorter hero headline is a layout expression, not a replacement or amendment of the canonical brand promise. Keep the complete promise in brand-level descriptions, campaign context and metadata where appropriate.
 
 **Descriptor**
 
@@ -342,6 +350,19 @@ Visual identity should express considered craft, dignity, cultural depth and cla
 | Main light | Warm ivory | `#E9E4D8` | Text and light surfaces |
 | Secondary | Clay | `#A66F4E` | Limited accent |
 | Highlight | Muted ochre | `#B8A17B` | Small highlights, never excessive |
+
+The five values above are the **only canonical brand colours**. Website and campaign files may use transparency, borders and tonal overlays derived from these values, but must not introduce competing accent colours. The website implementation uses charcoal as its base, forest for selected surfaces, warm ivory for primary text and controls, and clay/ochre as restrained accents. Do not place clay or ochre text on forest: those pairings do not meet WCAG AA for normal text. Use warm ivory on forest; reserve clay and ochre text for charcoal or sufficiently dark derived surfaces. Verify every new foreground/background pairing before release.
+
+**Reference contrast ratios (sRGB, WCAG formula):**
+
+| Foreground | Background | Contrast | Use |
+|---|---|---:|---|
+| Warm ivory `#E9E4D8` | Charcoal `#171A18` | 13.82:1 | Primary text; AAA |
+| Warm ivory `#E9E4D8` | Forest `#284638` | 8.18:1 | Primary text on forest; AAA |
+| Muted ochre `#B8A17B` | Charcoal `#171A18` | 7.03:1 | Accent text; AAA |
+| Clay `#A66F4E` | Charcoal `#171A18` | 4.18:1 | Large text/decorative accent only; not normal text |
+| Muted ochre `#B8A17B` | Forest `#284638` | 4.16:1 | Fails AA normal text; avoid for text |
+| Clay `#A66F4E` | Forest `#284638` | 2.47:1 | Fails AA; do not use for text |
 
 Use contrast deliberately. Colour values are design tokens, not permission to place low-contrast text. Verify WCAG contrast for each actual foreground/background pairing.
 
