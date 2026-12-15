@@ -395,7 +395,7 @@ Do not redraw, stretch, distort, add effects to or create unofficial variants of
 
 ### 8.6 Avoid visual clichés
 
-No generic crowns, diamonds, pearl clip-art, excessive gold gradients, glossy luxury effects, Rasta palette shorthand or beauty-ranking motifs. The Black Pearl is an editorial idea, not an instruction to decorate every asset with pearls.
+No generic crowns, diamonds, pearl clip-art, excessive gold gradients, glossy luxury effects, Rasta palette shorthand, neon-green terminal styling or beauty-ranking motifs. The Black Pearl is an editorial idea, not an instruction to decorate every asset with pearls.
 
 ## 9. Channel application
 
