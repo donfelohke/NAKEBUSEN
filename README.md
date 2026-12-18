@@ -38,6 +38,10 @@ Braiding and nail care remain private/on-demand enquiries; they are not public h
 - Never share an M-PESA PIN or one-time code.
 - The shared map reference is not confirmation of the exact entrance; request the final arrival cue directly.
 
+## Public platform
+
+[FELOH public website](https://donfelohke.github.io/) is the primary public front door for the wider FELOH ecosystem. This repository remains authoritative for NAKEBUSEN services, prices, customer safeguards and operations; the website presents the customer-facing route and links back here.
+
 ## Start here
 
 - [Service catalogue](docs/service-catalogue.md) — controlling record for approved public services, prices and scope.
