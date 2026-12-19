@@ -40,6 +40,8 @@ Braiding and nail care remain private/on-demand enquiries; they are not public h
 
 ## Start here
 
+- [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
+
 - [Service catalogue](docs/service-catalogue.md) — controlling record for approved public services, prices and scope.
 - [Brand Standards & Operating Manual](docs/NAKEBUSEN-BRAND-STANDARDS-AND-OPERATING-MANUAL-2026-12-16.md) — master standard for brand identity, customer experience, visual system, channel use, evidence and operating safeguards.
 - [Current Brand Platform](docs/BRAND-PLATFORM-AND-MESSAGING-2026-12-12.md) — commercial promise, approved copy and visual direction.
