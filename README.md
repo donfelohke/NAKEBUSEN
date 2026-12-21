@@ -61,3 +61,10 @@ NAKEBUSEN owns its loc-care customer relationship, service scope and transaction
 ---
 
 **NAKEBUSEN · WARENA POWERED**
+
+
+## Portfolio system
+
+The GRACE commercial loc-care enterprise. Eldoret is the current operating base; Lodwar is provenance, not a second current branch.
+
+The canonical cross-repository presentation, ownership map, audience journeys, maturity labels and evidence rules are maintained in the [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md). This repository remains authoritative for its specialist subject; the shared guide does not replace its governance or detailed records.
