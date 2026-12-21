@@ -2,6 +2,11 @@
 
 This index routes operators, contributors and reviewers to the current enterprise, service, customer, privacy and research records. The [Service Catalogue](service-catalogue.md) is the authority for public service names, fixed prices and scope.
 
+## Portfolio ownership and authority · 21 December 2026
+
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+
+
 ## Start here
 
 - [Repository overview](../README.md) — current identity, Eldoret operating base, approved loc-care offer and customer safeguards.
