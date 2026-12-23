@@ -15,3 +15,11 @@
 - Use focused branches and pull requests for material changes.
 - Record evidence for published claims and label unknowns honestly.
 - Do not claim that a transaction, booking, payment, or deployment occurred unless the relevant system confirms it.
+
+
+## Public copy and editorial standard
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) to public summaries, repository descriptions and project updates.
+- Keep this repository's specialist facts, evidence and maturity authoritative here; link to the shared standard rather than duplicating it.
+- Use the NAKEBUSEN / GRACE register: Use tactile, dignified, calm and service-specific language. The approved service catalogue remains the source of truth for names, fixed prices and scope. Keep Eldoret as the current operating base; Lodwar/Kanamkemer are provenance. Preserve the distinction between enquiry, appointment confirmation and payment. Never invent inclusions, availability, qualifications, testimonials or outcomes.
+- Do not invent outcomes, metrics, credits, capabilities, permissions, releases or deployment status.
+- Use focused branches and pull requests; preserve provenance and human review boundaries.
