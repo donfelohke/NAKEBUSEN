@@ -64,3 +64,8 @@ These are WARENA research records, not NAKEBUSEN payment integrations, checkout 
 Older brand and copy documents remain for provenance. The [2024–2026 brand platform](BRAND-PLATFORM-AND-MESSAGING-2026-11-24.md), [copy application](COPY-APPLICATION-2026-11-24.md), [previous orientation](ORIENTATION.md) and [legacy DIGITAL playbook](digital-service-playbook.md) are not current public-copy or service authorities. Use the current brand platform, service catalogue and WARENA repository instead.
 
 **ONLY NAKEBUSEN TRANSACTS.** An enquiry is not a booking. Do not change service facts, fixed prices, payment safeguards or customer-facing claims without explicit owner approval.
+
+
+## Portfolio research reconciliation · 24 December 2026
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. This register records PAPSS, PesaLink and GNU Taler as external comparative research. It does not change NAKEBUSEN services, prices, payment instructions, booking or customer safeguards. NAKEBUSEN remains the sole FELOH transaction interface.
