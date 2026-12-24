@@ -45,6 +45,13 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 - [Market Entry, TAM, MVP & Sales Blueprint (2026-11-20)](MARKET-ENTRY-TAM-MVP-SALES-BLUEPRINT-2026-11-20.md) — market sizing discipline and validation gates; not a verified TAM.
 - [Eldoret Operations & Regulatory Verification (2026-11-24)](ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — evidence review, not a compliance certificate.
 
+### Payment and monetary-sovereignty research boundary · 24 December 2026
+
+- [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA/pull/106) — GNUnet/GNS, GNU Taler, PAPSS, PesaLink and Kenyan payment-system research.
+- [WARENA PAPSS / GNU Taler / GNUnet evidence update](https://github.com/donfelohke/WARENA/pull/107) — payment-layer distinctions, settlement-model caveats and corridor evidence gaps.
+
+These are WARENA research records, not NAKEBUSEN payment integrations, checkout proposals, service offers or financial partnerships. They do not authorise a new payment rail, wallet, exchange, merchant backend or change to the customer journey. Existing approved customer payment procedures remain in force. **ONLY NAKEBUSEN TRANSACTS.**
+
 ## Governance, quality and shared identity
 
 - [Governance](../GOVERNANCE.md), [Contributing](../CONTRIBUTING.md), [Security](../SECURITY.md) and [Agent Instructions](../AGENTS.md).
