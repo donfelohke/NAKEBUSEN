@@ -68,4 +68,4 @@ Older brand and copy documents remain for provenance. The [2024–2026 brand pla
 
 ## Portfolio research reconciliation · 24 December 2026
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. This register records PAPSS, PesaLink and GNU Taler as external comparative research. It does not change NAKEBUSEN services, prices, payment instructions, booking or customer safeguards. NAKEBUSEN remains the sole FELOH transaction interface.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. This register records PAPSS, PesaLink and GNU Taler as external comparative research. It does not change NAKEBUSEN services, prices, payment instructions, booking or customer safeguards. NAKEBUSEN remains the sole FELOH transaction interface.
