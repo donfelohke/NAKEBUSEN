@@ -26,7 +26,7 @@ NAKEBUSEN's commercial promise is **Beautiful Roots. Considered Loc Care.** WARE
 
 Artificial Locs Installation includes materials and mid-back length. Any work outside the agreed scope is discussed first and proceeds only with customer approval. The listed prices apply to their stated service scopes.
 
-Braiding and nail care remain private/on-demand enquiries; they are not public headline offers or public prices. Facials and general hair care require separate readiness and suitability checks and are not public menu items. Shaving is not offered.
+NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry, not a public headline offer or published price. Facials and general hair care require separate readiness and suitability checks and are not public menu items. Shaving is not offered.
 
 **An enquiry is not a booking.** Availability, appointment timing, suitability and final scope are confirmed directly with NAKEBUSEN. No appointment is confirmed by submitting an enquiry or viewing this page.
 
