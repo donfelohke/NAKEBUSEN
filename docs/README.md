@@ -27,6 +27,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 ## Services and customer operations
 
 - [Service Catalogue](service-catalogue.md) — the three approved public loc-care services, fixed prices and scope.
+- [Payments & Support](payments-and-support.md) — owner-approved Buy Goods instructions, transaction verification, voluntary-support separation, reconciliation and privacy.
 - [Fixed Public Pricing Decision (2026-12-02)](PRICE-DECISION-2026-12-02.md) — explicit owner decision.
 - [Customer Journey](CUSTOMER-JOURNEY.md) — discover, enquire, assess, agree, book, deliver, aftercare, return and refer.
 - [Service Operations](SERVICE-OPS.md) — operating procedures.
