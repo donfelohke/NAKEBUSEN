@@ -1,6 +1,6 @@
 # NAKEBUSEN — Service Payments and Transaction Safeguards
 
-**Status:** Owner-approved public payment and support instructions  
+**Status:** Owner-approved public service-payment instructions  
 **Applies to:** NAKEBUSEN commercial services only  
 **Canonical commercial boundary:** ONLY NAKEBUSEN TRANSACTS.
 
