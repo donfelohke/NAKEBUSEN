@@ -39,7 +39,10 @@ jobs:
             echo "Do not publish an unverified payment identifier in the service catalogue."
             exit 1
           fi
-          grep -q "does not publish a verified M-PESA till" docs/service-catalogue.md || { echo "Catalogue must state the payment-verification boundary"; exit 1; }
+          test -s docs/payments-and-support.md || { echo "Missing canonical payments and support record"; exit 1; }
+          grep -Fq "Felix Lwova" docs/payments-and-support.md || { echo "Payment record missing the approved merchant name"; exit 1; }
+          grep -Fq "3511456" docs/payments-and-support.md || { echo "Payment record missing the approved Buy Goods Till"; exit 1; }
+          grep -Fq "Payments & Support" docs/service-catalogue.md || { echo "Service catalogue must link the canonical payment record"; exit 1; }
           grep -qi "enquiry is not a booking" README.md || { echo "README must distinguish enquiry from booking"; exit 1; }
           grep -qi "focused loc-care enterprise" README.md || { echo "README must retain NAKEBUSEN's focused loc-care scope"; exit 1; }
           grep -q "WARENA POWERED" README.md || { echo "README must retain the approved WARENA-powered lockup"; exit 1; }
