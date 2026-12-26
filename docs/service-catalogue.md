@@ -43,12 +43,14 @@ Do not publish a street number, unit, gate, coordinates, opening hours or exact 
 
 ## Payment handling and verification
 
-This repository does not publish a verified M-PESA till, paybill, account number or merchant identifier. Do not copy or reuse payment identifiers from older drafts, screenshots or unverified messages. Confirm any payment instructions directly with NAKEBUSEN through its established contact channel, then verify the recipient and amount displayed by M-PESA before authorising payment.
+The owner-approved Buy Goods recipient and Till number, service-payment sequence, independent-support distinction, reconciliation and privacy safeguards are maintained in the canonical [Payments & Support record](payments-and-support.md).
 
-- Never request or share an M-PESA PIN or one-time code.
 - An enquiry is not a booking or payment request.
+- Agree the service, scope, availability and total before paying.
+- Verify the merchant and amount displayed by M-PESA before authorising payment.
+- Never request or share an M-PESA PIN, password or one-time code.
 - No M-PESA API, STK push, automated payment verification, checkout or payment-success state is implemented or promised by this repository.
-- If the recipient or amount does not match the agreed service, stop and confirm directly before proceeding.
+- If the recipient or amount does not match the agreed transaction, stop and confirm directly before proceeding.
 
 ## Location history
 
