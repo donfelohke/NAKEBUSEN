@@ -18,7 +18,7 @@ All three published prices are fixed for their listed service scopes. Do not app
 
 Artificial Locs Installation is mid-back length and includes materials. Any work outside that stated scope requires prior discussion and customer approval.
 
-Braiding and nail care are private/on-demand enquiries, not public headline offers or public prices. Facials and general hair care require a separate readiness and suitability check and must not be advertised as active public services. Do not infer availability.
+NAKEBUSEN does not offer braiding. Nail care is a private/on-demand enquiry, not a public headline offer or published price. Facials and general hair care require a separate readiness and suitability check and must not be advertised as active public services. Do not infer availability.
 
 ## Commercial boundary
 
