@@ -35,6 +35,7 @@ NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry
 - Agree the service, scope, timing and total directly before work begins.
 - Discuss any additional work or cost before proceeding; customer approval is required.
 - Confirm payment details directly with NAKEBUSEN and verify the displayed recipient and amount before authorising a payment.
+- See [Payments & Support](docs/payments-and-support.md) for the owner-approved Buy Goods destination and voluntary-support safeguards.
 - Never share an M-PESA PIN or one-time code.
 - The shared map reference is not confirmation of the exact entrance; request the final arrival cue directly.
 
