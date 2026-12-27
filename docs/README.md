@@ -2,6 +2,10 @@
 
 This index routes operators, contributors and reviewers to the current enterprise, service, customer, privacy and research records. The [Service Catalogue](service-catalogue.md) is the authority for public service names, fixed prices and scope.
 
+## Local area and customer access · 27 December 2026
+
+- [Malel local-area access and walk-in directory](MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md) — destination geography, local business listings, walking-radius estimates, matatu and boda boda corridors, evidence confidence and unresolved field checks.
+
 ## Communication doctrine and local application · 27 December 2026
 
 - [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
