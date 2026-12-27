@@ -33,12 +33,15 @@ WARENA is a distinct engineering and infrastructure practice. It is not a NAKEBU
 ## Operating locality and contact
 
 - **Current and sole operating locality:** Eldoret Town · Uasin Gishu County · Kenya.
-- **Owner-supplied map reference:** F743+R35 · Eldoret · Kenya · https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac. Use as an orientation pin only; exact building entrance and appointment-specific meeting point remain unverified.
+- **Owner-supplied destination pin:** F743+R35 · Malel · Eldoret–Kapsabet / Kisumu Road (C39) · https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac. Use as the destination anchor; exact shop entrance and final turn remain unverified.
+- **Local orientation names:** King's Square Apartments, OLVHT House, Rift Valley Feed and Care, Stendi Kisa, Langas, Kisumu Ndogo and Kapseret Centre. Do not imply that a landmark is the exact entrance unless field-confirmed.
+- **Walk-in directory and access:** see [Malel local-area access and walk-in directory](MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md). Distances supplied for walking radii are provisional, not surveyed route measurements.
+- **Visitor pathways:** walk in, call or WhatsApp for the final arrival cue. A home visit may be enquired about, but is not a guaranteed or standard service; confirm location, suitability, readiness, availability, travel terms and price case by case.
 - **Phone / WhatsApp:** +254 719 635 415 · https://wa.me/254719635415.
 - **Handle:** @donfelohke.
 - **Email:** mela9ine@proton.me.
 
-Do not publish a street number, unit, gate, coordinates, opening hours or exact entrance instruction unless directly verified. Do not promise home visits outside the confirmed Eldoret operating arrangement or without confirming exact location, suitability, availability and travel arrangements.
+Do not publish a street number, unit, gate, coordinates, opening hours or exact entrance instruction unless directly verified. Do not imply routine home-visit coverage or guaranteed availability. Off-site requests remain enquiries until explicitly confirmed case by case.
 
 ## Payment handling and verification
 
@@ -75,3 +78,12 @@ Before publishing or changing a service entry, verify:
 | 2026-12-02 | Confirmed all three published prices as fixed for their listed service scopes | Explicit owner decision; supersedes starting-price notation |
 | 2026-12-09 | Clarified Lodwar origin and Eldoret operations | Explicit owner clarification |
 | 2026-12-12 | Reaffirmed loc-care-only public catalogue and WARENA technical boundary | Current brand and governance alignment |
+
+
+## Local-area access and visitor context
+
+The public destination is Malel on the Eldoret–Kapsabet / Kisumu Road (C39) corridor, using F743+R35 as the owner-supplied map pin. The route and local business research is maintained in [MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md](MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md).
+
+Public copy should identify the destination first, then use King's Square Apartments, OLVHT House, Rift Valley Feed and Care, Stendi Kisa and Kapseret Centre as orientation names. Do not label Langas as the destination; it is a town-side corridor and transport area. Do not claim that King's Square is at the exact F743+R35 pin: available map listings return a different plus code for King's Square, so the relationship needs field verification.
+
+Home visits may be discussed only as a case-by-case enquiry. They are not a fixed catalogue service, coverage promise or guaranteed availability.
