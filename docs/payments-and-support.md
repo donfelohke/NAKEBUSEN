@@ -6,10 +6,10 @@
 
 ## 1. Service payments
 
-Use the following Buy Goods payment destination for an agreed NAKEBUSEN service:
+Use the following M-PESA Till details only for an agreed NAKEBUSEN service:
 
-- **Merchant / recipient:** Felix Lwova
-- **Buy Goods Till:** 3511456
+- **Merchant name:** FELIX LWOVA
+- **Till number:** 3511456
 
 Before authorising payment, check that the recipient and amount displayed by M-PESA match the agreed transaction. If the displayed recipient or amount differs, stop and confirm directly with NAKEBUSEN.
 
@@ -26,7 +26,7 @@ Never disclose an M-PESA PIN, password, one-time code or account credential to a
 
 ## 2. Sole transaction authority
 
-**ONLY NAKEBUSEN TRANSACTS.** The Buy Goods destination in this document is for agreed NAKEBUSEN services only. It is not authorised for independent-work contributions, donations, WARENA, GENJE or research activity.
+**ONLY NAKEBUSEN TRANSACTS.** The Till destination in this document is for agreed NAKEBUSEN services only. It is not authorised for independent-work contributions, donations, WARENA, GENJE or research activity.
 
 Independent-work correspondence is non-financial. Do not solicit, accept or publish a separate payment route for work outside NAKEBUSEN. A future change requires explicit owner approval and reconciliation with the FELOH-wide commercial boundary before publication.
 
@@ -40,11 +40,11 @@ Independent-work correspondence is non-financial. Do not solicit, accept or publ
 
 ## 4. Publication and change control
 
-The merchant name and Till number above are owner-approved payment instructions. Any future change must be confirmed by the owner and updated consistently in this canonical record and the public website. Check the recipient and amount shown by the payment provider before each transaction; this document does not replace that check.
+The merchant name and Till number above are the approved payment instructions. Any future change must be confirmed by the owner and updated consistently in this canonical record and the public website. Check the recipient and amount shown by the payment provider before each transaction; this document does not replace that check.
 
 ## 5. Change record
 
 | Date | Change |
 |---|---|
 | 2026-12-27 | Reaffirmed NAKEBUSEN as the sole transaction authority; removed independent-work contribution use from this payment policy. |
-| 2026-12-27 | Consolidated owner-approved Buy Goods details, service-payment safeguards, reconciliation and privacy requirements into one canonical record. |
+| 2026-12-27 | Standardised the customer-facing payment label to merchant name FELIX LWOVA and Till number 3511456; removed the former payment-product label. |
