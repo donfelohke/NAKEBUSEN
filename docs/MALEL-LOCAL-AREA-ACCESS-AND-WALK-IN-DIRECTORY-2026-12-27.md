@@ -57,7 +57,7 @@ The entries below are independent businesses and buildings, not NAKEBUSEN affili
 
 ### Directory links and sources
 
-- [Rift Valley Feed and Care listing](https://www.google.com/maps/search/?api=1&query=Rift+Valley+Feed+and+Care+Malel+Eldoret)
+- Rift Valley Feed and Care — map/business directory listing: Malel Area, Eldoret–Kapsabet Road, opposite King's Square Apartments; verify the current map pin before travel.
 - [King's Square Apartments — Waze listing](https://www.waze.com/live-map/directions/ke/uasin-gishu-county/eldoret/kings-square-apartments)
 - [Unity Homes Limited — Waze listing](https://www.waze.com/live-map/directions/ke/wilaya-ya-uasin-gishu/eldoret/unity-homes-limited)
 - [Chanzu Victor & Company Advocates — address record](https://lawfirmsinkenya.co.ke/law-firms/chanzu-victor-company-advocates)
