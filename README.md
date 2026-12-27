@@ -10,7 +10,7 @@ NAKEBUSEN is a specialist, focused loc-care enterprise. Its cultural and busines
 **Values:** Dignity · Craft · Clarity · Consistency · Integrity  
 **Enquiries:** [+254 719 635 415 on WhatsApp](https://wa.me/254719635415) · [mela9ine@proton.me](mailto:mela9ine@proton.me)  
 **Location:** Eldoret Town · Uasin Gishu County · Kenya  
-[Owner-supplied location reference](https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac) — orientation only; confirm the exact meeting point and shop entrance directly.
+[Owner-supplied destination pin: F743+R35 · Malel](https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac) — Eldoret–Kapsabet / Kisumu Road (C39); exact shop entrance remains unverified. King's Square Apartments, OLVHT House and Rift Valley Feed & Care are local orientation names.
 
 **ONLY NAKEBUSEN TRANSACTS.**
 
@@ -35,7 +35,7 @@ NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry
 - Agree the service, scope, timing and total directly before work begins.
 - Discuss any additional work or cost before proceeding; customer approval is required.
 - Confirm payment details directly with NAKEBUSEN and verify the displayed recipient and amount before authorising a payment.
-- See [Service Payment Policy](docs/payments-and-support.md) for the owner-approved Buy Goods destination and transaction safeguards. This payment route is for NAKEBUSEN services only.
+- See [Service Payment Policy](docs/payments-and-support.md) for the owner-approved merchant name and Till destination and transaction safeguards. This payment route is for NAKEBUSEN services only.
 - Never share an M-PESA PIN or one-time code.
 - The shared map reference is not confirmation of the exact entrance; request the final arrival cue directly.
 
@@ -44,6 +44,8 @@ NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry
 [FELOH public website](https://donfelohke.github.io/) is the primary public front door for the wider FELOH ecosystem. This repository remains authoritative for NAKEBUSEN services, prices, customer safeguards and operations; the website presents the customer-facing route and links back here.
 
 ## Start here
+
+- [Malel local-area access and walk-in directory](docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md) — local geography, business walk-ins, provisional walking radii, matatu and boda boda access, evidence and verification gaps.
 
 - [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
 
