@@ -42,9 +42,21 @@ Independent-work correspondence is non-financial. Do not solicit, accept or publ
 
 The merchant name and Till number above are the approved payment instructions. Any future change must be confirmed by the owner and updated consistently in this canonical record and the public website. Check the recipient and amount shown by the payment provider before each transaction; this document does not replace that check.
 
-## 5. Change record
+## 5. Payment sticker evidence and publication treatment
+
+The owner-supplied one-page M-PESA QR sticker (uploaded 27 December 2026) visibly displays:
+- Till number **3511456**
+- Merchant name **FELIX LWOVA**
+- A QR code captioned “SCAN TO PAY”
+- Provider-generated wording “BUY GOODS TILL NUMBER”
+- “LIPA NA BONGA via MY ONEAPP or Dial *126#”
+
+The public website's approved display remains **Merchant name: FELIX LWOVA · Till number: 3511456**. Do not reproduce the provider's “Buy Goods” label in website copy, in accordance with the owner's explicit public wording preference. The website remains text-first and does not embed the QR image. The QR sticker is a payment reference, not proof of automated checkout, payment verification or appointment confirmation.
+
+## 6. Change record
 
 | Date | Change |
 |---|---|
 | 2026-12-27 | Reaffirmed NAKEBUSEN as the sole transaction authority; removed independent-work contribution use from this payment policy. |
 | 2026-12-27 | Standardised the customer-facing payment label to merchant name FELIX LWOVA and Till number 3511456; removed the former payment-product label. |
+| 2026-12-27 | Reconciled the owner-supplied M-PESA QR sticker as supporting payment evidence; retained text-only public display and the approved merchant/Till wording. |
