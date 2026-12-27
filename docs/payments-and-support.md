@@ -18,7 +18,7 @@ A payment instruction does not itself confirm an appointment. Confirm service, s
 1. Enquire about the service.
 2. Confirm availability and suitability with NAKEBUSEN.
 3. Agree the service scope and total.
-4. Verify the Buy Goods recipient and amount in M-PESA.
+4. In M-PESA, use the Till payment option and verify merchant name FELIX LWOVA and the exact agreed amount.
 5. Authorise payment only when the displayed details match.
 6. Retain the transaction confirmation for your own records and share only what is necessary if reconciliation is needed.
 
