@@ -8,7 +8,8 @@
 
 Use the following M-PESA Till details only for an agreed NAKEBUSEN service:
 
-- **Merchant name:** FELIX LWOVA
+- **Merchant name (as printed):** FELIX LWOVA
+- Some case-normalising interfaces may render the same name as **Felix Lwova**; verify the recipient displayed by M-PESA before authorising.
 - **Till number:** 3511456
 
 Before authorising payment, check that the recipient and amount displayed by M-PESA match the agreed transaction. If the displayed recipient or amount differs, stop and confirm directly with NAKEBUSEN.
