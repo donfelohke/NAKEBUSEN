@@ -45,7 +45,7 @@ Do not publish a street number, unit, gate, coordinates, opening hours or exact 
 
 ## Payment handling and verification
 
-The approved merchant name FELIX LWOVA, Till number 3511456, service-payment sequence, transaction safeguards, reconciliation and privacy requirements are maintained in the canonical [Payments & Support record](payments-and-support.md).
+The approved merchant name and Till identifier, service-payment sequence, transaction safeguards, reconciliation and privacy requirements are maintained in the canonical [Payments & Support record](payments-and-support.md).
 
 - An enquiry is not a booking or payment request.
 - Agree the service, scope, availability and total before paying.
