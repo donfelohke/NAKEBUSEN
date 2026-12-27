@@ -33,8 +33,7 @@ WARENA is a distinct engineering and infrastructure practice. It is not a NAKEBU
 ## Operating locality and contact
 
 - **Current and sole operating locality:** Eldoret Town · Uasin Gishu County · Kenya.
-- **Directional reference:** Beside King's Square · Kisumu Road · Eldoret Town. Exact building entrance and appointment-specific meeting point remain unverified; confirm directly.
-- **Owner-supplied map reference:** https://maps.app.goo.gl/wAYL1wGaq2jzgAtz7?g_st=ac — orientation only, not proof of the exact entrance.
+- **Owner-supplied map reference:** F743+R35 · Eldoret · Kenya · https://maps.app.goo.gl/iPBc4XQnNwXvuC2w8?g_st=ac. Use as an orientation pin only; exact building entrance and appointment-specific meeting point remain unverified.
 - **Phone / WhatsApp:** +254 719 635 415 · https://wa.me/254719635415.
 - **Handle:** @donfelohke.
 - **Email:** mela9ine@proton.me.
@@ -43,7 +42,7 @@ Do not publish a street number, unit, gate, coordinates, opening hours or exact 
 
 ## Payment handling and verification
 
-The owner-approved Buy Goods recipient and Till number, service-payment sequence, independent-support distinction, reconciliation and privacy safeguards are maintained in the canonical [Payments & Support record](payments-and-support.md).
+The approved merchant name FELIX LWOVA, Till number 3511456, service-payment sequence, transaction safeguards, reconciliation and privacy requirements are maintained in the canonical [Payments & Support record](payments-and-support.md).
 
 - An enquiry is not a booking or payment request.
 - Agree the service, scope, availability and total before paying.
