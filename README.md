@@ -63,7 +63,7 @@ NAKEBUSEN does not offer braiding. Nail care remains a private/on-demand enquiry
 
 ## Practice boundary
 
-NAKEBUSEN owns its loc-care customer relationship, service scope and transactions. WARENA is a distinct engineering and infrastructure practice; it does not turn NAKEBUSEN into a general technology-services marketplace. Shared identity, evidence and governance records are maintained in the [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).
+NAKEBUSEN owns its loc-care customer relationship, service scope and transactions. WARENA is a distinct engineering and infrastructure practice; it does not turn NAKEBUSEN into a general technology-services marketplace. Shared identity, evidence and governance records are maintained in the [FELOH Corpus](https://github.com/donfelohke/Black-Afrika).
 
 ---
 
@@ -79,14 +79,19 @@ The canonical cross-repository presentation, ownership map, audience journeys, m
 
 ## Public presentation alignment
 
-The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a secondary, source-linked F3L0H portfolio. The editorial direction is beauty editorial × technical minimalism: expressive serif headings, readable interface sans and monospace project metadata. Show work rather than unsupported claims; use authentic imagery only with channel-specific approval. The website is a presentation surface, not the authority for specialist records. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/feloh-corpus).
+The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a secondary, source-linked F3L0H portfolio. The editorial direction is beauty editorial × technical minimalism: expressive serif headings, readable interface sans and monospace project metadata. Show work rather than unsupported claims; use authentic imagery only with channel-specific approval. The website is a presentation surface, not the authority for specialist records. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/Black-Afrika).
 
 
 ## Public copy and editorial standard
 
-This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use tactile, dignified, calm and service-specific language. The approved service catalogue remains the source of truth for names, fixed prices and scope. Keep Eldoret as the current operating base; Lodwar/Kanamkemer are provenance. Preserve the distinction between enquiry, appointment confirmation and payment. Never invent inclusions, availability, qualifications, testimonials or outcomes. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
+This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use tactile, dignified, calm and service-specific language. The approved service catalogue remains the source of truth for names, fixed prices and scope. Keep Eldoret as the current operating base; Lodwar/Kanamkemer are provenance. Preserve the distinction between enquiry, appointment confirmation and payment. Never invent inclusions, availability, qualifications, testimonials or outcomes. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
+- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
 
 ## Communication standard
 
-This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and decisions. See the [documentation index](docs/README.md) for current records.
+This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and decisions. See the [documentation index](docs/README.md) for current records.
+
+
+## SHOW, DON'T TELL — evidence in practice
+
+Show the actual service menu, fixed scope prices, Eldoret access information, customer safeguards and real craft. Never invent appointments, availability, testimonials, qualifications, outcomes or service inclusions. An enquiry is not a booking.
