@@ -85,7 +85,7 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 ## Public copy and editorial standard
 
 This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use tactile, dignified, calm and service-specific language. The approved service catalogue remains the source of truth for names, fixed prices and scope. Keep Eldoret as the current operating base; Lodwar/Kanamkemer are provenance. Preserve the distinction between enquiry, appointment confirmation and payment. Never invent inclusions, availability, qualifications, testimonials or outcomes. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
+- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; owner-approved working standard; see the consolidated system in FELOH Corpus.
 
 ## Communication standard
 
@@ -95,3 +95,8 @@ This repository applies the [FELOH Communication & Design Doctrine](https://gith
 ## SHOW, DON'T TELL — evidence in practice
 
 Show the actual service menu, fixed scope prices, Eldoret access information, customer safeguards and real craft. Never invent appointments, availability, testimonials, qualifications, outcomes or service inclusions. An enquiry is not a booking.
+
+
+## SHOW, DON'T TELL — owner-approved communication system
+
+[FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy across the portfolio. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
