@@ -25,3 +25,8 @@ Voice: Dignity, Craft, Clarity, Consistency, Integrity. Avoid generic salon lang
 This is an owner-approved working application of the 29 December 2026 SHOW, DON'T TELL system. It does not change specialist authority, release maturity, legal status, institutional ratification or publication permissions.
 
 The shared doctrine governs communication principles; specialist records govern the underlying truth. Update this application when the local source of truth or approved operating boundary changes.
+
+
+## Six-discipline application
+
+This repository applies the six disciplines with NAKEBUSEN's commercial scope at the centre: Designcopy makes service choices and safeguards legible; Techcopy explains only real operating mechanisms; Webcopy supports Eldoret discovery and enquiry; Adcopy communicates approved services and fixed scope prices without fabricated urgency or outcomes; Brandcopy expresses The Black Pearl through craft and customer conduct; Creative copy may describe actual loc-care craft and approved creative work with accurate provenance. Technical communication and UX microcopy support safe operations. Research communication preserves uncertainty and source attribution.
