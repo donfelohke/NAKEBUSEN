@@ -8,12 +8,12 @@ This index routes operators, contributors and reviewers to the current enterpris
 
 ## Communication doctrine and local application · 27 December 2026
 
-- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
+- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
 - [NAKEBUSEN Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to this repository's purpose, audiences, evidence, local constraints and acceptance checks.
 - Existing dated copy, editorial, design and technical-writing records remain available as source history and specialist guidance; consult their stated status and authority. The shared doctrine does not silently ratify a proposal or replace local source-of-truth documents.
 ## Portfolio ownership and authority · 21 December 2026
 
-The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 
 ## Start here
@@ -52,8 +52,8 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 ### Payment and monetary-sovereignty research boundary · 24 December 2026
 
-- [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA/pull/106) — GNUnet/GNS, GNU Taler, PAPSS, PesaLink and Kenyan payment-system research.
-- [WARENA PAPSS / GNU Taler / GNUnet evidence update](https://github.com/donfelohke/WARENA/pull/107) — payment-layer distinctions, settlement-model caveats and corridor evidence gaps.
+- [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA-Digital/pull/106) — GNUnet/GNS, GNU Taler, PAPSS, PesaLink and Kenyan payment-system research.
+- [WARENA PAPSS / GNU Taler / GNUnet evidence update](https://github.com/donfelohke/WARENA-Digital/pull/107) — payment-layer distinctions, settlement-model caveats and corridor evidence gaps.
 
 These are WARENA research records, not NAKEBUSEN payment integrations, checkout proposals, service offers or financial partnerships. They do not authorise a new payment rail, wallet, exchange, merchant backend or change to the customer journey. Existing approved customer payment procedures remain in force. **ONLY NAKEBUSEN TRANSACTS.**
 
@@ -61,8 +61,8 @@ These are WARENA research records, not NAKEBUSEN payment integrations, checkout 
 
 - [Governance](../GOVERNANCE.md), [Contributing](../CONTRIBUTING.md), [Security](../SECURITY.md) and [Agent Instructions](../AGENTS.md).
 - [Quality & Assurance (2026-12-03)](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication and maintenance requirements.
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity definitions, cultural provenance and evidence governance.
-- [WARENA](https://github.com/donfelohke/WARENA) — distinct engineering and infrastructure practice; not a second NAKEBUSEN checkout or beauty-service category.
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared identity definitions, cultural provenance and evidence governance.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — distinct engineering and infrastructure practice; not a second NAKEBUSEN checkout or beauty-service category.
 
 ## Historical records
 
@@ -73,8 +73,8 @@ Older brand and copy documents remain for provenance. The [2024–2026 brand pla
 
 ## Portfolio research reconciliation · 24 December 2026
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. This register records PAPSS, PesaLink and GNU Taler as external comparative research. It does not change NAKEBUSEN services, prices, payment instructions, booking or customer safeguards. NAKEBUSEN remains the sole FELOH transaction interface.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. This register records PAPSS, PesaLink and GNU Taler as external comparative research. It does not change NAKEBUSEN services, prices, payment instructions, booking or customer safeguards. NAKEBUSEN remains the sole FELOH transaction interface.
 
 ## FELOH master architecture baseline · 26 December 2026
 
-- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
+- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
