@@ -1,60 +1,40 @@
-# NAKEBUSEN — SHOW, DON'T TELL Application
+# NAKEBUSEN — SHOW, DON'T TELL application
 
-**Date:** 29 December 2026 · **Status:** Owner-approved working application  
-**Canonical standard:** [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md)
+**Scope:** Brand, service narrative, customer journey, website copy, campaign copy, location and payment communication.  
+**Authority:** NAKEBUSEN owns service names, prices, scope, operating details, customer relationships and approved payment instructions.
 
-## Brandcopy
+## BRANDCOPY
 
-**NAKEBUSEN · LOCS · ELDORET, KENYA**  
-**The Black Pearl**  
-**Beautiful Roots. Considered Loc Care.**
+**NAKEBUSEN — The Black Pearl**  
+**Beautiful Roots. Considered Loc Care.**  
+**NAKEBUSEN · LOCS · ELDORET, KENYA**
 
-GRACE / ROOT is expressed through loc-care craft, dignity, clarity and consistent care. Use the brand's own language; do not describe NAKEBUSEN as a generic salon or inflate the offer with luxury clichés.
+Voice: Dignity · Craft · Clarity · Consistency · Integrity. Use tactile, considered, calm and service-specific language. Avoid generic salon language, artificial-luxury clichés, unsupported hair/health claims and “premium” as a substitute for proof.
 
-## Webcopy and Adcopy
+## WEBCOPY and ADCOPY
 
-The customer decision is practical: identify the service, understand its scope and price, ask about suitability and availability, then receive direct human confirmation.
+The customer needs to know the service, fixed price, included scope, current location, enquiry route and what must be agreed before work or payment.
 
-| Service | Scope | Public price |
-|---|---|---:|
-| Retouch & Styling | Refresh for established locs | KES 700 |
-| Sisterlocs Retie | Retightening for established Sisterlocks | KES 1,500 |
-| Artificial Locs Installation | Mid-back installation; required materials included | KES 3,500 |
+- Retouch & Styling — KES 700.
+- Sisterlocs Retie — KES 1,500.
+- Artificial Locs Installation — KES 3,500; mid-back length, required materials included.
 
-Only these three services are in the public menu. NAKEBUSEN does not offer braiding. Do not add nail care, facials, shaving, general hair services, non-standard lengths or extras to the public offer without a separate owner-approved readiness decision.
+Any work beyond agreed scope requires prior discussion and customer approval. NAKEBUSEN does not offer braiding. Nail care is on-demand/private enquiry, not a public headline offer or published price.
 
-**Conversion sequence:** Tell us → Discuss suitability, scope, time and total → Confirm directly with NAKEBUSEN.
+Eldoret Town, Uasin Gishu County is the sole current operating base. Lodwar/Kanamkemer is origin and heritage, not a second branch. Exact shop entrance remains unverified; do not imply certainty from orientation landmarks.
 
-An enquiry is not an appointment. Payment is not appointment confirmation. Extra work requires approval before it begins.
+## DESIGNCOPY
 
-## Designcopy
+Show the actual menu, price, scope and safeguards before decorative brand language. Make call and WhatsApp actions unmistakable. Do not create fake booking forms, calendars, availability indicators, checkout or payment-success states. Preserve the image-free public website constraint.
 
-- Mobile-first, text-first, static HTML/CSS presentation.
-- No photos, fabricated gallery, QR, tracking, remote fonts, CDN, autoplay or framework dependency on the public website.
-- Make service, scope, price, enquiry, appointment and payment states distinct.
-- Ensure phone and WhatsApp actions are real and correctly routed.
-- Keep destination and entrance certainty separate; use the Malel Plus Code as a destination reference and advise a call for the final arrival cue.
-- A customer photo is optional for an enquiry; sending it is not publication consent.
+## TECHCOPY
 
-## Techcopy
+Operational and payment instructions must be exact, current and owner-approved. Do not publish an integration, automation or customer-data workflow that is not implemented and reviewed. Protect personal and payment data.
 
-Explain the actual service process and operational safeguards. Never imply automated booking, guaranteed availability, an unverified entrance or a technology-enabled service that is not deployed. Payment instructions must identify merchant and Till and require customer verification before authorisation.
+## CREATIVE COPY
 
-## Researchcopy
+Use Black Pearl and loc-culture language with specificity and respect. Show craft through real process descriptions and approved work records. Customer imagery, testimonials and before/after material require documented permission and Gallery approval.
 
-Separate customer-reported experience, observed operational fact, map/business listings, founder interpretation and independently verified claims. Keep the exact entrance, transport frequency, opening hours and any unverified heritage etymology explicitly qualified.
+## Conversion safeguards
 
-## Creativecopy
-
-Describe the craft, hair practice and customer experience with specificity and respect. No invented before/after claims, testimonials, cultural generalisations or borrowed imagery.
-
-## Acceptance gate
-
-- [ ] Public service list and prices match the authoritative service record.
-- [ ] No braiding or unapproved service is advertised.
-- [ ] Enquiry, appointment confirmation and payment remain separate.
-- [ ] Extras require approval.
-- [ ] Merchant and Till instructions are accurate.
-- [ ] Eldoret is the current operating location; Lodwar/Kanamkemer is heritage provenance only.
-- [ ] No asset is published without separate rights, consent and channel approval.
-- [ ] Only NAKEBUSEN transacts commercially.
+An enquiry is not a booking. Availability, suitability, timing and scope are confirmed directly. Payment is made only after agreement; customer verifies recipient and amount. Never request PINs or one-time codes. **ONLY NAKEBUSEN TRANSACTS.**
