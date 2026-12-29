@@ -4,7 +4,7 @@
 
 ## Why this belongs here
 
-At the time of this research note, “Beautiful Roots. Sovereign Systems” was used as a wider portfolio phrase. NAKEBUSEN's current public proposition is **Beautiful Roots. Considered Loc Care.** This note invites serious engagement with heritage and cultural identity. This note establishes a research boundary: celebrate specific living cultures and histories with attribution; do not turn a complex continent into a single aesthetic, generic motif or unsupported origin story.
+At the time of this research note, “Beautiful Roots. Sovereign Systems” was used as a wider portfolio phrase. NAKEBUSEN's current public proposition is **Beautiful Roots. Considered Loc Care.** This note establishes a research boundary: celebrate specific living cultures and histories with attribution; do not turn a complex continent into a single aesthetic, generic motif or unsupported origin story.
 
 ## Naming and self-identification
 
@@ -39,4 +39,4 @@ Commercial services, prices and booking conditions remain governed by the curren
 
 ## BLACK HINTERLAND alignment — 22 November 2026
 
-The integrated programme map is [BLACK HINTERLAND — BEFORE AFRICA](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md). NAKEBUSEN's current bounded extension is [Black Hinterland — Heritage, Identity and Responsible Representation](BLACK-HINTERLAND-HERITAGE-IDENTITY-AND-REPRESENTATION-2026-11-22.md). Brand interpretation must remain distinct from historical evidence, and this research does not change commercial facts or service terms.
+The integrated programme map is [BLACK HINTERLAND — BEFORE AFRICA](https://github.com/donfelohke/Black-Afrika/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md). NAKEBUSEN's current bounded extension is [Black Hinterland — Heritage, Identity and Responsible Representation](BLACK-HINTERLAND-HERITAGE-IDENTITY-AND-REPRESENTATION-2026-11-22.md). Brand interpretation must remain distinct from historical evidence, and this research does not change commercial facts or service terms.

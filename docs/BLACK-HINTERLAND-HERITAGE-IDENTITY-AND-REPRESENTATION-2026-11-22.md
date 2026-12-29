@@ -32,7 +32,7 @@ This research does not create a service, change prices, guarantee availability o
 
 ## Sources
 
-- FELOH Corpus master dossier: https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md
+- FELOH Corpus master dossier: https://github.com/donfelohke/Black-Afrika/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md
 - UNESCO, General History of Africa: https://www.unesco.org/en/general-history-africa
 - South African History Online, “Africa: What's in a name?”: https://sahistory.org.za/article/africa-whats-name
 - Constitution of Kenya (2010): https://www.parliament.go.ke/sites/default/files/2017-05/The_Constitution_of_Kenya_2010.pdf
