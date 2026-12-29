@@ -1,5 +1,12 @@
 # NAKEBUSEN — The Black Pearl | Enterprise Overview
 
+## Canonical repository identity (verbatim)
+
+**Commercial & Cultural Expression**  
+Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
+
+This statement defines the repository's domain. Detailed scope, workstreams, implementation records and evidence below elaborate this mandate; they do not replace or broaden it.
+
 **Practice:** GRACE  
 **Public identity:** NAKEBUSEN — The Black Pearl  
 **Public location:** NAKEBUSEN · LOCS · ELDORET, KENYA  
