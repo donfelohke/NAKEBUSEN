@@ -84,7 +84,7 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 
 ## Public copy and editorial standard
 
-This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). Use tactile, dignified, calm and service-specific language. The approved service catalogue remains the source of truth for names, fixed prices and scope. Keep Eldoret as the current operating base; Lodwar/Kanamkemer are provenance. Preserve the distinction between enquiry, appointment confirmation and payment. Never invent inclusions, availability, qualifications, testimonials or outcomes. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
+This repository follows the [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). Use tactile, dignified, calm and service-specific language. The approved service catalogue remains the source of truth for names, fixed prices and scope. Keep Eldoret as the current operating base; Lodwar/Kanamkemer are provenance. Preserve the distinction between enquiry, appointment confirmation and payment. Never invent inclusions, availability, qualifications, testimonials or outcomes. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
 - [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; owner-approved working standard; see the consolidated system in FELOH Corpus.
 
 ## Communication standard
@@ -104,7 +104,7 @@ Show the actual service menu, fixed scope prices, Eldoret access information, cu
 
 ## SHOW, DON'T TELL
 
-This repository applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY** under the shared [FELOH communication system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). See the [repository-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) for its audience, evidence, design and authority requirements. The governing sequence is **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
+This repository applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY** under the shared [FELOH communication system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). See the [repository-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) for its audience, evidence, design and authority requirements. The governing sequence is **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**.
 
 ## Shared communication and copy research
 
