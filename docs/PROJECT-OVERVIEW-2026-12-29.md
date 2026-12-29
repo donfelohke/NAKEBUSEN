@@ -42,9 +42,9 @@ The business currently operates in Eldoret. Street-level entrance, landmark, wal
 This repository owns service scope, pricing, payment, customer operations and business claims. The website is a presentation and enquiry surface. WARENA may provide engineering capability but does not transact on NAKEBUSEN's behalf. Gallery does not automatically approve customer imagery.
 - [Service catalogue](service-catalogue.md)
 - [Payments and support](payments-and-support.md)
-- [Documentation index](docs/README.md)
-- [Brand standards and operating manual](docs/NAKEBUSEN-BRAND-STANDARDS-AND-OPERATING-MANUAL-2026-12-16.md)
-- [Local-area access directory](docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md)
+- [Documentation index](README.md)
+- [Brand standards and operating manual](NAKEBUSEN-BRAND-STANDARDS-AND-OPERATING-MANUAL-2026-12-16.md)
+- [Local-area access directory](MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md)
 
 ## Public copy rule
 **SHOW, DON'T TELL.** Lead with service, scope, price, care and next step. “The Black Pearl” is the loc-care identity, not a generic luxury claim. Turkana-language etymology and cultural interpretations must be attributed and marked unverified until validated by appropriate speakers or sources.
