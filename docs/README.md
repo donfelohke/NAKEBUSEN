@@ -27,6 +27,12 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 - [Project overview](PROJECT-OVERVIEW-2026-12-29.md) — purpose, scope, workstreams, authority boundaries, evidence expectations and current documentation entry points.
 
 
+## Canonical domain metadata · 05
+
+**Repository:** `NAKEBUSEN-The-Black-Pearl`  
+**Category:** Commercial & Cultural Expression  
+**Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
+
 ## Canonical ecosystem identity and metadata
 
 - [FELOH Repository Metadata Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) — exact repository descriptions, topic proposals and GitHub metadata boundaries.
