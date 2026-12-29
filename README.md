@@ -44,7 +44,7 @@ Cross-repository naming and link authority: [Canonical Repository Identity & Ref
 
 NAKEBUSEN is a specialist, focused loc-care enterprise. Its cultural and business provenance begins in Kanamkemer, Lodwar, Turkana County; its sole current commercial operating base is Eldoret Town, Uasin Gishu County, Kenya. Lodwar is provenance, not a current branch.
 
-**Founder & loctician:** Don Feloh · [@donfelohke](https://github.com/donfelohke)  
+**Founder & loctician:** F3L0H · [@donfelohke](https://github.com/donfelohke)  
 **Values:** Dignity · Craft · Clarity · Consistency · Integrity  
 **Enquiries:** [+254 719 635 415 on WhatsApp](https://wa.me/254719635415) · [mela9ine@proton.me](mailto:mela9ine@proton.me)  
 **Location:** Eldoret Town · Uasin Gishu County · Kenya  
