@@ -105,3 +105,7 @@ Show the actual service menu, fixed scope prices, Eldoret access information, cu
 ## SHOW, DON'T TELL
 
 This repository applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY** under the shared [FELOH communication system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). See the [repository-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) for its audience, evidence, design and authority requirements. The governing sequence is **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
+
+## Shared communication and copy research
+
+The cross-project source library and method are maintained in the [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/bdb3733b89913c8fb9f58450b68cad9caca46f10/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md). **Research focus for this repository:** Customer and market copy research: loc-care vocabulary, service clarity, local discovery, trust, pricing comprehension, customer safeguards and truthful advertising. Copy research informs BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY; Researchcopy is the cross-cutting evidence discipline. This repository remains authoritative for its own project facts, source evidence, operations and release status.
