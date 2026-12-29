@@ -4,7 +4,7 @@
 <!-- Canonical repository identity -->
 **Canonical repository:** `donfelohke/NAKEBUSEN-The-Black-Pearl`  
 **Project identity:** NAKEBUSEN — The Black Pearl  
-**Repository function:** GRACE · loc-care enterprise and sole commercial transaction interface  
+**Repository function:** GRACE · NAKEBUSEN — loc-care enterprise and sole commercial transaction interface  
 **Identity boundary:** The repository slug is NAKEBUSEN-The-Black-Pearl. NAKEBUSEN is the enterprise identity, not a repository alias.
 <!-- End canonical repository identity -->
 
