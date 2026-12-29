@@ -8,6 +8,8 @@
 **Identity boundary:** The repository slug is NAKEBUSEN-The-Black-Pearl. NAKEBUSEN is the enterprise identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+**Project overview:** [Purpose, scope, workstreams, evidence and repository boundaries](docs/PROJECT-OVERVIEW-2026-12-29.md).
+
 **GitHub About (canonical):** NAKEBUSEN — The Black Pearl. Beautiful Roots. Considered loc care inspired by Turkana heritage and Black beauty. Eldoret, Kenya.
 
 Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
