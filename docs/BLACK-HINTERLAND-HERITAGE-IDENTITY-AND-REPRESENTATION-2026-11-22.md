@@ -1,7 +1,7 @@
 # Black Hinterland — Heritage, Identity and Responsible Representation
 
 **NAKEBUSEN / ROOT research note · 22 November 2026 · Status: RESEARCH**  
-**Canonical framework:** [FELOH Corpus — BLACK HINTERLAND: BEFORE AFRICA](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md)
+**Canonical framework:** [FELOH Corpus — BLACK HINTERLAND: BEFORE AFRICA](https://github.com/donfelohke/Black-Afrika/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md)
 
 ## Why this belongs here
 
@@ -24,7 +24,7 @@ The etymology and geographical history of “Africa” require source-specific t
 
 “Alkebulan” may be documented as a contemporary identity expression and a historical claim to investigate, but it must not be marketed as the proven universal ancient name of the continent.
 
-“Beautiful Roots. Sovereign Systems.” is NAKEBUSEN's adopted brand proposition. Brand storytelling is not independent historical evidence.
+NAKEBUSEN's current public proposition is **Beautiful Roots. Considered Loc Care.** The earlier “Beautiful Roots. Sovereign Systems.” is retained as dated wider-portfolio language, not the current service proposition. Brand storytelling is not independent historical evidence.
 
 ## Commercial boundary
 
