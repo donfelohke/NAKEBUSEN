@@ -48,3 +48,12 @@ This repository owns service scope, pricing, payment, customer operations and bu
 
 ## Public copy rule
 **SHOW, DON'T TELL.** Lead with service, scope, price, care and next step. “The Black Pearl” is the loc-care identity, not a generic luxury claim. Turkana-language etymology and cultural interpretations must be attributed and marked unverified until validated by appropriate speakers or sources.
+
+## Canonical GitHub discovery metadata
+
+**Canonical repository slug:** `NAKEBUSEN-The-Black-Pearl` (retain this exact slug; project identity is a display identity, not a replacement repository name).  
+**GitHub About description (canonical):** NAKEBUSEN — The Black Pearl. Beautiful Roots. Considered loc care inspired by Turkana heritage and Black beauty. Eldoret, Kenya.  
+**Recommended homepage:** https://donfelohke.github.io/  
+**Recommended GitHub topics:** `loc-care` · `dreadlocks` · `sisterlocks` · `haircare` · `eldoret` · `kenya` · `beauty` · `small-business`
+
+These values are the repository's discovery metadata baseline. The description and topics must be applied in GitHub repository Settings → General; recording them here does not itself change those settings. Keep this block aligned with the canonical metadata standard in [FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). The public website is the shared homepage and discovery front door; this repository remains authoritative for the specialist scope defined above.
