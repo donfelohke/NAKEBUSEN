@@ -8,6 +8,10 @@ NAKEBUSEN is an independent commercial and cultural practice. It is not an energ
 
 **ONLY NAKEBUSEN TRANSACTS commercially.** Research correspondence, engineering collaboration and voluntary support for independent works are not service bookings or payments.
 
+## Knowledge freedom, creator rights and remuneration
+
+NAKEBUSEN participates as an independent enterprise case study in the Black-Afrika [Knowledge Freedom & Independent Works Programme](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-KNOWLEDGE-FREEDOM-AND-INDEPENDENT-WORKS-PROGRAMME-2026-12-30.md). The local [Independent Enterprise, Creator Rights & Remuneration Practice Note](docs/INDEPENDENT-ENTERPRISE-CREATOR-RIGHTS-AND-REMUNERATION-PRACTICE-NOTE-2026-12-30.md) is educational only. It does not change service scope, prices, location, customer terms, payment instructions or the commercial boundary. **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 ## Customer and data protection
 
 - Collect only information necessary for a clearly stated customer purpose.
