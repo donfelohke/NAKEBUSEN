@@ -196,3 +196,9 @@ NAKEBUSEN is the applied loc-care and commercial-practice site within the FELOH 
 ## Licensing and copyleft
 
 See [LICENSING.md](LICENSING.md) for this repository's work-class boundaries and the [shared FELOH Libre-Source and Copyleft Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). Do not infer that the root `LICENSE` covers every file, asset, dataset or contribution.
+
+## Subject design and loc-care capability progression
+
+Apply the [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) to substantive loc-care craft learning, practitioner manuals, service procedures and customer education where applicable. See the [portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md) for sampled evidence and identified gaps. Specialist authority and applicability boundaries remain local. This pointer does not certify every document or practitioner.
+
+Detailed procedures require practitioner review before use as operating instructions. This does not change the approved service catalogue, fixed prices, booking safeguards or operating location.
