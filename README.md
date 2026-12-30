@@ -179,3 +179,8 @@ Use this repository's [local FELOH Canonical Dictionary & Metadata Vocabulary](d
 This identity block is the current public-facing description for this repository. Older dated planning and audit documents remain historical records; they must not be treated as alternate current names, descriptions or repository roles.
 
 **Founder identity standard:** [F3L0H Identity Consolidation · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md). F3L0H is the single public founder identity; @donfelohke is the account handle; #HisGenjeness is the expressive signature.
+
+
+## Licensing and copyleft
+
+See [LICENSING.md](LICENSING.md) for this repository's work-class boundaries and the [shared FELOH Libre-Source and Copyleft Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). Do not infer that the root `LICENSE` covers every file, asset, dataset or contribution.
