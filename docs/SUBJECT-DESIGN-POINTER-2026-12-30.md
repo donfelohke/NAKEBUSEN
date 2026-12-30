@@ -11,4 +11,6 @@ NAKEBUSEN craft knowledge, service manuals, loc-care operating records and custo
 
 **ONLY NAKEBUSEN TRANSACTS.**
 
+**Portfolio application audit:** [FELOH Subject Design Portfolio Application & Completeness Audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md). The audit records sampled evidence and current domain gaps; its status labels are not a certification.
+
 **Canonical source:** [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md)
