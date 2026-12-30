@@ -47,3 +47,11 @@ No unapproved discounts, fabricated reviews, fabricated customer counts, invente
 - EN/SW copy is reviewed for meaning and parity.
 - Customer data and media permissions are respected.
 - Source checks and manual mobile/browser QA are recorded.
+
+## Subject design and loc-care practice assurance · 30 December 2026
+
+Apply the [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) to substantive loc-care learning and procedure design. The [portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md) records sampled evidence and gaps; it is not a certification.
+
+Before a procedure is used operationally, require practitioner review and approval. Where relevant, record consultation, informed choice, scope, suitability, hygiene, safe handling, aftercare, quality criteria and stop/escalation conditions. Keep customer-image consent separate from service consent. Do not infer practitioner competence from an unreviewed document or promise universal outcomes.
+
+This section does not alter the approved service catalogue, prices, payment instructions, booking safeguards or operating location. Private/on-demand enquiries are not public services without a separate decision. **ONLY NAKEBUSEN TRANSACTS.**
