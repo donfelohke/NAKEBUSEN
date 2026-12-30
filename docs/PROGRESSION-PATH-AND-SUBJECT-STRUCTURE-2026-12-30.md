@@ -41,3 +41,9 @@ Published prices (Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artific
 This surface structures existing craft and service knowledge for progression. It does not create new services, prices, certifications or claims.
 
 **NAKEBUSEN · Beautiful Roots. Considered Loc Care.**
+
+## Cross-programme application — locs, beauty and cultural heritage
+
+NAKEBUSEN's relevant connection to the [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) is bounded to African hair and loc histories, beauty practices, cultural expression, practitioner knowledge and the NAKEBUSEN case study. Research should distinguish documented historical practice, living community knowledge, contemporary style and brand interpretation.
+
+**Boundary:** this does not make NAKEBUSEN a general authority on African religions or sacred traditions. No sacred or restricted knowledge is presumed available for commercial storytelling. No services, prices, booking rules or payment details are changed by this programme. ONLY NAKEBUSEN TRANSACTS commercially.
