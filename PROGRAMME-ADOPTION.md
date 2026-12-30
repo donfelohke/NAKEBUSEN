@@ -25,3 +25,16 @@ Preserve the existing GPL-3.0 LICENSE for covered original software. It does not
 Any future customer-facing software or infrastructure change requires a documented business need, privacy assessment, security review, operational owner, recovery plan and explicit approval. Use focused branches and pull requests; distinguish tested behaviour from proposed capability.
 
 **Boundary:** No new commercial service or technology deployment is authorised by this adoption profile.
+
+
+## Programme-wide alignment · 30 December 2026
+
+The [Energy & Data Self-Determination Programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/energy-data-self-determination) is a research and public-interest programme, not a NAKEBUSEN service line. NAKEBUSEN's commercial and cultural independence remains unchanged.
+
+- No programme work changes NAKEBUSEN prices, service terms, location, customer pathways, payment instructions or availability.
+- No programme work creates an additional commercial route. **ONLY NAKEBUSEN TRANSACTS commercially.**
+- No customer names, phone numbers, appointment records, private messages, images or payment references enter programme repositories or experiments.
+- No customer data is used for AI, Flower or infrastructure pilots without a separate lawful, necessary, explicitly authorised process; default is exclusion.
+- Programme communications must not imply NAKEBUSEN operates, finances, procures or endorses energy, AI or telecommunications infrastructure.
+
+Preserve the existing GPL-3.0 software licence only for works it actually covers; it does not grant rights in customer records, brand assets or third-party material.
