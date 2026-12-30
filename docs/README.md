@@ -133,3 +133,9 @@ Older brand and copy documents remain for provenance. The [2024–2026 brand pla
 **Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
 
 This identity block is the current public-facing description for this repository. Older dated planning and audit documents remain historical records; they must not be treated as alternate current names, descriptions or repository roles.
+
+
+## Licensing and copyleft
+
+- [Repository licensing guidance](../LICENSING.md) — local artefact-level licensing boundaries and contributor checks.
+- [FELOH Libre-Source and Copyleft Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md) — shared policy and migration safeguards.
