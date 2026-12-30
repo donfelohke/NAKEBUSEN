@@ -47,3 +47,11 @@ No unapproved discounts, fabricated reviews, fabricated customer counts, invente
 - EN/SW copy is reviewed for meaning and parity.
 - Customer data and media permissions are respected.
 - Source checks and manual mobile/browser QA are recorded.
+
+## Subject design and loc-care capability progression · 30 December 2026
+
+Apply the [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) to loc-care craft learning, practitioner manuals, service procedures and customer education where applicable. Connect hair/loc concepts and assessment, materials, tools, practitioner-approved practice, quality/stop criteria, real customer context and further references.
+
+Detailed procedures require practitioner review and approval before being treated as operating instructions. Include consultation, informed choice, scope, suitability, hygiene, safe handling, aftercare and escalation/stop conditions where relevant. Assessment must be observable and client-safe; never promise universal outcomes or infer competence from an unreviewed document. Keep customer photo consent separate from service consent.
+
+This standard does not change the approved service catalogue, fixed prices, booking safeguards or operating location. Private/on-demand enquiries must not be promoted as approved public services without a separate decision. NAKEBUSEN remains the sole commercial transaction authority: **ONLY NAKEBUSEN TRANSACTS.**
