@@ -146,3 +146,11 @@ This identity block is the current public-facing description for this repository
 
 - [Repository licensing guidance](../LICENSING.md) — local artefact-level licensing boundaries and contributor checks.
 - [FELOH Libre-Source and Copyleft Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md) — shared policy and migration safeguards.
+
+## Subject design and knowledge progression · 30 December 2026
+
+- [Local subject-design applicability pointer](SUBJECT-DESIGN-POINTER-2026-12-30.md)
+- [Canonical FELOH subject-design standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md)
+- [Portfolio application and completeness audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md)
+
+The shared standard applies to substantive subject programmes in this repository where relevant. Local practitioner review remains required for operational procedures; this index does not certify every document.
