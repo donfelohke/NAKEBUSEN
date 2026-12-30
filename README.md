@@ -181,6 +181,12 @@ This identity block is the current public-facing description for this repository
 **Founder identity standard:** [F3L0H Identity Consolidation · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md). F3L0H is the single public founder identity; @donfelohke is the account handle; #HisGenjeness is the expressive signature.
 
 
+## Beauty · Technology · Expression programme
+
+NAKEBUSEN is the applied loc-care and commercial-practice site within the FELOH [Beauty · Technology · Expression integration architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-BEAUTY-TECHNOLOGY-EXPRESSION-INTEGRATION-2026-12-30.md). Its contribution is grounded in the services, craft knowledge, customer safeguards and operating evidence actually maintained here. This programme link does not expand the service catalogue, alter prices, establish new facilities or create FELOH credentials.
+
+**ONLY NAKEBUSEN TRANSACTS.** This repository remains the sole authority for NAKEBUSEN's current commercial scope, prices, appointments, payments and customer operations. Learning, research and creative activities elsewhere in the FELOH ecosystem are not separate checkout or booking channels.
+
 ## Licensing and copyleft
 
 See [LICENSING.md](LICENSING.md) for this repository's work-class boundaries and the [shared FELOH Libre-Source and Copyleft Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). Do not infer that the root `LICENSE` covers every file, asset, dataset or contribution.
