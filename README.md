@@ -7,6 +7,11 @@
 **Repository function:** GRACE · NAKEBUSEN — loc-care enterprise and sole commercial transaction interface  
 **Identity boundary:** The repository slug is NAKEBUSEN-The-Black-Pearl. NAKEBUSEN is the enterprise identity, not a repository alias.
 <!-- End canonical repository identity -->
+
+## Cross-programme boundary · Beauty, locs and cultural heritage
+
+The [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) provides a wider research context for African heritage and knowledge. NAKEBUSEN's relevant contribution is limited to its own loc-care, beauty, cultural-expression and practitioner case-study domain. This does not make NAKEBUSEN an authority on African religions generally, authorise the use of sacred or restricted knowledge in marketing, or change any service, price, booking or payment facts. ONLY NAKEBUSEN TRANSACTS commercially.
+
  
 **Current shared authority:** [FELOH Canonical Authority & Supersession Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) · [Licensing & Rights Matrix](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md). This specialist repository remains authoritative for its own domain facts and implementation records.
 
