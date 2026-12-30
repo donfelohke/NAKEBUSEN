@@ -1,5 +1,9 @@
 # NAKEBUSEN Documentation Index
 
+## Practitioner learning and service-quality pathway · 30 December 2026
+
+[Loc-Care Craft and Service Quality Practicum](learning/LOC-CARE-CRAFT-AND-SERVICE-QUALITY-PRACTICUM-2026-12-30.md) — owner-review draft connecting service scope, consultation, practitioner-approved tools/materials, supervised practice, quality review and service safeguards. It does not create a public training offer, change the service catalogue or authorise unsupervised client work. Practitioner validation is required before operational use.
+
 ## Q347 canonical identity baseline · 26 December 2026
 
 FELOH is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
