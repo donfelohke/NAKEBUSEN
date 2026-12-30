@@ -8,6 +8,17 @@
 **Identity boundary:** The repository slug is NAKEBUSEN-The-Black-Pearl. NAKEBUSEN is the enterprise identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+## Cross-programme boundary · African Civilisational Knowledge
+
+NAKEBUSEN's contribution is limited to loc-care, beauty, adornment, craft, cultural aesthetics and practitioner experience. It is not a general authority on African folklore, spirituality or languages; no sacred knowledge is used as marketing decoration.
+
+- [Cultural knowledge and NAKEBUSEN scope](docs/CULTURAL-KNOWLEDGE-AND-NAKEBUSEN-SCOPE-2026-12-30.md)
+- [Canonical programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilisational-knowledge)
+
+**ONLY NAKEBUSEN TRANSACTS commercially.**
+
+
+
 ## Cross-programme boundary · Beauty, locs and cultural heritage
 
 The [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) provides a wider research context for African heritage and knowledge. NAKEBUSEN's relevant contribution is limited to its own loc-care, beauty, cultural-expression and practitioner case-study domain. This does not make NAKEBUSEN an authority on African religions generally, authorise the use of sacred or restricted knowledge in marketing, or change any service, price, booking or payment facts. ONLY NAKEBUSEN TRANSACTS commercially.
