@@ -9,6 +9,8 @@
 
 I practise considered loc care through NAKEBUSEN. The work is grounded in dignity, craft, clarity, consistency and integrity. Its cultural and business provenance begins in Kanamkemer, Lodwar, Turkana County; its current commercial operating base is Eldoret Town, Uasin Gishu County, Kenya. Lodwar is heritage and origin, not a current branch.
 
+NAKEBUSEN is the **focused loc-care enterprise** and sole commercial transaction authority within FELOH. Its service scope is deliberately narrow and explicit.
+
 ## Services and prices
 
 | Service | Price | Scope |
