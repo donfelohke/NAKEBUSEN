@@ -4,6 +4,7 @@
 **Beautiful Roots. Considered Loc Care.**
 
 **Canonical repository:** `donfelohke/NAKEBUSEN-The-Black-Pearl`  
+**Repository function:** Focused loc-care enterprise and sole commercial transaction authority  
 **Practice:** GRACE · loc-care enterprise and sole commercial transaction authority  
 **Founder & loctician:** F3L0H · [@donfelohke](https://github.com/donfelohke)
 
